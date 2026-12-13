@@ -1,0 +1,139 @@
+{
+  "model_id": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+  "license": {
+    "entity_id": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+    "entity_type": "model",
+    "canonical_license": "Llama-Community",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "llama3.1"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Custom-AI-Model",
+      "spdx": "NONE",
+      "commercial_use": "受限商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "条件限制",
+      "field_restrictions": "有领域/用途限制",
+      "notes": "Meta Llama 社区许可：MAU>7亿需额外授权，衍生模型名须含 Llama，且须附带 Acceptable Use Policy。"
+    },
+    "evidence_url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF"
+  },
+  "compatibility": {
+    "model_id": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+    "canonical_license": "Llama-Community",
+    "commercial_use": "受限商用",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 4,
+    "direct_datasets_count": 0,
+    "findings_count": 5,
+    "findings": [
+      {
+        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
+        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "meta-llama/Llama-3.1-8B-Instruct",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "Llama-Community",
+        "explanation": "上游基模型 meta-llama/Llama-3.1-8B-Instruct 采用 Llama-Community，须人工确认衍生模型 bartowski/Meta-Llama-3.1-8B-Instruct-GGUF 是否完整传递了 Acceptable Use / 命名与再分发条款。",
+        "evidence_urls": [
+          "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+          "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 meta-llama/Meta-Llama-3.1-8B-Instruct 许可未声明或未收录，无法完整验证 bartowski/Meta-Llama-3.1-8B-Instruct-GGUF 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+          "https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "meta-llama/Llama-3.1-8B",
+        "upstream_type": "base_model(finetuned_from,hop=2)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 meta-llama/Llama-3.1-8B 许可未声明或未收录，无法完整验证 bartowski/Meta-Llama-3.1-8B-Instruct-GGUF 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+          "https://huggingface.co/meta-llama/Llama-3.1-8B"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "meta-llama/Meta-Llama-3.1-8B",
+        "upstream_type": "base_model(finetuned_from,hop=2)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 meta-llama/Meta-Llama-3.1-8B 许可未声明或未收录，无法完整验证 bartowski/Meta-Llama-3.1-8B-Instruct-GGUF 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+          "https://huggingface.co/meta-llama/Meta-Llama-3.1-8B"
+        ]
+      },
+      {
+        "rule_id": "R13_MODEL_FIELD_POLICY_REVIEW",
+        "rule_name": "模型含领域/商业门槛条款需合规审查",
+        "level": "Needs Legal Review",
+        "severity": "low",
+        "upstream_entity": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+        "upstream_type": "self",
+        "upstream_license": "Llama-Community",
+        "explanation": "模型 bartowski/Meta-Llama-3.1-8B-Instruct-GGUF 采用 Llama-Community（Meta Llama 社区许可：MAU>7亿需额外授权，衍生模型名须含 Llama，且须附带 Acceptable Use Policy。），商业落地前须核对月活/营收门槛与禁止用途清单。",
+        "evidence_urls": [
+          "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "parent_node": "model:meta-llama/Llama-3.1-8B-Instruct",
+      "parent_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "relation": "quantized_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF"
+    },
+    {
+      "parent_node": "model:meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "parent_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "relation": "quantized_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+    },
+    {
+      "parent_node": "model:meta-llama/Llama-3.1-8B",
+      "parent_id": "meta-llama/Llama-3.1-8B",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
+      "parent_node": "model:meta-llama/Meta-Llama-3.1-8B",
+      "parent_id": "meta-llama/Meta-Llama-3.1-8B",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct/blob/main/README.md"
+    }
+  ],
+  "direct_datasets": []
+}

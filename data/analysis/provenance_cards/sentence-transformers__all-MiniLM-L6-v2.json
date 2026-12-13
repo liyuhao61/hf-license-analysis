@@ -1,0 +1,358 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "license": {
+    "entity_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "compatibility": {
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Insufficient Information",
+    "upstream_models_count": 1,
+    "direct_datasets_count": 21,
+    "findings_count": 16,
+    "findings": [
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "nreimers/MiniLM-L6-H384-uncased",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 nreimers/MiniLM-L6-H384-uncased 许可未声明或未收录，无法完整验证 sentence-transformers/all-MiniLM-L6-v2 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/nreimers/MiniLM-L6-H384-uncased"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "s2orc",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 s2orc 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/s2orc"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "flax-sentence-embeddings/stackexchange_xml",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 flax-sentence-embeddings/stackexchange_xml 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "ms_marco",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 ms_marco 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/ms_marco"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "gooaq",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 gooaq 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/gooaq"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "yahoo_answers_topics",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 yahoo_answers_topics 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/yahoo_answers_topics"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "code_search_net",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 code_search_net 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/code_search_net"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "search_qa",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 search_qa 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/search_qa"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "eli5",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 eli5 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/eli5"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "snli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 snli 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/snli"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "multi_nli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 multi_nli 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/multi_nli"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "wikihow",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 wikihow 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/wikihow"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "natural_questions",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 natural_questions 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/natural_questions"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "trivia_qa",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 trivia_qa 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/trivia_qa"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "embedding-data/flickr30k-captions",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 embedding-data/flickr30k-captions 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/embedding-data/flickr30k-captions"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "embedding-data/QQP",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 sentence-transformers/all-MiniLM-L6-v2 引用的训练数据集 embedding-data/QQP 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "https://huggingface.co/datasets/embedding-data/QQP"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "parent_node": "model:nreimers/MiniLM-L6-H384-uncased",
+      "parent_id": "nreimers/MiniLM-L6-H384-uncased",
+      "relation": "quantized_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "s2orc",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "flax-sentence-embeddings/stackexchange_xml",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "ms_marco",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "gooaq",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "yahoo_answers_topics",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "code_search_net",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "search_qa",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "eli5",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "snli",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "multi_nli",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "wikihow",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "natural_questions",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "trivia_qa",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "embedding-data/sentence-compression",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "embedding-data/flickr30k-captions",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "embedding-data/altlex",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "embedding-data/simple-wiki",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "embedding-data/QQP",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "embedding-data/SPECTER",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "embedding-data/PAQ_pairs",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "embedding-data/WikiAnswers",
+      "license": "MIT"
+    }
+  ]
+}

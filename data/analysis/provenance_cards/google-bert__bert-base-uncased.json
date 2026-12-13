@@ -1,0 +1,78 @@
+{
+  "model_id": "google-bert/bert-base-uncased",
+  "license": {
+    "entity_id": "google-bert/bert-base-uncased",
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/google-bert/bert-base-uncased"
+  },
+  "compatibility": {
+    "model_id": "google-bert/bert-base-uncased",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Insufficient Information",
+    "upstream_models_count": 0,
+    "direct_datasets_count": 2,
+    "findings_count": 2,
+    "findings": [
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "bookcorpus",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 google-bert/bert-base-uncased 引用的训练数据集 bookcorpus 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/google-bert/bert-base-uncased",
+          "https://huggingface.co/datasets/bookcorpus"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "wikipedia",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 google-bert/bert-base-uncased 引用的训练数据集 wikipedia 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/google-bert/bert-base-uncased",
+          "https://huggingface.co/datasets/wikipedia"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [],
+  "direct_datasets": [
+    {
+      "dataset_id": "bookcorpus",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "wikipedia",
+      "license": "Unspecified"
+    }
+  ]
+}

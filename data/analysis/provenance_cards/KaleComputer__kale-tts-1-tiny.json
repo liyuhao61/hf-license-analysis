@@ -1,0 +1,84 @@
+{
+  "model_id": "KaleComputer/kale-tts-1-tiny",
+  "license": {
+    "entity_id": "KaleComputer/kale-tts-1-tiny",
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [
+      "CC-BY-4.0"
+    ],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-tiny"
+  },
+  "compatibility": {
+    "model_id": "KaleComputer/kale-tts-1-tiny",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Insufficient Information",
+    "upstream_models_count": 3,
+    "direct_datasets_count": 1,
+    "findings_count": 1,
+    "findings": [
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "yl4579/StyleTTS2-LJSpeech",
+        "upstream_type": "base_model(finetuned_from,hop=3)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 yl4579/StyleTTS2-LJSpeech 许可未声明或未收录，无法完整验证 KaleComputer/kale-tts-1-tiny 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
+          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "parent_node": "model:KaleComputer/kale-tts-1-base",
+      "parent_id": "KaleComputer/kale-tts-1-base",
+      "relation": "finetuned_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-tiny"
+    },
+    {
+      "parent_node": "model:hexgrad/Kokoro-82M",
+      "parent_id": "hexgrad/Kokoro-82M",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-base"
+    },
+    {
+      "parent_node": "model:yl4579/StyleTTS2-LJSpeech",
+      "parent_id": "yl4579/StyleTTS2-LJSpeech",
+      "relation": "finetuned_from",
+      "hop": 3,
+      "evidence_url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "KaleComputer/kale-tts-1-data",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

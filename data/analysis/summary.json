@@ -1,0 +1,497 @@
+{
+  "collected_at": "2026-12-13T12:59:26Z",
+  "overview": {
+    "models_count": 204,
+    "datasets_count": 68,
+    "model_dataset_edges": 82,
+    "model_model_edges": 204,
+    "models_with_base_model": 86,
+    "models_with_dataset": 30,
+    "model_unspecified_count": 8,
+    "model_unspecified_rate_pct": 3.9,
+    "dataset_unspecified_count": 24,
+    "dataset_unspecified_rate_pct": 35.3,
+    "total_findings": 253,
+    "conflict_models_count": 2,
+    "needs_review_models_count": 53,
+    "insufficient_info_models_count": 50,
+    "likely_compatible_models_count": 71,
+    "compatible_models_count": 28
+  },
+  "graph_stats": {
+    "total_nodes": 539,
+    "total_edges": 830,
+    "node_type_counts": {
+      "model": 301,
+      "author": 129,
+      "license": 18,
+      "dataset": 91
+    },
+    "edge_type_counts": {
+      "created_by": 272,
+      "licensed_under": 272,
+      "trained_on": 82,
+      "finetuned_from": 65,
+      "quantized_from": 124,
+      "derived_from": 15
+    },
+    "max_derivation_depth": 4,
+    "deepest_chain": [
+      "audio-cpp/audio.cpp-gguf",
+      "KaleComputer/kale-tts-1-tiny",
+      "KaleComputer/kale-tts-1-base",
+      "hexgrad/Kokoro-82M",
+      "yl4579/StyleTTS2-LJSpeech"
+    ],
+    "connected_components_md": 148,
+    "largest_component_size": 120,
+    "top_hub_datasets": [
+      {
+        "id": "KaleComputer/kale-tts-1-data",
+        "downstream_models": 3
+      },
+      {
+        "id": "nvidia/hifitts-2",
+        "downstream_models": 3
+      },
+      {
+        "id": "bookcorpus",
+        "downstream_models": 3
+      },
+      {
+        "id": "wikipedia",
+        "downstream_models": 3
+      },
+      {
+        "id": "Salesforce/GiftEvalPretrain",
+        "downstream_models": 2
+      },
+      {
+        "id": "autogluon/chronos_datasets",
+        "downstream_models": 2
+      },
+      {
+        "id": "embedding-data/PAQ_pairs",
+        "downstream_models": 2
+      },
+      {
+        "id": "embedding-data/SPECTER",
+        "downstream_models": 2
+      }
+    ],
+    "top_hub_base_models": [
+      {
+        "id": "MiniMaxAI/MiniMax-H3",
+        "derived_models": 6
+      },
+      {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "derived_models": 4
+      },
+      {
+        "id": "Qwen/Qwen3.8-Flash-Next",
+        "derived_models": 3
+      },
+      {
+        "id": "Qwen/Qwen-Image-2.1",
+        "derived_models": 3
+      },
+      {
+        "id": "Qwen/Qwen2.5-7B",
+        "derived_models": 3
+      },
+      {
+        "id": "Wan-AI/Wan2.2-I2V-A14B",
+        "derived_models": 3
+      },
+      {
+        "id": "nvidia/parakeet-tdt-0.6b-v3",
+        "derived_models": 3
+      },
+      {
+        "id": "meta-llama/Llama-3.1-8B-Instruct",
+        "derived_models": 2
+      }
+    ]
+  },
+  "model_license_distribution": {
+    "Apache-2.0": 105,
+    "MIT": 41,
+    "Custom/Other": 17,
+    "Llama-Community": 10,
+    "Unspecified": 8,
+    "OpenRAIL": 5,
+    "Qwen-Research": 5,
+    "CC-BY-NC-4.0": 4,
+    "Stability-Community": 3,
+    "CC-BY-4.0": 3,
+    "Gemma-Terms-of-Use": 2,
+    "FLUX-1-Dev-NC": 1
+  },
+  "dataset_license_distribution": {
+    "Unspecified": 24,
+    "MIT": 16,
+    "CC-BY-4.0": 10,
+    "Apache-2.0": 5,
+    "CC-BY-SA-3.0": 3,
+    "CC-BY-NC-SA-4.0": 3,
+    "ODC-BY-1.0": 3,
+    "Custom/Other": 1,
+    "CC0-1.0": 1,
+    "CC-BY-3.0": 1,
+    "CC-BY-SA-4.0": 1
+  },
+  "model_commercial_distribution": {
+    "商用": 149,
+    "未声明": 25,
+    "受限商用": 25,
+    "非商用": 5
+  },
+  "dataset_commercial_distribution": {
+    "商用": 40,
+    "未声明": 25,
+    "非商用": 3
+  },
+  "model_source_discrepancy": {
+    "consistent": 184,
+    "tag_other_refined_by_card": 12,
+    "all_sources_missing": 8
+  },
+  "dataset_source_discrepancy": {
+    "consistent": 44,
+    "all_sources_missing": 19,
+    "tag_other_refined_by_card": 4,
+    "tag_permissive_readme_restrictive": 1
+  },
+  "compatibility_level_distribution": {
+    "Compatible": 28,
+    "Needs Legal Review": 53,
+    "Likely Compatible": 71,
+    "Insufficient Information": 50,
+    "Conflict": 2
+  },
+  "finding_rule_distribution": {
+    "R08_BASE_UNSPECIFIED": 121,
+    "R12_DATASET_UNSPECIFIED": 50,
+    "R07_BASE_CUSTOM_POLICY_PASS": 28,
+    "R13_MODEL_FIELD_POLICY_REVIEW": 24,
+    "R02_MODEL_CUSTOM_OTHER": 17,
+    "R01_MODEL_UNSPECIFIED": 8,
+    "R14_DATASET_TAG_README_CONFLICT": 2,
+    "R04_BASE_NC_TO_COMMERCIAL": 2,
+    "R09_COMMERCIAL_MODEL_NC_DATASET": 1
+  },
+  "derived_license_shift": {
+    "保持一致": 54,
+    "衍生模型缺失声明": 3,
+    "许可发生变化": 42,
+    "基模型缺失/衍生补充": 1
+  },
+  "derived_license_shift_examples": [
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "ACE-Music/Ace-Step1.5",
+      "parent_license": "MIT",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "KittenML/kitten-tts-2-mini",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "KittenML/kitten-tts-mini-0.8",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "ASLP-lab/YingMusic-Singer-Plus",
+      "parent_license": "CC-BY-4.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Ekam/Libra-TTS",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "ASLP-lab/M5-TTS-50M-VoiceClone",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "ASLP-lab/M5-TTS-50M-CustomVoice",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "ASLP-lab/M5-TTS-Audio-Tokenizer",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "HeartMuLa/MuLaCover",
+      "parent_license": "CC-BY-NC-4.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "MiniMaxAI/MiniMax-H3",
+      "parent_license": "Custom/Other",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Aratako/Irodori-TTS-500M-v3",
+      "parent_license": "MIT",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Aratako/Irodori-TTS-600M-v3-VoiceDesign",
+      "parent_license": "MIT",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Aratako/Irodori-TTS-v4.1-Small",
+      "parent_license": "MIT",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "parent_license": "MIT",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Aratako/MioTTS-1.7B",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Aratako/Semantic-DACVAE-Japanese-32dim",
+      "parent_license": "MIT",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "Banafo/Kroko-ASR",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "FermionResearch/Phonon-2",
+      "parent_license": "CC-BY-4.0",
+      "relation": "quantized_from"
+    },
+    {
+      "child": "audio-cpp/audio.cpp-gguf",
+      "child_license": "Stability-Community",
+      "parent": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+      "parent_license": "Apache-2.0",
+      "relation": "quantized_from"
+    }
+  ],
+  "top_conflict_cases": [
+    {
+      "model_id": "audio-cpp/audio.cpp-gguf",
+      "model_license": "Stability-Community",
+      "overall_level": "Conflict",
+      "finding_level": "Conflict",
+      "severity": "high",
+      "rule_id": "R04_BASE_NC_TO_COMMERCIAL",
+      "rule_name": "基模型非商用但衍生模型标为可商用/受限商用",
+      "upstream_entity": "HeartMuLa/MuLaCover",
+      "upstream_type": "base_model(quantized_from,hop=1)",
+      "upstream_license": "CC-BY-NC-4.0",
+      "explanation": "上游基模型 HeartMuLa/MuLaCover (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。",
+      "evidence_urls": "https://huggingface.co/audio-cpp/audio.cpp-gguf | https://huggingface.co/HeartMuLa/MuLaCover"
+    },
+    {
+      "model_id": "audio-cpp/audio.cpp-gguf",
+      "model_license": "Stability-Community",
+      "overall_level": "Conflict",
+      "finding_level": "Conflict",
+      "severity": "high",
+      "rule_id": "R04_BASE_NC_TO_COMMERCIAL",
+      "rule_name": "基模型非商用但衍生模型标为可商用/受限商用",
+      "upstream_entity": "MuScriptor/muscriptor-small",
+      "upstream_type": "base_model(quantized_from,hop=1)",
+      "upstream_license": "CC-BY-NC-4.0",
+      "explanation": "上游基模型 MuScriptor/muscriptor-small (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。",
+      "evidence_urls": "https://huggingface.co/audio-cpp/audio.cpp-gguf | https://huggingface.co/MuScriptor/muscriptor-small"
+    },
+    {
+      "model_id": "ASLP-lab/YingMusic-Singer-Plus",
+      "model_license": "CC-BY-4.0",
+      "overall_level": "Conflict",
+      "finding_level": "Conflict",
+      "severity": "high",
+      "rule_id": "R09_COMMERCIAL_MODEL_NC_DATASET",
+      "rule_name": "商用模型使用非商用/学术限用训练数据集",
+      "upstream_entity": "ASLP-lab/LyricEditBench",
+      "upstream_type": "training_dataset",
+      "upstream_license": "CC-BY-NC-SA-4.0",
+      "explanation": "模型 ASLP-lab/YingMusic-Singer-Plus (CC-BY-4.0) 支持商用，但其训练数据集 ASLP-lab/LyricEditBench 采用 CC-BY-NC-SA-4.0（非商用），存在高风险许可冲突。",
+      "evidence_urls": "https://huggingface.co/ASLP-lab/YingMusic-Singer-Plus | https://huggingface.co/datasets/ASLP-lab/LyricEditBench"
+    }
+  ],
+  "top_discrepancy_cases": [
+    {
+      "entity_id": "black-forest-labs/FLUX.1-dev",
+      "entity_type": "model",
+      "canonical_license": "FLUX-1-Dev-NC",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 FLUX-1-Dev-NC"
+    },
+    {
+      "entity_id": "stabilityai/stable-diffusion-3.5-large",
+      "entity_type": "model",
+      "canonical_license": "Stability-Community",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Stability-Community"
+    },
+    {
+      "entity_id": "Comfy-Org/Qwen-Image-2.1",
+      "entity_type": "model",
+      "canonical_license": "Qwen-Research",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Qwen-Research"
+    },
+    {
+      "entity_id": "audio-cpp/audio.cpp-gguf",
+      "entity_type": "model",
+      "canonical_license": "Stability-Community",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Stability-Community"
+    },
+    {
+      "entity_id": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
+      "entity_type": "model",
+      "canonical_license": "Qwen-Research",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Qwen-Research"
+    },
+    {
+      "entity_id": "stabilityai/stable-diffusion-3-medium",
+      "entity_type": "model",
+      "canonical_license": "Stability-Community",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Stability-Community"
+    },
+    {
+      "entity_id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+      "entity_type": "model",
+      "canonical_license": "Apache-2.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Apache-2.0"
+    },
+    {
+      "entity_id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1",
+      "entity_type": "model",
+      "canonical_license": "Qwen-Research",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Qwen-Research"
+    },
+    {
+      "entity_id": "Banafo/Kroko-ASR",
+      "entity_type": "model",
+      "canonical_license": "Apache-2.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Apache-2.0"
+    },
+    {
+      "entity_id": "KittenML/kitten-tts-2",
+      "entity_type": "model",
+      "canonical_license": "Apache-2.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Apache-2.0"
+    },
+    {
+      "entity_id": "Qwen/Qwen-Image-2.1",
+      "entity_type": "model",
+      "canonical_license": "Qwen-Research",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Qwen-Research"
+    },
+    {
+      "entity_id": "Qwen/Qwen-Image-2.1-Turbo",
+      "entity_type": "model",
+      "canonical_license": "Qwen-Research",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Qwen-Research"
+    },
+    {
+      "entity_id": "Salesforce/wikitext",
+      "entity_type": "dataset",
+      "canonical_license": "CC-BY-SA-3.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 CC-BY-SA-3.0"
+    },
+    {
+      "entity_id": "Salesforce/GiftEvalPretrain",
+      "entity_type": "dataset",
+      "canonical_license": "Apache-2.0",
+      "discrepancy_type": "tag_permissive_readme_restrictive",
+      "discrepancy_detail": "平台标签为宽松许可 Apache-2.0，但卡片正文出现受限许可表述 Academic-Research-Only"
+    },
+    {
+      "entity_id": "autogluon/chronos_datasets",
+      "entity_type": "dataset",
+      "canonical_license": "CC-BY-4.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 CC-BY-4.0"
+    },
+    {
+      "entity_id": "nyu-mll/multi_nli",
+      "entity_type": "dataset",
+      "canonical_license": "CC-BY-3.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 CC-BY-3.0"
+    },
+    {
+      "entity_id": "legacy-datasets/wikipedia",
+      "entity_type": "dataset",
+      "canonical_license": "CC-BY-SA-3.0",
+      "discrepancy_type": "tag_other_refined_by_card",
+      "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 CC-BY-SA-3.0"
+    }
+  ]
+}

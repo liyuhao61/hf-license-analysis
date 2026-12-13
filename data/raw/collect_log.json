@@ -1,0 +1,16 @@
+{
+  "collected_at": "2026-12-13T12:59:26Z",
+  "strategy": "stratified_top_downloads_plus_likes_plus_seed_ecosystems_plus_1hop_closure",
+  "errors": [
+    "dataset flores-200: HTTP 401",
+    "dataset s2orc: HTTP 401"
+  ],
+  "elapsed_seconds": 197.4,
+  "counts": {
+    "models": 175,
+    "datasets": 68,
+    "model_dataset_edges": 75,
+    "model_model_edges": 191
+  },
+  "error_count": 2
+}

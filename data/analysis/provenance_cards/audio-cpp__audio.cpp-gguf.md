@@ -1,0 +1,335 @@
+# 模型—数据集出处卡片：`audio-cpp/audio.cpp-gguf`
+
+- **Hugging Face 链接**：https://huggingface.co/audio-cpp/audio.cpp-gguf
+- **作者 / 组织**：audio-cpp
+- **任务类型**：text-to-speech
+- **下载量 / 点赞量**：11,136,937 / 366
+- **规范化许可证**：`Stability-Community`（主要来源：`readme_text`）
+- **综合兼容等级**：**`Conflict`**
+
+## 1. 许可证五维结构化画像
+| 维度 | 结构化取值 |
+|---|---|
+| 使用范围 | 受限商用 |
+| 署名要求 | 需署名 |
+| 相同方式共享 | 无 |
+| 衍生限制 | 条件限制 |
+| 领域限制 | 有领域/用途限制 |
+
+## 2. 上游基模型谱系
+- (Hop 1) `quantized_from` -> `ACE-Music/Ace-Step1.5` (https://huggingface.co/audio-cpp/audio.cpp-gguf)
+- (Hop 1) `quantized_from` -> `myned-ai/pocket-tts-greek` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `KittenML/kitten-tts-2-mini` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `KittenML/kitten-tts-mini-0.8` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ASLP-lab/YingMusic-Singer-Plus` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Ekam/Libra-TTS` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `kobimusic/dettato` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `kobimusic/dettato-evidence` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `kobimusic/dettato-grouper` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `kobimusic/dettato-drums` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `gradium/phonon-40m-fr` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `gradium/phonon-40m-multilingual` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Reson8/Rumble-2-Flash` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ASLP-lab/M5-TTS-50M-VoiceClone` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ASLP-lab/M5-TTS-50M-CustomVoice` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ASLP-lab/M5-TTS-Audio-Tokenizer` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ibm-granite/granite-speech-5.0-2b` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `VoxDance-Lab/VoxMel-0.6B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `charactr/vocos-mel-24khz` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `alibabasglab/MossFormer2_SR_48K` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `alibabasglab/MossFormer2_SE_48K` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `alibabasglab/MossFormer2_SS_16K` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `oruk/orukeet` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `HeartMuLa/MuLaCover` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `OpenMOSS-Team/MOSS-SoundEffect-v2.0` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `MiniMaxAI/MiniMax-H3` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ACE-Step/Ace-Step1.5` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ACE-Step/acestep-v15-base` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Aratako/Irodori-TTS-500M-v3` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Aratako/Irodori-TTS-600M-v3-VoiceDesign` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Aratako/Irodori-TTS-v4.1-Small` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Aratako/MioCodec-25Hz-44.1kHz-v2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Aratako/MioTTS-1.7B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Aratako/Semantic-DACVAE-Japanese-32dim` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Banafo/Kroko-ASR` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ConwayResearch/Underdog-Bark-3.0` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `dots-studio/dots.tts-mf` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `dots-studio/dots.tts-soar` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `FermionResearch/Phonon-2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `fishaudio/s2-pro` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `FunAudioLLM/Fun-ASR-Nano-2512-hf` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ai-sage/GigaAM-Multilingual` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ai-sage/GigaAM-Multilingual-v2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ai-sage/GigaAM-v3` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `HeartMuLa/HeartCodec-oss-20260123` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `HeartMuLa/HeartMuLa-oss-3B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `HeartMuLa/HeartMuLaGen` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `IndexTeam/IndexTTS-2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `IndexTeam/IndexTTS-2.5` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ASLP-lab/MeanVC2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `OpenBMB/VoxCPM2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `OpenMOSS-Team/MOSS-Audio-Tokenizer-v2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `OpenMOSS-Team/MOSS-TTS-Nano-100M` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-ASR-0.6B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-ASR-1.7B-hf` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-ForcedAligner-0.6B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-TTS-12Hz-0.6B-Base` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-TTS-12Hz-1.7B-Base` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `Qwen/Qwen3-TTS-Tokenizer-12Hz` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `ResembleAI/chatterbox` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `RMSnow/Vevo2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `bosonai/higgs-audio-v3-stt` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `bosonai/higgs-audio-v3-tts-4b` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `k2-fsa/OmniVoice` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `KaleComputer/kale-tts-1-nano` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `KaleComputer/kale-tts-1-tiny` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `KittenML/kitten-tts-2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `kyutai/pocket-tts` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `llm-jp/llm-jp-3-150m` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `microsoft/VibeVoice-1.5B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `microsoft/VibeVoice-ASR` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `microsoft/VibeVoice-ASR-Streaming-7B` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `mistralai/Voxtral-Mini-4B-Realtime-2602` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `mlx-community/SeedVC-MLX` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `mlx-community/mel-roformer-mlx` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `mlx-community/supertonic-3-mlx` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `mlx-community/wavlm-base-plus-mlx` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `MuScriptor/muscriptor-small` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `neuphonic/neutts-2e` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `syvai/hviske-v5.3` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `nvidia/diar_sortformer_4spk-v1` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `nvidia/magpie_tts_multilingual_357m` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `nvidia/nemotron-3.5-asr-streaming-0.6b` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `nvidia/parakeet-tdt-0.6b-v3` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `nvidia/personaplex-7b-v1` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `owensong/Inflect-Micro-v2` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `stabilityai/stable-audio-3-medium` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `stabilityai/stable-audio-3-small-music` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `stabilityai/stable-audio-3-small-sfx` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 1) `quantized_from` -> `third-intelligence/Haas-ja-v1.0` (https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md)
+- (Hop 2) `quantized_from` -> `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice` (https://huggingface.co/Ekam/Libra-TTS)
+- (Hop 2) `finetuned_from` -> `Qwen/Qwen3-1.7B` (https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0)
+- (Hop 2) `finetuned_from` -> `Aratako/Irodori-TTS-500M-v2` (https://huggingface.co/Aratako/Irodori-TTS-500M-v3)
+- (Hop 2) `finetuned_from` -> `Aratako/Irodori-TTS-500M-v2` (https://huggingface.co/Aratako/Irodori-TTS-600M-v3-VoiceDesign)
+- (Hop 2) `finetuned_from` -> `Aratako/Irodori-TTS-v4-Small` (https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small)
+- (Hop 2) `finetuned_from` -> `Aratako/MioCodec-25Hz-24kHz` (https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2)
+- (Hop 2) `finetuned_from` -> `Qwen/Qwen3-1.7B-Base` (https://huggingface.co/Aratako/MioTTS-1.7B)
+- (Hop 2) `finetuned_from` -> `Aratako/Semantic-DACVAE-Japanese` (https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim)
+- (Hop 2) `quantized_from` -> `nvidia/parakeet-tdt-0.6b-v3` (https://huggingface.co/FermionResearch/Phonon-2)
+- (Hop 2) `finetuned_from` -> `KaleComputer/kale-tts-1-base` (https://huggingface.co/KaleComputer/kale-tts-1-nano)
+- (Hop 2) `finetuned_from` -> `KaleComputer/kale-tts-1-base` (https://huggingface.co/KaleComputer/kale-tts-1-tiny)
+- (Hop 3) `finetuned_from` -> `Qwen/Qwen3-1.7B-Base` (https://huggingface.co/Qwen/Qwen3-1.7B)
+- (Hop 3) `finetuned_from` -> `Aratako/Irodori-TTS-600M-v3-VoiceDesign` (https://huggingface.co/Aratako/Irodori-TTS-v4-Small)
+- (Hop 3) `finetuned_from` -> `facebook/dacvae-watermarked` (https://huggingface.co/Aratako/Semantic-DACVAE-Japanese)
+- (Hop 3) `finetuned_from` -> `hexgrad/Kokoro-82M` (https://huggingface.co/KaleComputer/kale-tts-1-base)
+- (Hop 4) `finetuned_from` -> `yl4579/StyleTTS2-LJSpeech` (https://huggingface.co/hexgrad/Kokoro-82M)
+
+## 3. 关联训练数据集
+- 未在元数据中声明训练数据集
+
+## 4. 兼容性分析与证据链
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 myned-ai/pocket-tts-greek 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/myned-ai/pocket-tts-greek
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 kobimusic/dettato 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/kobimusic/dettato
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 kobimusic/dettato-evidence 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/kobimusic/dettato-evidence
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 kobimusic/dettato-grouper 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/kobimusic/dettato-grouper
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 kobimusic/dettato-drums 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/kobimusic/dettato-drums
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 gradium/phonon-40m-fr 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/gradium/phonon-40m-fr
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 gradium/phonon-40m-multilingual 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/gradium/phonon-40m-multilingual
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Reson8/Rumble-2-Flash 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Reson8/Rumble-2-Flash
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ibm-granite/granite-speech-5.0-2b 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ibm-granite/granite-speech-5.0-2b
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 VoxDance-Lab/VoxMel-0.6B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/VoxDance-Lab/VoxMel-0.6B
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 charactr/vocos-mel-24khz 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/charactr/vocos-mel-24khz
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 alibabasglab/MossFormer2_SR_48K 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/alibabasglab/MossFormer2_SR_48K
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 alibabasglab/MossFormer2_SE_48K 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/alibabasglab/MossFormer2_SE_48K
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 alibabasglab/MossFormer2_SS_16K 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/alibabasglab/MossFormer2_SS_16K
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 oruk/orukeet 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/oruk/orukeet
+- **[Conflict] 基模型非商用但衍生模型标为可商用/受限商用** (`R04_BASE_NC_TO_COMMERCIAL`)
+  - 说明：上游基模型 HeartMuLa/MuLaCover (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/HeartMuLa/MuLaCover
+- **[Needs Legal Review] 基模型含自定义/领域用途政策需核验条款传递** (`R07_BASE_CUSTOM_POLICY_PASS`)
+  - 说明：上游基模型 MiniMaxAI/MiniMax-H3 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/MiniMaxAI/MiniMax-H3
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ACE-Step/Ace-Step1.5 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ACE-Step/Ace-Step1.5
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ACE-Step/acestep-v15-base 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ACE-Step/acestep-v15-base
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ConwayResearch/Underdog-Bark-3.0 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ConwayResearch/Underdog-Bark-3.0
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 dots-studio/dots.tts-mf 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/dots-studio/dots.tts-mf
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 dots-studio/dots.tts-soar 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/dots-studio/dots.tts-soar
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 fishaudio/s2-pro 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/fishaudio/s2-pro
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ai-sage/GigaAM-Multilingual 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ai-sage/GigaAM-Multilingual
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ai-sage/GigaAM-Multilingual-v2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ai-sage/GigaAM-Multilingual-v2
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ai-sage/GigaAM-v3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ai-sage/GigaAM-v3
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 IndexTeam/IndexTTS-2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/IndexTeam/IndexTTS-2
+- **[Needs Legal Review] 基模型含自定义/领域用途政策需核验条款传递** (`R07_BASE_CUSTOM_POLICY_PASS`)
+  - 说明：上游基模型 IndexTeam/IndexTTS-2.5 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/IndexTeam/IndexTTS-2.5
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 OpenBMB/VoxCPM2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/OpenBMB/VoxCPM2
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-ASR-0.6B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-ASR-1.7B-hf 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-ForcedAligner-0.6B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-TTS-12Hz-0.6B-Base 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-TTS-12Hz-1.7B-Base 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 Qwen/Qwen3-TTS-Tokenizer-12Hz 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/Qwen/Qwen3-TTS-Tokenizer-12Hz
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 ResembleAI/chatterbox 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/ResembleAI/chatterbox
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 RMSnow/Vevo2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/RMSnow/Vevo2
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 bosonai/higgs-audio-v3-stt 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/bosonai/higgs-audio-v3-stt
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 bosonai/higgs-audio-v3-tts-4b 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/bosonai/higgs-audio-v3-tts-4b
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 k2-fsa/OmniVoice 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/k2-fsa/OmniVoice
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 kyutai/pocket-tts 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/kyutai/pocket-tts
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 llm-jp/llm-jp-3-150m 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/llm-jp/llm-jp-3-150m
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 microsoft/VibeVoice-1.5B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/microsoft/VibeVoice-1.5B
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 microsoft/VibeVoice-ASR 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/microsoft/VibeVoice-ASR
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 microsoft/VibeVoice-ASR-Streaming-7B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 mistralai/Voxtral-Mini-4B-Realtime-2602 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 mlx-community/SeedVC-MLX 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/mlx-community/SeedVC-MLX
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 mlx-community/mel-roformer-mlx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/mlx-community/mel-roformer-mlx
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 mlx-community/supertonic-3-mlx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/mlx-community/supertonic-3-mlx
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 mlx-community/wavlm-base-plus-mlx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/mlx-community/wavlm-base-plus-mlx
+- **[Conflict] 基模型非商用但衍生模型标为可商用/受限商用** (`R04_BASE_NC_TO_COMMERCIAL`)
+  - 说明：上游基模型 MuScriptor/muscriptor-small (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/MuScriptor/muscriptor-small
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 neuphonic/neutts-2e 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/neuphonic/neutts-2e
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 syvai/hviske-v5.3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/syvai/hviske-v5.3
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 nvidia/diar_sortformer_4spk-v1 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/nvidia/diar_sortformer_4spk-v1
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 nvidia/magpie_tts_multilingual_357m 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/nvidia/magpie_tts_multilingual_357m
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 nvidia/nemotron-3.5-asr-streaming-0.6b 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 nvidia/parakeet-tdt-0.6b-v3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 nvidia/personaplex-7b-v1 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/nvidia/personaplex-7b-v1
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 owensong/Inflect-Micro-v2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/owensong/Inflect-Micro-v2
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 stabilityai/stable-audio-3-medium 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/stabilityai/stable-audio-3-medium
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 stabilityai/stable-audio-3-small-music 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/stabilityai/stable-audio-3-small-music
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 stabilityai/stable-audio-3-small-sfx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/stabilityai/stable-audio-3-small-sfx
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 third-intelligence/Haas-ja-v1.0 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/third-intelligence/Haas-ja-v1.0
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 nvidia/parakeet-tdt-0.6b-v3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 facebook/dacvae-watermarked 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/facebook/dacvae-watermarked
+- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
+  - 说明：上游基模型 yl4579/StyleTTS2-LJSpeech 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。
+  - 证据：https://huggingface.co/audio-cpp/audio.cpp-gguf, https://huggingface.co/yl4579/StyleTTS2-LJSpeech

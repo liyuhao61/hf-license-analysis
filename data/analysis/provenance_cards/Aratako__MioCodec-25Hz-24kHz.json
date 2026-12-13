@@ -1,0 +1,86 @@
+{
+  "model_id": "Aratako/MioCodec-25Hz-24kHz",
+  "license": {
+    "entity_id": "Aratako/MioCodec-25Hz-24kHz",
+    "entity_type": "model",
+    "canonical_license": "MIT",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "mit"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "MIT",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "极宽松开源许可，允许商用、微调与闭源再分发，需保留版权声明。"
+    },
+    "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz"
+  },
+  "compatibility": {
+    "model_id": "Aratako/MioCodec-25Hz-24kHz",
+    "canonical_license": "MIT",
+    "commercial_use": "商用",
+    "compatibility_level": "Insufficient Information",
+    "upstream_models_count": 0,
+    "direct_datasets_count": 4,
+    "findings_count": 2,
+    "findings": [
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "mythicinfinity/Libriheavy-HQ",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 Aratako/MioCodec-25Hz-24kHz 引用的训练数据集 mythicinfinity/Libriheavy-HQ 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz",
+          "https://huggingface.co/datasets/mythicinfinity/Libriheavy-HQ"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "amphion/Emilia-Dataset",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 Aratako/MioCodec-25Hz-24kHz 引用的训练数据集 amphion/Emilia-Dataset 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz",
+          "https://huggingface.co/datasets/amphion/Emilia-Dataset"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [],
+  "direct_datasets": [
+    {
+      "dataset_id": "sarulab-speech/mls_sidon",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "dataset_id": "mythicinfinity/Libriheavy-HQ",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "nvidia/hifitts-2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "dataset_id": "amphion/Emilia-Dataset",
+      "license": "Unspecified"
+    }
+  ]
+}
