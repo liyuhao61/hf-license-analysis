@@ -1,0 +1,197 @@
+{
+  "model_id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+  "license": {
+    "entity_id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF"
+  },
+  "compatibility": {
+    "model_id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Insufficient Information",
+    "upstream_models_count": 4,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 1,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 4,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+            "model:unsloth/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+            "model:unsloth/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+            "model:unsloth/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+            "model:unsloth/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+            "model:unsloth/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        }
+      }
+    },
+    "findings_count": 1,
+    "findings": [
+      {
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+        "upstream_type": "reference",
+        "upstream_license": "Apache-2.0",
+        "explanation": "发现 1 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
+        "evidence_urls": [
+          "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+          "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF/blob/main/README.md"
+        ],
+        "evidence_text": "greghavens/kimi-k3-coding-and-debugging-traces",
+        "path": [
+          "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "path": [
+        "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+        "khazarai/Qwen3.5-9B-Kimi-k3-Distilled"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+      "parent_node": "model:khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+      "parent_id": "khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+      "relation": "quantized_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF"
+    },
+    {
+      "path": [
+        "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+        "khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+        "unsloth/Qwen3.5-9B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: unsloth/Qwen3.5-9B",
+      "parent_node": "model:unsloth/Qwen3.5-9B",
+      "parent_id": "unsloth/Qwen3.5-9B",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/khazarai/Qwen3.5-9B-Kimi-k3-Distilled"
+    },
+    {
+      "path": [
+        "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+        "khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+        "unsloth/Qwen3.5-9B",
+        "Qwen/Qwen3.5-9B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3.5-9B",
+      "parent_node": "model:Qwen/Qwen3.5-9B",
+      "parent_id": "Qwen/Qwen3.5-9B",
+      "relation": "finetuned_from",
+      "hop": 3,
+      "evidence_url": "https://huggingface.co/unsloth/Qwen3.5-9B"
+    },
+    {
+      "path": [
+        "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+        "khazarai/Qwen3.5-9B-Kimi-k3-Distilled",
+        "unsloth/Qwen3.5-9B",
+        "Qwen/Qwen3.5-9B",
+        "Qwen/Qwen3.5-9B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3.5-9B-Base",
+      "parent_node": "model:Qwen/Qwen3.5-9B-Base",
+      "parent_id": "Qwen/Qwen3.5-9B-Base",
+      "relation": "finetuned_from",
+      "hop": 4,
+      "evidence_url": "https://huggingface.co/Qwen/Qwen3.5-9B"
+    }
+  ],
+  "dataset_references": [
+    {
+      "source": "model:mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+      "target": "dataset:greghavens/kimi-k3-coding-and-debugging-traces",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+      "evidence_text": "datasets: greghavens/kimi-k3-coding-and-debugging-traces",
+      "confidence": "low"
+    }
+  ],
+  "direct_datasets": []
+}

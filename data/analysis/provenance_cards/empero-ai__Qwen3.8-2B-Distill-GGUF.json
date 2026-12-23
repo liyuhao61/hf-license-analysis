@@ -2,6 +2,21 @@
   "model_id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
   "license": {
     "entity_id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "hf_tag",
@@ -31,63 +46,102 @@
     "model_id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
-    "compatibility_level": "Insufficient Information",
+    "compatibility_level": "Likely Compatible",
     "upstream_models_count": 3,
     "direct_datasets_count": 0,
-    "findings_count": 2,
-    "findings": [
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "empero-ai/Qwen3.8-2B",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 empero-ai/Qwen3.8-2B 许可未声明或未收录，无法完整验证 empero-ai/Qwen3.8-2B-Distill-GGUF 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF",
-          "https://huggingface.co/empero-ai/Qwen3.8-2B"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "Qwen/Qwen3.5-2B",
-        "upstream_type": "base_model(finetuned_from,hop=2)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 Qwen/Qwen3.5-2B 许可未声明或未收录，无法完整验证 empero-ai/Qwen3.8-2B-Distill-GGUF 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF",
-          "https://huggingface.co/Qwen/Qwen3.5-2B"
-        ]
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 3,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:empero-ai/Qwen3.8-2B-Distill",
+            "model:Qwen/Qwen3.5-2B",
+            "model:Qwen/Qwen3.5-2B-Base"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:empero-ai/Qwen3.8-2B-Distill",
+            "model:Qwen/Qwen3.5-2B",
+            "model:Qwen/Qwen3.5-2B-Base"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:empero-ai/Qwen3.8-2B-Distill",
+            "model:Qwen/Qwen3.5-2B",
+            "model:Qwen/Qwen3.5-2B-Base"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:empero-ai/Qwen3.8-2B-Distill",
+            "model:Qwen/Qwen3.5-2B",
+            "model:Qwen/Qwen3.5-2B-Base"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:empero-ai/Qwen3.8-2B-Distill",
+            "model:Qwen/Qwen3.5-2B",
+            "model:Qwen/Qwen3.5-2B-Base"
+          ]
+        }
       }
-    ]
+    },
+    "findings_count": 0,
+    "findings": []
   },
   "upstream_models": [
     {
+      "path": [
+        "empero-ai/Qwen3.8-2B-Distill-GGUF",
+        "empero-ai/Qwen3.8-2B-Distill"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: empero-ai/Qwen3.8-2B",
       "parent_node": "model:empero-ai/Qwen3.8-2B-Distill",
       "parent_id": "empero-ai/Qwen3.8-2B-Distill",
-      "relation": "quantized_from",
-      "hop": 1,
-      "evidence_url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF"
-    },
-    {
-      "parent_node": "model:empero-ai/Qwen3.8-2B",
-      "parent_id": "empero-ai/Qwen3.8-2B",
       "relation": "quantized_from",
       "hop": 1,
       "evidence_url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/blob/main/README.md"
     },
     {
+      "path": [
+        "empero-ai/Qwen3.8-2B-Distill-GGUF",
+        "Qwen/Qwen3.5-2B"
+      ],
+      "confidence": "medium",
+      "evidence_text": "- Base model: [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) (Alibaba Qwen team)",
       "parent_node": "model:Qwen/Qwen3.5-2B",
       "parent_id": "Qwen/Qwen3.5-2B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/blob/main/README.md#L96"
+    },
+    {
+      "path": [
+        "empero-ai/Qwen3.8-2B-Distill-GGUF",
+        "Qwen/Qwen3.5-2B",
+        "Qwen/Qwen3.5-2B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3.5-2B-Base",
+      "parent_node": "model:Qwen/Qwen3.5-2B-Base",
+      "parent_id": "Qwen/Qwen3.5-2B-Base",
       "relation": "finetuned_from",
       "hop": 2,
-      "evidence_url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill"
+      "evidence_url": "https://huggingface.co/Qwen/Qwen3.5-2B"
     }
   ],
+  "dataset_references": [],
   "direct_datasets": []
 }

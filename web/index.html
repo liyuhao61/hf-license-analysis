@@ -1,663 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hugging Face 开源模型供应链与许可证分析原型（第 24 组）</title>
-  <script src="app_data.js"></script>
-  <style>
-    :root {
-      --bg: #F6F5F0;
-      --surface: #FFFFFF;
-      --primary: #235347;
-      --primary-light: #E8F1EE;
-      --accent: #D96B27;
-      --ink: #1F2933;
-      --muted: #5F6C7B;
-      --border: #E2E5E0;
-      --conflict: #C93B3B;
-      --review: #D97706;
-      --insuff: #64748B;
-      --likely: #2A7B6F;
-      --compat: #15803D;
-      --dataset: #2563EB;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.5;
-    }
-    header {
-      background: var(--primary);
-      color: #FFF;
-      padding: 16px 28px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 4px solid var(--accent);
-    }
-    header h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.3px; }
-    header .sub { font-size: 12px; opacity: 0.85; margin-top: 2px; }
-    .badge-group { display: flex; gap: 8px; font-size: 12px; }
-    .badge-pill {
-      background: rgba(255,255,255,0.14);
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.22);
-    }
-    main { max-width: 1420px; margin: 18px auto; padding: 0 22px 28px; }
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-    .kpi {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
-    }
-    .kpi .label { font-size: 12px; color: var(--muted); }
-    .kpi .val { font-size: 24px; font-weight: 700; color: var(--primary); margin-top: 2px; }
-    .kpi .note { font-size: 11px; color: var(--muted); margin-top: 2px; }
-    .kpi.warn .val { color: var(--conflict); }
-    .kpi.amber .val { color: var(--review); }
-
-    .tabs { display: flex; gap: 8px; margin-bottom: 14px; }
-    .tab-btn {
-      padding: 8px 16px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .tab-btn.active {
-      background: var(--primary);
-      color: #FFF;
-      border-color: var(--primary);
-    }
-
-    .panel { display: none; }
-    .panel.active { display: block; }
-
-    .split-layout {
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 16px;
-      align-items: start;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
-    }
-    .card-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .filters {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-    input, select {
-      padding: 7px 10px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 12.5px;
-      font-family: inherit;
-      background: #FFF;
-    }
-    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-    th {
-      text-align: left;
-      padding: 8px 8px;
-      background: var(--primary-light);
-      color: var(--primary);
-      font-weight: 700;
-      border-bottom: 1px solid var(--border);
-    }
-    td {
-      padding: 8px 8px;
-      border-bottom: 1px solid #EFEFEF;
-      vertical-align: middle;
-    }
-    tr.row-item { cursor: pointer; }
-    tr.row-item:hover { background: #F4F8F6; }
-    tr.row-item.selected { background: #E6F2EE; }
-
-    .tag {
-      display: inline-block;
-      padding: 2px 7px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .lvl-Conflict { background: #FEE2E2; color: #991B1B; }
-    .lvl-Needs { background: #FEF3C7; color: #92400E; }
-    .lvl-Insufficient { background: #E2E8F0; color: #334155; }
-    .lvl-Likely { background: #D1FAE5; color: #065F46; }
-    .lvl-Compatible { background: #DCFCE7; color: #166534; }
-
-    .dim-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 6px;
-      margin: 10px 0 14px;
-    }
-    .dim-box {
-      background: #F8FAF9;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 7px 6px;
-      text-align: center;
-    }
-    .dim-box .k { font-size: 10.5px; color: var(--muted); }
-    .dim-box .v { font-size: 12px; font-weight: 700; color: var(--primary); margin-top: 2px; }
-
-    .finding-item {
-      border-left: 3px solid var(--review);
-      background: #FFFBEB;
-      padding: 8px 10px;
-      border-radius: 4px;
-      margin-bottom: 8px;
-      font-size: 12px;
-    }
-    .finding-item.Conflict { border-left-color: var(--conflict); background: #FEF2F2; }
-    .finding-item.Insufficient { border-left-color: var(--insuff); background: #F1F5F9; }
-    .finding-item .rule { font-weight: 700; margin-bottom: 2px; }
-    .finding-item a { color: var(--primary); text-decoration: none; font-size: 11px; }
-
-    .lineage-list { font-size: 12px; margin-bottom: 10px; }
-    .lineage-list li { margin-left: 16px; margin-bottom: 4px; }
-
-    #graph-container {
-      width: 100%;
-      height: 540px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: #FCFBF8;
-      position: relative;
-      overflow: hidden;
-    }
-    #graph-svg { width: 100%; height: 100%; }
-    .legend-bar {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-      font-size: 12px;
-      margin-bottom: 10px;
-      color: var(--muted);
-    }
-    .dot {
-      display: inline-block;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      margin-right: 5px;
-      vertical-align: middle;
-    }
-    .btn-sm {
-      padding: 5px 10px;
-      border-radius: 6px;
-      border: 1px solid var(--primary);
-      background: #FFF;
-      color: var(--primary);
-      font-size: 12px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-    .btn-sm:hover { background: var(--primary); color: #FFF; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>模型谱系与许可证分析 | 第 24 组</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
   <header>
-    <div>
-      <h1>Hugging Face 开源模型供应链与许可证分析原型（MVP v0.2）</h1>
-      <div class="sub">《开源软件开发导论》第 24 组 · 实践 4-2 · 数据快照采集时间：<span id="snap-time"></span></div>
+    <div class="top">
+      <div><small>Hugging Face　 /　开源软件开发导论　·　第 24 组</small>
+        <h1>模型谱系与许可证分析</h1>
+      </div>
+      <div id="status" role="status">正在读取样本…</div>
     </div>
-    <div class="badge-group">
-      <span class="badge-pill">分层抽样 + 1 跳基模型闭环</span>
-      <span class="badge-pill">五维结构化画像</span>
-      <span class="badge-pill">五级兼容规则引擎</span>
-    </div>
+    <nav aria-label="工作区">
+      <button data-view="explore" aria-pressed="true">模型与数据集</button>
+      <button data-view="network">供应链图谱</button>
+      <button data-view="review">风险与证据</button>
+      <button data-view="stats">样本统计</button>
+    </nav>
   </header>
-
-  <main>
-    <section class="kpi-grid" id="kpi-grid"></section>
-
-    <div class="tabs">
-      <button class="tab-btn active" onclick="switchTab('explorer', this)">1. 模型列表与兼容报告</button>
-      <button class="tab-btn" onclick="switchTab('network', this)">2. 交互式供应链网络图谱</button>
-      <button class="tab-btn" onclick="switchTab('conflicts', this)">3. 高风险冲突与多源差异清单</button>
-    </div>
-
-    <!-- Tab 1: Explorer -->
-    <section id="tab-explorer" class="panel active">
-      <div class="split-layout">
-        <div class="card">
-          <div class="card-title">
-            <span>模型检索与风险筛选</span>
-            <span id="table-count" style="font-size:12px;color:var(--muted);font-weight:400;"></span>
-          </div>
-          <div class="filters">
-            <input id="q-search" type="text" placeholder="搜索模型 ID / 作者 / 任务..." oninput="renderTable()" />
-            <select id="q-level" onchange="renderTable()">
-              <option value="">全部兼容等级</option>
-              <option value="Conflict">Conflict（冲突）</option>
-              <option value="Needs Legal Review">Needs Legal Review</option>
-              <option value="Insufficient Information">Insufficient Information</option>
-              <option value="Likely Compatible">Likely Compatible</option>
-              <option value="Compatible">Compatible</option>
-            </select>
-            <select id="q-comm" onchange="renderTable()">
-              <option value="">全部商用范围</option>
-              <option value="商用">商用</option>
-              <option value="受限商用">受限商用</option>
-              <option value="非商用">非商用</option>
-              <option value="未声明">未声明</option>
-            </select>
-            <select id="q-lic" onchange="renderTable()">
-              <option value="">全部许可证</option>
-            </select>
-          </div>
-          <div style="max-height:520px;overflow-y:auto;">
-            <table>
-              <thead>
-                <tr>
-                  <th>模型 ID</th>
-                  <th>规范化许可</th>
-                  <th>商用性</th>
-                  <th>上游/数据</th>
-                  <th>兼容等级</th>
-                </tr>
-              </thead>
-              <tbody id="model-tbody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="card" id="detail-card">
-          <div class="card-title">
-            <span>模型详情与合规证据链</span>
-            <button class="btn-sm" onclick="downloadCurrentCard()">导出出处卡片 (MD)</button>
-          </div>
-          <div id="detail-body"></div>
-        </div>
+  <main hidden>
+    <section id="explore">
+      <div class="toolbar">
+        <div class="toggle"><button data-kind="model" aria-pressed="true">模型</button><button data-kind="dataset">数据集</button></div>
+        <input id="search" type="search" placeholder="搜索名称、作者或任务" aria-label="搜索名称、作者或任务">
+        <select id="level" aria-label="兼容等级"></select>
+        <select id="license" aria-label="许可证"></select>
+        <select id="commercial" aria-label="商用范围"></select>
+        <button id="more" aria-expanded="false">更多筛选</button>
+        <button id="reset">重置</button>
+      </div>
+      <div class="toolbar" id="advanced" hidden>
+        <select id="task" aria-label="任务"></select>
+        <select id="author" aria-label="作者"></select>
+        <input id="minimum" type="number" min="0" placeholder="最低下载量" aria-label="最低下载量">
+      </div>
+      <div class="split">
+        <section class="panel results">
+          <div class="row"><strong id="count" aria-live="polite"></strong><span>按下载量排序</span></div>
+          <div class="scroll"><table><thead><tr><th id="entityLabel">模型</th><th>许可证</th><th id="resultLabel">兼容等级</th></tr></thead>
+          <tbody id="rows"></tbody></table></div>
+          <div class="row"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+        </section>
+        <article id="detail" class="panel"></article>
       </div>
     </section>
-
-    <!-- Tab 2: Network -->
-    <section id="tab-network" class="panel">
-      <div class="card">
-        <div class="card-title">
-          <span>代表性供应链子图（模型—基模型—训练数据集多跳谱系）</span>
-          <div style="display:flex;gap:8px;align-items:center;">
-            <select id="net-focus" onchange="renderNetwork()" style="min-width:260px;">
-              <option value="showcase">精选典型谱系视图（多跳链 + 冲突链 + 热门基座）</option>
-              <option value="model:audio-cpp/audio.cpp-gguf">4 跳音频量化链 (audio.cpp-gguf)</option>
-              <option value="model:ASLP-lab/YingMusic-Singer-Plus">冲突案例链 (YingMusic-Singer-Plus)</option>
-              <option value="model:unsloth/Llama-3.1-8B-Instruct-bnb-4bit">Llama-3.1 衍生链 (2-hop)</option>
-              <option value="model:autogluon/chronos-2">Chronos-2 数据集声明冲突链</option>
-              <option value="model:HuggingFaceH4/zephyr-7b-beta">Zephyr-7B 模型-数据兼容链</option>
-            </select>
-          </div>
-        </div>
-        <div class="legend-bar">
-          <span><i class="dot" style="background:var(--conflict)"></i>Conflict 冲突模型</span>
-          <span><i class="dot" style="background:var(--review)"></i>Needs Legal Review 需审查</span>
-          <span><i class="dot" style="background:var(--insuff)"></i>Insufficient Info 信息不足</span>
-          <span><i class="dot" style="background:var(--compat)"></i>Compatible / Likely 兼容</span>
-          <span><i class="dot" style="background:var(--dataset)"></i>训练数据集节点 (Dataset)</span>
-        </div>
-        <div id="graph-container">
-          <svg id="graph-svg" viewBox="0 0 1160 520"></svg>
-        </div>
+    <section id="network" hidden>
+      <div class="toolbar">
+        <input id="focus" list="entities" placeholder="搜索模型或数据集" aria-label="图谱中心">
+        <datalist id="entities"></datalist>
+        <button id="locate" class="primary">定位</button>
+        <select id="hops" aria-label="查询深度"><option value="1">一跳</option><option value="2">两跳</option></select>
+        <select id="relation" aria-label="关系类型"></select>
+        <button id="back">返回上一节点</button>
+      </div>
+      <div class="panel">
+        <div class="row"><strong id="graphTitle"></strong><span id="graphCount"></span></div>
+        <div class="legend">箭头指向来源。蓝边表示数据集，模型的红、橙、灰、绿边依次表示潜在冲突、需复核、信息不足和兼容或可能兼容。点击节点切换中心，点击关系查看证据。</div>
+        <div id="graph"></div>
+        <div class="row"><button id="gprev">上一组</button><span id="gpage"></span><button id="gnext">下一组</button></div>
+        <div id="edgeEvidence" role="status"></div>
       </div>
     </section>
-
-    <!-- Tab 3: Conflicts -->
-    <section id="tab-conflicts" class="panel">
-      <div class="split-layout">
-        <div class="card">
-          <div class="card-title">高风险冲突案例（Conflict）</div>
-          <div id="conflict-list"></div>
-        </div>
-        <div class="card">
-          <div class="card-title">多源许可声明差异（平台标签 vs 卡片正文）</div>
-          <div id="discrepancy-list"></div>
-        </div>
+    <section id="review" hidden>
+      <div class="toolbar">
+        <input id="reviewQuery" type="search" aria-label="搜索风险记录" placeholder="搜索模型、上游或说明">
+        <select id="reviewLevel" aria-label="提示等级"></select>
+        <select id="rule" aria-label="规则编号"></select>
+        <button id="differences" aria-pressed="false">许可来源差异</button>
+        <button id="exportList">导出筛选结果</button>
+      </div>
+      <div class="panel">
+        <div class="row"><strong id="findingCount"></strong><span>点击名称查阅详情</span></div>
+        <div id="findings"></div>
+        <div class="row"><button id="rprev">上一页</button><span id="rpage"></span><button id="rnext">下一页</button></div>
       </div>
     </section>
+    <section id="stats" hidden></section>
+    <footer>结果基于样本快照及规则筛查。许可适用范围、额外授权与数据用途需结合原始证据复核。</footer>
   </main>
-
-  <script>
-    const DATA = window.HF_ANALYSIS_DATA;
-    let selectedModelId = null;
-
-    function lvlClass(lvl) {
-      if (lvl === 'Conflict') return 'lvl-Conflict';
-      if (lvl === 'Needs Legal Review') return 'lvl-Needs';
-      if (lvl === 'Insufficient Information') return 'lvl-Insufficient';
-      if (lvl === 'Likely Compatible') return 'lvl-Likely';
-      return 'lvl-Compatible';
-    }
-
-    function lvlColor(node) {
-      if (node.type === 'dataset') return '#2563EB';
-      const l = node.compatibility_level;
-      if (l === 'Conflict') return '#C93B3B';
-      if (l === 'Needs Legal Review') return '#D97706';
-      if (l === 'Insufficient Information') return '#64748B';
-      return '#15803D';
-    }
-
-    function switchTab(name, btn) {
-      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('tab-' + name).classList.add('active');
-      if (btn) btn.classList.add('active');
-      if (name === 'network') renderNetwork();
-    }
-
-    function init() {
-      const ov = DATA.summary.overview;
-      const gs = DATA.summary.graph_stats;
-      document.getElementById('snap-time').textContent = DATA.summary.collected_at;
-
-      const kpis = [
-        { label: '已采集模型', val: ov.models_count, note: `含基模型关系 ${ov.models_with_base_model} 个` },
-        { label: '已采集数据集', val: ov.datasets_count, note: `数据集缺失率 ${ov.dataset_unspecified_rate_pct}%`, cls: 'amber' },
-        { label: '供应链图谱规模', val: `${gs.total_nodes} / ${gs.total_edges}`, note: `节点 / 边（最深 ${gs.max_derivation_depth} 跳）` },
-        { label: '高风险冲突', val: ov.conflict_models_count, note: `检出风险规则 ${ov.total_findings} 条`, cls: 'warn' },
-        { label: '需法律复核', val: ov.needs_review_models_count, note: '含定制 AI/RAIL 许可', cls: 'amber' },
-        { label: '兼容 / 基本兼容', val: ov.compatible_models_count + ov.likely_compatible_models_count, note: `信息不足 ${ov.insufficient_info_models_count} 个` },
-      ];
-      document.getElementById('kpi-grid').innerHTML = kpis.map(k => `
-        <div class="kpi ${k.cls || ''}">
-          <div class="label">${k.label}</div>
-          <div class="val">${k.val}</div>
-          <div class="note">${k.note}</div>
-        </div>
-      `).join('');
-
-      // Populate license dropdown
-      const lics = Object.keys(DATA.summary.model_license_distribution);
-      const sel = document.getElementById('q-lic');
-      lics.forEach(l => {
-        const opt = document.createElement('option');
-        opt.value = l;
-        opt.textContent = `${l} (${DATA.summary.model_license_distribution[l]})`;
-        sel.appendChild(opt);
-      });
-
-      // Default select a rich interesting model (Conflict case!)
-      const conflictM = DATA.models.find(m => m.id === 'ASLP-lab/YingMusic-Singer-Plus') || DATA.models[0];
-      selectedModelId = conflictM.id;
-      renderTable();
-      renderDetail(conflictM);
-      renderConflictsTab();
-      renderNetwork();
-    }
-
-    function renderTable() {
-      const q = document.getElementById('q-search').value.toLowerCase().trim();
-      const lvl = document.getElementById('q-level').value;
-      const comm = document.getElementById('q-comm').value;
-      const lic = document.getElementById('q-lic').value;
-
-      // Sort conflicts & interesting models to top when unfiltered
-      const prio = { 'Conflict': 0, 'Needs Legal Review': 1, 'Insufficient Information': 2, 'Compatible': 3, 'Likely Compatible': 4 };
-      const filtered = DATA.models.filter(m => {
-        if (q && !(m.id.toLowerCase().includes(q) || m.author.toLowerCase().includes(q) || m.task.toLowerCase().includes(q))) return false;
-        if (lvl && m.compatibility_level !== lvl) return false;
-        if (comm && m.profile.commercial_use !== comm) return false;
-        if (lic && m.license !== lic) return false;
-        return true;
-      }).sort((a, b) => (prio[a.compatibility_level] - prio[b.compatibility_level]) || (b.downloads - a.downloads));
-
-      document.getElementById('table-count').textContent = `显示 ${Math.min(filtered.length, 60)} / 共 ${filtered.length} 条`;
-      document.getElementById('model-tbody').innerHTML = filtered.slice(0, 60).map(m => `
-        <tr class="row-item ${m.id === selectedModelId ? 'selected' : ''}" onclick="selectModel('${m.id.replace(/'/g, "\\'")}')">
-          <td><strong>${m.id}</strong><div style="font-size:11px;color:var(--muted)">${m.task} · ↓${m.downloads.toLocaleString()}</div></td>
-          <td>${m.license}</td>
-          <td>${m.profile.commercial_use}</td>
-          <td>${m.upstream.length} 基 / ${m.datasets.length} 数</td>
-          <td><span class="tag ${lvlClass(m.compatibility_level)}">${m.compatibility_level}</span></td>
-        </tr>
-      `).join('');
-    }
-
-    function selectModel(mid) {
-      selectedModelId = mid;
-      const m = DATA.models.find(x => x.id === mid);
-      renderTable();
-      if (m) renderDetail(m);
-    }
-
-    function renderDetail(m) {
-      const p = m.profile;
-      const upHtml = m.upstream.length
-        ? `<ul class="lineage-list">${m.upstream.slice(0, 6).map(u => `<li><code>${u.relation}</code> (Hop ${u.hop}) → <strong>${u.parent_id}</strong></li>`).join('')}</ul>`
-        : `<p style="font-size:12px;color:var(--muted);margin-bottom:10px;">未声明上游基模型</p>`;
-      const dsHtml = m.datasets.length
-        ? `<ul class="lineage-list">${m.datasets.slice(0, 6).map(d => `<li><strong>${d.id}</strong>（许可：<code>${d.license}</code>）</li>`).join('')}</ul>`
-        : `<p style="font-size:12px;color:var(--muted);margin-bottom:10px;">未声明直接训练数据集</p>`;
-      const findHtml = m.findings.length
-        ? m.findings.slice(0, 5).map(f => `
-          <div class="finding-item ${f.level === 'Conflict' ? 'Conflict' : (f.level === 'Insufficient Information' ? 'Insufficient' : '')}">
-            <div class="rule">[${f.level}] ${f.rule_name} (${f.rule_id})</div>
-            <div>${f.explanation}</div>
-            <div style="margin-top:4px;">证据：${f.evidence_urls.map(u => `<a href="${u}" target="_blank">${u}</a>`).join(' · ')}</div>
-          </div>
-        `).join('')
-        : `<div style="padding:10px;background:#ECFDF5;border-radius:6px;font-size:12px;color:#065F46;">未检出冲突或高风险项，依据当前可获取元数据判定为 ${m.compatibility_level}。</div>`;
-
-      document.getElementById('detail-body').innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
-          <div>
-            <div style="font-size:15px;font-weight:700;color:var(--ink);">${m.id}</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:2px;">规范化许可：<strong>${m.license}</strong>（来源：${m.license_source}）</div>
-          </div>
-          <span class="tag ${lvlClass(m.compatibility_level)}">${m.compatibility_level}</span>
-        </div>
-        <div class="dim-grid">
-          <div class="dim-box"><div class="k">使用范围</div><div class="v">${p.commercial_use}</div></div>
-          <div class="dim-box"><div class="k">署名要求</div><div class="v">${p.attribution}</div></div>
-          <div class="dim-box"><div class="k">相同共享</div><div class="v">${p.share_alike}</div></div>
-          <div class="dim-box"><div class="k">衍生限制</div><div class="v">${p.derivative_restrictions}</div></div>
-          <div class="dim-box"><div class="k">领域限制</div><div class="v">${p.field_restrictions}</div></div>
-        </div>
-        <div style="font-size:12.5px;font-weight:700;color:var(--primary);margin-bottom:4px;">上游基模型谱系 (${m.upstream.length})</div>
-        ${upHtml}
-        <div style="font-size:12.5px;font-weight:700;color:var(--primary);margin-bottom:4px;">关联训练数据集 (${m.datasets.length})</div>
-        ${dsHtml}
-        <div style="font-size:12.5px;font-weight:700;color:var(--primary);margin-bottom:6px;">兼容风险与证据链 (${m.findings.length})</div>
-        ${findHtml}
-      `;
-    }
-
-    function renderConflictsTab() {
-      const conflicts = DATA.summary.top_conflict_cases;
-      document.getElementById('conflict-list').innerHTML = conflicts.map(c => `
-        <div class="finding-item Conflict">
-          <div class="rule">[${c.rule_id}] ${c.model_id} (${c.model_license}) ← ${c.upstream_entity} (${c.upstream_license})</div>
-          <div>${c.explanation}</div>
-        </div>
-      `).join('');
-
-      const discs = DATA.summary.top_discrepancy_cases;
-      document.getElementById('discrepancy-list').innerHTML = discs.slice(0, 10).map(d => `
-        <div class="finding-item ${d.discrepancy_type === 'tag_permissive_readme_restrictive' ? 'Conflict' : ''}">
-          <div class="rule">[${d.entity_type}] ${d.entity_id} → ${d.canonical_license}</div>
-          <div>${d.discrepancy_detail}</div>
-        </div>
-      `).join('');
-    }
-
-    function renderNetwork() {
-      const focus = document.getElementById('net-focus').value;
-      const svg = document.getElementById('graph-svg');
-      const nodeMap = new Map(DATA.network.nodes.map(n => [n.id, n]));
-      const allEdges = DATA.network.edges;
-
-      let subNodes = [];
-      let subEdges = [];
-
-      if (focus === 'showcase') {
-        // Curated clean layered showcase of 4 real multi-hop & conflict lineages from our live snapshot!
-        const showcaseIds = [
-          // Chain 1: 4-hop TTS lineage
-          'model:audio-cpp/audio.cpp-gguf',
-          'model:KaleComputer/kale-tts-1-tiny',
-          'model:KaleComputer/kale-tts-1-base',
-          'model:hexgrad/Kokoro-82M',
-          'model:yl4579/StyleTTS2-LJSpeech',
-          'model:HeartMuLa/MuLaCover',
-          'dataset:KaleComputer/kale-tts-1-data',
-          // Chain 2: Direct NC dataset conflict
-          'model:ASLP-lab/YingMusic-Singer-Plus',
-          'dataset:ASLP-lab/LyricEditBench',
-          // Chain 3: Llama-3.1 quantization chain
-          'model:unsloth/Llama-3.1-8B-Instruct-bnb-4bit',
-          'model:bartowski/Meta-Llama-3.1-8B-Instruct-GGUF',
-          'model:meta-llama/Llama-3.1-8B-Instruct',
-          'model:meta-llama/Llama-3.1-8B',
-          // Chain 4: Chronos-2 dataset discrepancy chain
-          'model:autogluon/chronos-2',
-          'dataset:Salesforce/GiftEvalPretrain',
-          'dataset:autogluon/chronos_datasets',
-          // Chain 5: Zephyr-7B clean permissive chain
-          'model:HuggingFaceH4/zephyr-7b-beta',
-          'model:mistralai/Mistral-7B-v0.1',
-          'dataset:HuggingFaceH4/ultrachat_200k',
-        ];
-        const keep = new Set(showcaseIds.filter(id => nodeMap.has(id)));
-        subNodes = [...keep].map(id => nodeMap.get(id));
-        subEdges = allEdges.filter(e => keep.has(e.source) && keep.has(e.target));
-      } else {
-        const visited = new Set([focus]);
-        let frontier = [focus];
-        for (let h = 0; h < 2; h++) {
-          const next = [];
-          allEdges.forEach(e => {
-            if (visited.has(e.source) && !visited.has(e.target) && visited.size < 22) {
-              visited.add(e.target); next.push(e.target);
-            } else if (visited.has(e.target) && !visited.has(e.source) && visited.size < 22) {
-              visited.add(e.source); next.push(e.source);
-            }
-          });
-          frontier = next;
-        }
-        subNodes = [...visited].map(id => nodeMap.get(id)).filter(Boolean);
-        subEdges = allEdges.filter(e => visited.has(e.source) && visited.has(e.target));
-      }
-
-      // Deterministic clean layered layout (Datasets left, Base models mid-left, Finetunes mid-right, Quantized right)
-      const colOf = (n) => {
-        if (n.type === 'dataset') return 0;
-        const outRels = subEdges.filter(e => e.source === n.id).map(e => e.relation);
-        const inRels = subEdges.filter(e => e.target === n.id).map(e => e.relation);
-        if (outRels.includes('quantized_from')) return 3;
-        if (outRels.includes('finetuned_from') || outRels.includes('derived_from')) return 2;
-        if (inRels.length > 0) return 1;
-        return 2;
-      };
-      const cols = [[], [], [], []];
-      subNodes.forEach(n => cols[colOf(n)].push(n));
-
-      const pos = new Map();
-      const colX = [155, 445, 735, 1005];
-      cols.forEach((arr, ci) => {
-        const step = 450 / (arr.length + 1);
-        arr.forEach((n, i) => {
-          pos.set(n.id, { x: colX[ci], y: 45 + step * (i + 1) });
-        });
-      });
-
-      const headers = ['训练数据集 (Dataset)', '上游基模型 (Base Model)', '微调 / 衍生模型', '量化 / 聚合模型'];
-      let svgHtml = `
-        <defs>
-          <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#8A98A8" />
-          </marker>
-          <marker id="arrow-red" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#C93B3B" />
-          </marker>
-        </defs>
-      `;
-      headers.forEach((h, i) => {
-        svgHtml += `<text x="${colX[i]}" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#235347">${h}</text>`;
-        svgHtml += `<line x1="${colX[i]}" y1="32" x2="${colX[i]}" y2="505" stroke="#EAECE7" stroke-dasharray="4 4" />`;
-      });
-
-      // Draw edges
-      subEdges.forEach(e => {
-        const a = pos.get(e.source);
-        const b = pos.get(e.target);
-        if (!a || !b) return;
-        const srcNode = nodeMap.get(e.source);
-        const tgtNode = nodeMap.get(e.target);
-        const isHot = (srcNode && srcNode.compatibility_level === 'Conflict') && (tgtNode && (tgtNode.license.includes('NC') || tgtNode.id.includes('LyricEditBench')));
-        const mx = (a.x + b.x) / 2;
-        const my = (a.y + b.y) / 2 - 12;
-        svgHtml += `<path d="M ${a.x} ${a.y} Q ${mx} ${my} ${b.x} ${b.y}" fill="none" stroke="${isHot ? '#C93B3B' : '#94A3B8'}" stroke-width="${isHot ? 2.4 : 1.4}" stroke-opacity="0.82" marker-end="url(#${isHot ? 'arrow-red' : 'arrow'})" />`;
-        svgHtml += `<text x="${mx}" y="${my + 3}" text-anchor="middle" font-size="9.5" fill="${isHot ? '#B91C1C' : '#64748B'}">${e.relation}</text>`;
-      });
-
-      // Draw nodes
-      subNodes.forEach(n => {
-        const p = pos.get(n.id);
-        const fill = lvlColor(n);
-        const shortName = n.label.length > 25 ? n.label.slice(0, 23) + '…' : n.label;
-        const shortLvl = n.type === 'dataset' ? 'Dataset'
-          : n.compatibility_level.replace('Insufficient Information', 'Insufficient Info').replace('Needs Legal Review', 'Needs Review');
-        svgHtml += `
-          <g style="cursor:pointer" onclick="if('${n.type}'==='model'){selectModel('${n.label.replace(/'/g, "\\'")}');}">
-            <rect x="${p.x - 108}" y="${p.y - 20}" width="216" height="40" rx="8" fill="#FFFFFF" stroke="${fill}" stroke-width="2.2" />
-            <circle cx="${p.x - 94}" cy="${p.y}" r="5.2" fill="${fill}" />
-            <text x="${p.x - 82}" y="${p.y - 3}" font-size="10.2" font-weight="700" fill="#1F2933">${shortName}</text>
-            <text x="${p.x - 82}" y="${p.y + 12}" font-size="9.2" fill="#5F6C7B">${n.license} · ${shortLvl}</text>
-          </g>
-        `;
-      });
-
-      svg.innerHTML = svgHtml;
-    }
-
-    function downloadCurrentCard() {
-      const m = DATA.models.find(x => x.id === selectedModelId);
-      if (!m) return;
-      const md = `# 模型—数据集出处卡片：${m.id}\n\n- 规范化许可：${m.license}\n- 综合兼容等级：${m.compatibility_level}\n- 使用范围：${m.profile.commercial_use}\n- 链接：${m.url}\n`;
-      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = m.id.replace(/\//g, '__') + '.md';
-      a.click();
-    }
-
-    init();
-    if (window.location.hash === '#network') {
-      switchTab('network', document.querySelectorAll('.tab-btn')[1]);
-    } else if (window.location.hash === '#conflicts') {
-      switchTab('conflicts', document.querySelectorAll('.tab-btn')[2]);
-    }
-  </script>
 </body>
 </html>

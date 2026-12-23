@@ -23,6 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build_graph import build_supply_chain_graph
+from export_sqlite import export_database
+from collect_hf import rebuild_relations, export_tables
 from compatibility_analyzer import evaluate_model_compatibility
 from license_normalizer import extract_entity_license_record
 
@@ -70,23 +72,33 @@ def render_provenance_card_md(
         f"| 衍生限制 | {prof.get('derivative_restrictions')} |",
         f"| 领域限制 | {prof.get('field_restrictions')} |",
         "",
+        f"许可候选：{', '.join(lic_rec['license_candidates']) or '未识别'}。{lic_rec['discrepancy_detail']}",
+        "",
         "## 2. 上游基模型谱系",
     ]
+    terms = compat["upstream_terms"]
+    if terms["count"]:
+        labels = ("商用", "署名", "相同方式共享", "衍生", "用途")
+        values = [item["value"] for item in terms["dimensions"].values()]
+        lines.append("上游已知条件中各维度最严格的一项为 " + "、".join(f"{k} {v}" for k, v in zip(labels, values))
+                     + f"。其中 {len(terms['unresolved'])} 项上游仍需核实。是否适用于当前权重需分别确认。")
+        lines.append("")
     if upstream:
         for u in upstream:
-            lines.append(f"- (Hop {u['hop']}) `{u['relation']}` -> `{u['parent_id']}` ({u['evidence_url']})")
+            lines.append(f"- {' → '.join(u['path'])} (Hop {u['hop']}) `{u['relation']}` -> `{u['parent_id']}` ({u['evidence_url']})")
     else:
         lines.append("- 未在元数据中声明上游基模型")
 
     lines.append("")
-    lines.append("## 3. 关联训练数据集")
+    lines.append("## 3. 数据集引用和用途")
     if datasets:
         for e in datasets:
             did = e["target"].replace("dataset:", "", 1)
             dlic = dataset_lic_map.get(did, {}).get("canonical_license", "Unspecified")
-            lines.append(f"- `{did}` — 许可证：`{dlic}`")
+            role = {"trained_on": "训练", "evaluated_on": "评测", "dataset_reference": "用途待核实"}[e["relation"]]
+            lines.append(f"- `{did}` · `{dlic}` [{role}]({e.get('evidence_url', '')})")
     else:
-        lines.append("- 未在元数据中声明训练数据集")
+        lines.append("- 当前快照缺少明确的训练用途证据")
 
     lines.append("")
     lines.append("## 4. 兼容性分析与证据链")
@@ -103,6 +115,8 @@ def render_provenance_card_md(
 
 def main() -> None:
     snap = json.loads(RAW_SNAPSHOT.read_text(encoding="utf-8"))
+    rebuild_relations(snap)
+    export_tables(snap)
     models = snap["models"]
     datasets = snap["datasets"]
     ds_edges = snap["model_dataset_edges"]
@@ -167,7 +181,9 @@ def main() -> None:
         if cid in model_lic_map and pid in model_lic_map:
             clic = model_lic_map[cid]["canonical_license"]
             plic = model_lic_map[pid]["canonical_license"]
-            if clic == plic:
+            if clic == plic == "Unspecified":
+                shift_stats["双方均缺失"] += 1
+            elif clic == plic:
                 shift_stats["保持一致"] += 1
             elif clic == "Unspecified":
                 shift_stats["衍生模型缺失声明"] += 1
@@ -188,12 +204,41 @@ def main() -> None:
     models_with_base = sum(1 for r in compat_results if r["upstream_models_count"] > 0)
     models_with_ds = sum(1 for r in compat_results if r["direct_datasets_count"] > 0)
 
+    dataset_roles = Counter(e["relation_type"] for e in ds_edges)
+    train_edges = [e for e in ds_edges if e["relation_type"] == "trained_on"]
+    covered = [e for e in train_edges if e["dataset_id"] in dataset_lic_map]
+    linked = {e["dataset_id"] for e in covered}
+    degree = Counter(e["child_model_id"] for e in mm_edges)
+    pairs = [e for e in mm_edges if e["parent_model_id"] in model_lic_map]
+    non_aggregate = [e for e in pairs if degree[e["child_model_id"]] <= 8]
+    def compare_pair(edge):
+        return (model_lic_map[edge["child_model_id"]]["canonical_license"],
+                model_lic_map[edge["parent_model_id"]]["canonical_license"])
+
+    comparable = [compare_pair(e) for e in non_aggregate
+                  if not {"Unspecified", "Custom/Other"}.intersection(compare_pair(e))]
     summary = {
+        "base_collected_at": snap.get("base_collected_at", snap["collected_at"]),
+        "dataset_roles": dict(dataset_roles),
+        "coverage": {
+            "training_edges_resolved": len(covered),
+            "training_dataset_ids_resolved": len(linked),
+            "training_dataset_ids_missing_license": sum(dataset_lic_map[k]["canonical_license"] == "Unspecified" for k in linked),
+            "parent_edges_resolved": len(pairs),
+            "aggregate_model_count": sum(n > 8 for n in degree.values()),
+            "comparable_nonaggregate_pairs": len(comparable),
+            "different_nonaggregate_pairs": sum(a != b for a,b in comparable),
+            "readme_count": sum(bool(row.get("_readme_text")) for row in models + datasets),
+            "license_file_count": sum(bool(row.get("_license_text")) for row in models + datasets),
+            "alias_count": sum(len(mapping) for mapping in snap.get("aliases", {}).values()),
+            "text_parent_edges": sum(e["source"].startswith("readme") for e in mm_edges),
+        },
         "collected_at": snap["collected_at"],
         "overview": {
             "models_count": len(models),
             "datasets_count": len(datasets),
             "model_dataset_edges": len(ds_edges),
+            "training_edges": len(train_edges),
             "model_model_edges": len(mm_edges),
             "models_with_base_model": models_with_base,
             "models_with_dataset": models_with_ds,
@@ -256,7 +301,7 @@ def main() -> None:
             "rule_id", "rule_name", "upstream_entity", "upstream_type",
             "upstream_license", "explanation", "evidence_urls"
         ]
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer = csv.DictWriter(f, lineterminator="\n", fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(all_findings_flat)
 
@@ -270,11 +315,15 @@ def main() -> None:
         ),
         reverse=True,
     )[:15]
+    # Keep the case studies available even when their risk level changes.
+    case_studies = set((ROOT / "docs" / "case_studies.txt").read_text(encoding="utf-8").splitlines())
+    ranked_for_cards += [m for m in models if m["id"] in case_studies and m not in ranked_for_cards]
     for m in ranked_for_cards:
         mid = m["id"]
         up = graph.get_upstream_base_models(mid)
         ds = graph.get_direct_datasets(mid)
-        md = render_provenance_card_md(m, model_lic_map[mid], compat_map[mid], up, ds, dataset_lic_map)
+        refs = [e for e in graph.out_adj[f"model:{mid}"] if e["target"].startswith("dataset:")]
+        md = render_provenance_card_md(m, model_lic_map[mid], compat_map[mid], up, refs, dataset_lic_map)
         fname = sanitize_filename(mid)
         (CARDS_DIR / f"{fname}.md").write_text(md, encoding="utf-8")
         card_json = {
@@ -282,6 +331,7 @@ def main() -> None:
             "license": model_lic_map[mid],
             "compatibility": compat_map[mid],
             "upstream_models": up,
+            "dataset_references": refs,
             "direct_datasets": [
                 {
                     "dataset_id": e["target"].replace("dataset:", "", 1),
@@ -309,6 +359,8 @@ def main() -> None:
             "likes": m.get("likes") or 0,
             "license": lr["canonical_license"],
             "license_source": lr["primary_source"],
+            "evidence": lr,
+            "references": [e for e in graph.out_adj[f"model:{mid}"] if e["target"].startswith("dataset:")],
             "raw_tags": lr["raw_tag_licenses"],
             "readme_licenses": lr["readme_detected_licenses"],
             "discrepancy_type": lr["discrepancy_type"],
@@ -316,6 +368,7 @@ def main() -> None:
             "profile": lr["profile"],
             "compatibility_level": cr["compatibility_level"],
             "findings": cr["findings"],
+            "upstream_terms": cr["upstream_terms"],
             "upstream": up,
             "datasets": [
                 {
@@ -332,16 +385,19 @@ def main() -> None:
     connected_nodes: set[str] = set()
     viz_edges = []
     for e in graph.edges:
-        if e["relation"] in ("trained_on", "finetuned_from", "quantized_from", "merged_from", "distilled_from", "converted_from", "derived_from"):
+        if e["relation"] in ("trained_on", "dataset_reference", "evaluated_on", "finetuned_from", "quantized_from", "merged_from", "distilled_from", "converted_from", "derived_from"):
             connected_nodes.add(e["source"])
             connected_nodes.add(e["target"])
             viz_edges.append({
                 "source": e["source"],
                 "target": e["target"],
                 "relation": e["relation"],
+                "confidence": e.get("confidence"),
+                "evidence_url": e.get("evidence_url"),
+                "evidence_text": e.get("evidence_text"),
             })
     viz_nodes = []
-    for nid in connected_nodes:
+    for nid in sorted(connected_nodes):
         nd = graph.nodes[nid]
         viz_nodes.append({
             "id": nid,
@@ -363,6 +419,9 @@ def main() -> None:
                 "downloads": d.get("downloads") or 0,
                 "likes": d.get("likes") or 0,
                 "license": dataset_lic_map[d["id"]]["canonical_license"],
+                "evidence": dataset_lic_map[d["id"]],
+                "task": ", ".join(t[16:] for t in d.get("tags", []) if t.startswith("task_categories:")),
+                "consumers": [e for e in graph.in_adj[f"dataset:{d['id']}"] if e["source"].startswith("model:")],
                 "profile": dataset_lic_map[d["id"]]["profile"],
                 "discrepancy_type": dataset_lic_map[d["id"]]["discrepancy_type"],
                 "url": dataset_lic_map[d["id"]]["evidence_url"],
@@ -379,6 +438,7 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    export_database()
     print("=== ANALYSIS SUMMARY ===")
     print(json.dumps(summary["overview"], ensure_ascii=False, indent=2))
     print("\n--- GRAPH STATS ---")

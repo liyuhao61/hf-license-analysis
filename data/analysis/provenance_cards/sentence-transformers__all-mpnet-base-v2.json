@@ -2,6 +2,21 @@
   "model_id": "sentence-transformers/all-mpnet-base-v2",
   "license": {
     "entity_id": "sentence-transformers/all-mpnet-base-v2",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "hf_tag",
@@ -29,11 +44,87 @@
     "model_id": "sentence-transformers/all-mpnet-base-v2",
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
-    "compatibility_level": "Insufficient Information",
+    "compatibility_level": "Needs Legal Review",
     "upstream_models_count": 0,
-    "direct_datasets_count": 21,
-    "findings_count": 15,
+    "direct_datasets_count": 12,
+    "pending_datasets_count": 9,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 12,
+      "unresolved": [
+        "dataset:s2orc",
+        "dataset:flax-sentence-embeddings/stackexchange_xml",
+        "dataset:code-search-net/code_search_net",
+        "dataset:kyunghyuncho/search_qa",
+        "dataset:defunct-datasets/eli5",
+        "dataset:wangwilliamyang/wikihow",
+        "dataset:mandarjoshi/trivia_qa"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:allenai/gooaq",
+            "dataset:stanfordnlp/snli",
+            "dataset:embedding-data/altlex",
+            "dataset:embedding-data/SPECTER",
+            "dataset:embedding-data/WikiAnswers"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:allenai/gooaq",
+            "dataset:stanfordnlp/snli",
+            "dataset:embedding-data/altlex",
+            "dataset:embedding-data/SPECTER",
+            "dataset:embedding-data/WikiAnswers"
+          ]
+        },
+        "share_alike": {
+          "value": "Share-Alike",
+          "sources": [
+            "dataset:stanfordnlp/snli"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "条件限制",
+          "sources": [
+            "dataset:stanfordnlp/snli"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:allenai/gooaq",
+            "dataset:stanfordnlp/snli",
+            "dataset:embedding-data/altlex",
+            "dataset:embedding-data/SPECTER",
+            "dataset:embedding-data/WikiAnswers"
+          ]
+        }
+      }
+    },
+    "findings_count": 9,
     "findings": [
+      {
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "sentence-transformers/all-mpnet-base-v2",
+        "upstream_type": "reference",
+        "upstream_license": "Apache-2.0",
+        "explanation": "发现 9 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md"
+        ],
+        "evidence_text": "microsoft/ms_marco、community-datasets/yahoo_answers_topics、nyu-mll/multi_nli、google-research-datasets/natural_questions、embedding-data/sentence-compression、embedding-data/flickr30k_captions_quintets、embedding-data/simple-wiki、embedding-data/QQP_triplets、embedding-data/PAQ_pairs",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2"
+        ]
+      },
       {
         "rule_id": "R12_DATASET_UNSPECIFIED",
         "rule_name": "训练数据集许可缺失或外部未收录",
@@ -45,7 +136,13 @@
         "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 s2orc 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/s2orc"
+          "https://huggingface.co/datasets/s2orc",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L169"
+        ],
+        "evidence_text": "training data | | [S2ORC](https://github.com/allenai/s2orc) Citation pairs (Abstracts) | [paper](https://aclanthology.org/2020.acl-main.447/) | 116,288,806 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "s2orc"
         ]
       },
       {
@@ -59,7 +156,35 @@
         "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 flax-sentence-embeddings/stackexchange_xml 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml"
+          "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L174",
+          "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | [Stack Exchange](https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml) (Title, Body) pairs  | - | 25,316,456 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "flax-sentence-embeddings/stackexchange_xml"
+        ]
+      },
+      {
+        "rule_id": "R11_DATASET_CUSTOM_OTHER",
+        "rule_name": "训练数据集采用自定义/other 许可",
+        "level": "Needs Legal Review",
+        "severity": "low",
+        "upstream_entity": "code-search-net/code_search_net",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Custom/Other",
+        "explanation": "训练数据集 code-search-net/code_search_net 标注为 Custom/Other，需查阅数据集卡原条款确认是否允许模型训练及商业分发。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+          "https://huggingface.co/datasets/code-search-net/code_search_net",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L180",
+          "https://huggingface.co/datasets/code-search-net/code_search_net/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | [Code Search](https://huggingface.co/datasets/code_search_net) | - | 1,151,414 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "code-search-net/code_search_net"
         ]
       },
       {
@@ -67,13 +192,20 @@
         "rule_name": "训练数据集许可缺失或外部未收录",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "ms_marco",
+        "upstream_entity": "kyunghyuncho/search_qa",
         "upstream_type": "training_dataset",
         "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 ms_marco 缺少明确许可信息，无法完成完整合规核验。",
+        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 kyunghyuncho/search_qa 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/ms_marco"
+          "https://huggingface.co/datasets/kyunghyuncho/search_qa",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L185",
+          "https://huggingface.co/datasets/kyunghyuncho/search_qa/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | [SearchQA](https://huggingface.co/datasets/search_qa) | [paper](https://arxiv.org/abs/1704.05179) | 582,261 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "kyunghyuncho/search_qa"
         ]
       },
       {
@@ -81,13 +213,41 @@
         "rule_name": "训练数据集许可缺失或外部未收录",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "gooaq",
+        "upstream_entity": "defunct-datasets/eli5",
         "upstream_type": "training_dataset",
         "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 gooaq 缺少明确许可信息，无法完成完整合规核验。",
+        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 defunct-datasets/eli5 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/gooaq"
+          "https://huggingface.co/datasets/defunct-datasets/eli5",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L186",
+          "https://huggingface.co/datasets/defunct-datasets/eli5/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | [Eli5](https://huggingface.co/datasets/eli5) | [paper](https://doi.org/10.18653/v1/p19-1346) | 325,475 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "defunct-datasets/eli5"
+        ]
+      },
+      {
+        "rule_id": "R10_SA_DATASET_NON_SA_MODEL",
+        "rule_name": "训练数据集含 Share-Alike 条款但模型未沿用",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "stanfordnlp/snli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-SA-4.0",
+        "explanation": "训练数据集 stanfordnlp/snli 采用 CC-BY-SA-4.0（Share-Alike），模型 sentence-transformers/all-mpnet-base-v2 采用 Apache-2.0；模型权重是否构成数据衍生品存在法律边界争议，需人工复核。",
+        "evidence_urls": [
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+          "https://huggingface.co/datasets/stanfordnlp/snli",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L189",
+          "https://huggingface.co/datasets/stanfordnlp/snli/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | AllNLI ([SNLI](https://nlp.stanford.edu/projects/snli/) and [MultiNLI](https://cims.nyu.edu/~sbowman/multinli/) | [paper SNLI](https://doi.org/10.18653/v1/d15-1075), [paper MultiNLI](https://doi.org/10.18653/v1/n18-1101) | 277,230 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "stanfordnlp/snli"
         ]
       },
       {
@@ -95,13 +255,20 @@
         "rule_name": "训练数据集许可缺失或外部未收录",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "yahoo_answers_topics",
+        "upstream_entity": "wangwilliamyang/wikihow",
         "upstream_type": "training_dataset",
         "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 yahoo_answers_topics 缺少明确许可信息，无法完成完整合规核验。",
+        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 wangwilliamyang/wikihow 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/yahoo_answers_topics"
+          "https://huggingface.co/datasets/wangwilliamyang/wikihow",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L193",
+          "https://huggingface.co/datasets/wangwilliamyang/wikihow/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | [Wikihow](https://github.com/pvl/wikihow_pairs_dataset) | [paper](https://arxiv.org/abs/1810.09305) | 128,542 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "wangwilliamyang/wikihow"
         ]
       },
       {
@@ -109,144 +276,216 @@
         "rule_name": "训练数据集许可缺失或外部未收录",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "code_search_net",
+        "upstream_entity": "mandarjoshi/trivia_qa",
         "upstream_type": "training_dataset",
         "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 code_search_net 缺少明确许可信息，无法完成完整合规核验。",
+        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 mandarjoshi/trivia_qa 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/code_search_net"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "search_qa",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 search_qa 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/search_qa"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "eli5",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 eli5 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/eli5"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "snli",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 snli 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/snli"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "multi_nli",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 multi_nli 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/multi_nli"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "wikihow",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 wikihow 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/wikihow"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "natural_questions",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 natural_questions 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/natural_questions"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "trivia_qa",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 trivia_qa 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/trivia_qa"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "embedding-data/flickr30k-captions",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 embedding-data/flickr30k-captions 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/embedding-data/flickr30k-captions"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "embedding-data/QQP",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 sentence-transformers/all-mpnet-base-v2 引用的训练数据集 embedding-data/QQP 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
-          "https://huggingface.co/datasets/embedding-data/QQP"
+          "https://huggingface.co/datasets/mandarjoshi/trivia_qa",
+          "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L199",
+          "https://huggingface.co/datasets/mandarjoshi/trivia_qa/blob/main/README.md"
+        ],
+        "evidence_text": "training data | | [TriviaQA](https://huggingface.co/datasets/trivia_qa) | - | 73,346 |",
+        "path": [
+          "sentence-transformers/all-mpnet-base-v2",
+          "mandarjoshi/trivia_qa"
         ]
       }
     ]
   },
   "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:microsoft/ms_marco",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: ms_marco",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:community-datasets/yahoo_answers_topics",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: yahoo_answers_topics",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:nyu-mll/multi_nli",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: multi_nli",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:google-research-datasets/natural_questions",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: natural_questions",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/sentence-compression",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: embedding-data/sentence-compression",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/flickr30k_captions_quintets",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: embedding-data/flickr30k-captions",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/simple-wiki",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: embedding-data/simple-wiki",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/QQP_triplets",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: embedding-data/QQP",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/PAQ_pairs",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "evidence_text": "datasets: embedding-data/PAQ_pairs",
+      "confidence": "low"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:s2orc",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L169",
+      "evidence_text": "training data | | [S2ORC](https://github.com/allenai/s2orc) Citation pairs (Abstracts) | [paper](https://aclanthology.org/2020.acl-main.447/) | 116,288,806 |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:flax-sentence-embeddings/stackexchange_xml",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L174",
+      "evidence_text": "training data | | [Stack Exchange](https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml) (Title, Body) pairs  | - | 25,316,456 |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:allenai/gooaq",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L178",
+      "evidence_text": "training data | | [GOOAQ: Open Question Answering with Diverse Answer Types](https://github.com/allenai/gooaq) | [paper](https://arxiv.org/pdf/2104.08727.pdf) | 3,012,496 |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:code-search-net/code_search_net",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L180",
+      "evidence_text": "training data | | [Code Search](https://huggingface.co/datasets/code_search_net) | - | 1,151,414 |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:kyunghyuncho/search_qa",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L185",
+      "evidence_text": "training data | | [SearchQA](https://huggingface.co/datasets/search_qa) | [paper](https://arxiv.org/abs/1704.05179) | 582,261 |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:defunct-datasets/eli5",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L186",
+      "evidence_text": "training data | | [Eli5](https://huggingface.co/datasets/eli5) | [paper](https://doi.org/10.18653/v1/p19-1346) | 325,475 |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:stanfordnlp/snli",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L189",
+      "evidence_text": "training data | | AllNLI ([SNLI](https://nlp.stanford.edu/projects/snli/) and [MultiNLI](https://cims.nyu.edu/~sbowman/multinli/) | [paper SNLI](https://doi.org/10.18653/v1/d15-1075), [paper MultiNLI](https://doi.org/10.18653/v1/n18-1101) | 277,230 |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:wangwilliamyang/wikihow",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L193",
+      "evidence_text": "training data | | [Wikihow](https://github.com/pvl/wikihow_pairs_dataset) | [paper](https://arxiv.org/abs/1810.09305) | 128,542 |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:mandarjoshi/trivia_qa",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L199",
+      "evidence_text": "training data | | [TriviaQA](https://huggingface.co/datasets/trivia_qa) | - | 73,346 |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/altlex",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L194",
+      "evidence_text": "training data | | [Altlex](https://github.com/chridey/altlex/) | [paper](https://aclanthology.org/P16-1135.pdf) | 112,696 |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/SPECTER",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L182",
+      "evidence_text": "training data | | [SPECTER](https://github.com/allenai/specter) citation triplets | [paper](https://doi.org/10.18653/v1/2020.acl-main.207) | 684,100 |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:sentence-transformers/all-mpnet-base-v2",
+      "target": "dataset:embedding-data/WikiAnswers",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/main/README.md#L170",
+      "evidence_text": "training data | | [WikiAnswers](https://github.com/afader/oqa#wikianswers-corpus) Duplicate question pairs | [paper](https://doi.org/10.1145/2623330.2623677) | 77,427,422 |",
+      "confidence": "medium"
+    }
+  ],
   "direct_datasets": [
     {
       "dataset_id": "s2orc",
@@ -257,55 +496,31 @@
       "license": "Unspecified"
     },
     {
-      "dataset_id": "ms_marco",
+      "dataset_id": "allenai/gooaq",
+      "license": "Apache-2.0"
+    },
+    {
+      "dataset_id": "code-search-net/code_search_net",
+      "license": "Custom/Other"
+    },
+    {
+      "dataset_id": "kyunghyuncho/search_qa",
       "license": "Unspecified"
     },
     {
-      "dataset_id": "gooaq",
+      "dataset_id": "defunct-datasets/eli5",
       "license": "Unspecified"
     },
     {
-      "dataset_id": "yahoo_answers_topics",
+      "dataset_id": "stanfordnlp/snli",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "dataset_id": "wangwilliamyang/wikihow",
       "license": "Unspecified"
     },
     {
-      "dataset_id": "code_search_net",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "search_qa",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "eli5",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "snli",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "multi_nli",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "wikihow",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "natural_questions",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "trivia_qa",
-      "license": "Unspecified"
-    },
-    {
-      "dataset_id": "embedding-data/sentence-compression",
-      "license": "MIT"
-    },
-    {
-      "dataset_id": "embedding-data/flickr30k-captions",
+      "dataset_id": "mandarjoshi/trivia_qa",
       "license": "Unspecified"
     },
     {
@@ -313,19 +528,7 @@
       "license": "MIT"
     },
     {
-      "dataset_id": "embedding-data/simple-wiki",
-      "license": "MIT"
-    },
-    {
-      "dataset_id": "embedding-data/QQP",
-      "license": "Unspecified"
-    },
-    {
       "dataset_id": "embedding-data/SPECTER",
-      "license": "MIT"
-    },
-    {
-      "dataset_id": "embedding-data/PAQ_pairs",
       "license": "MIT"
     },
     {

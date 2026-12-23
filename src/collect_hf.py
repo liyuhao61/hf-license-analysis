@@ -27,13 +27,15 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+from relations import card_relations
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 PROC_DIR = ROOT / "data" / "processed"
 RAW_DIR.mkdir(parents=True, exist_ok=True)
 PROC_DIR.mkdir(parents=True, exist_ok=True)
 
-USER_AGENT = "hf-license-analysis/0.2 (BUAA-OSS-Course-Group24)"
+USER_AGENT = "hf-license-analysis/1.0 (BUAA-OSS-Course-Group24)"
 
 # Curated representative anchor models across major open-source AI ecosystems
 # (ensuring coverage of Apache-2.0, MIT, Llama, Gemma, OpenRAIL, CC-BY-NC, Qwen, DeepSeek,
@@ -141,7 +143,7 @@ def parse_yaml_front_matter(md_text: str | None) -> dict[str, Any]:
         if not line or line.lstrip().startswith("#"):
             continue
         # List item under current key
-        list_m = re.match(r"^\s+-\s+(.*)$", line)
+        list_m = re.match(r"^\s*-\s+(.*)$", line)
         if list_m and current_key:
             val = list_m.group(1).strip().strip("\"'")
             if not isinstance(result.get(current_key), list):
@@ -168,6 +170,11 @@ def parse_yaml_front_matter(md_text: str | None) -> dict[str, Any]:
     return result
 
 
+def valid_identifier(name):
+    return (isinstance(name, str) and ".." not in name
+            and bool(re.fullmatch(r"[\w.-]+(?:/[\w.-]+)?", name.strip())))
+
+
 def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
     """Extract model->dataset edges and model->model edges with relation types and evidence."""
     mid = model_obj.get("id", "")
@@ -181,7 +188,7 @@ def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tu
     for t in tags:
         if isinstance(t, str) and t.startswith("dataset:"):
             ds_id = t[len("dataset:"):].strip()
-            if ds_id:
+            if valid_identifier(ds_id):
                 ds_edges[ds_id] = {
                     "model_id": mid,
                     "dataset_id": ds_id,
@@ -198,7 +205,7 @@ def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tu
             raw_ds = [raw_ds]
         if isinstance(raw_ds, list):
             for ds_id in raw_ds:
-                if isinstance(ds_id, str) and ds_id.strip():
+                if valid_identifier(ds_id):
                     ds_clean = ds_id.strip()
                     if ds_clean not in ds_edges:
                         ds_edges[ds_clean] = {
@@ -228,7 +235,7 @@ def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tu
         if len(parts) == 2 and parts[0] in rel_map:
             rel_type = rel_map[parts[0]]
             parent = parts[1].strip()
-            if parent and parent != mid:
+            if valid_identifier(parent) and parent != mid:
                 typed_parents.add(parent)
                 mm_edges[(parent, rel_type)] = {
                     "child_model_id": mid,
@@ -246,14 +253,14 @@ def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tu
         parts = rest.split(":", 1)
         if not (len(parts) == 2 and parts[0] in rel_map):
             parent = rest.strip()
-            if parent and parent != mid and parent not in typed_parents:
+            if valid_identifier(parent) and parent != mid and parent not in typed_parents:
                 rel_type = infer_model_relation_from_name(mid, parent)
                 mm_edges[(parent, rel_type)] = {
                     "child_model_id": mid,
                     "parent_model_id": parent,
                     "relation_type": rel_type,
                     "source": "hf_tag",
-                    "confidence": "high",
+                    "confidence": "medium" if rel_type != "derived_from" else "high",
                     "evidence_url": f"https://huggingface.co/{mid}",
                 }
 
@@ -265,7 +272,7 @@ def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tu
             raw_bm = [raw_bm]
         if isinstance(raw_bm, list):
             for parent in raw_bm:
-                if isinstance(parent, str) and parent.strip() and parent.strip() != mid:
+                if valid_identifier(parent) and parent.strip() != mid:
                     p_clean = parent.strip()
                     if any(k[0] == p_clean for k in mm_edges):
                         continue
@@ -275,11 +282,11 @@ def extract_model_relations(model_obj: dict[str, Any], fm: dict[str, Any]) -> tu
                         "parent_model_id": p_clean,
                         "relation_type": rel_type,
                         "source": src_name,
-                        "confidence": "high",
+                        "confidence": "high" if raw_rel in rel_map or rel_type == "derived_from" else "medium",
                         "evidence_url": f"https://huggingface.co/{mid}/blob/main/README.md",
                     }
 
-    return list(ds_edges.values()), list(mm_edges.values())
+    return card_relations(model_obj, ds_edges, mm_edges)
 
 
 def infer_model_relation_from_name(child_id: str, parent_id: str) -> str:
@@ -292,7 +299,7 @@ def infer_model_relation_from_name(child_id: str, parent_id: str) -> str:
         return "merged_from"
     if any(k in low for k in ("onnx", "coreml", "mlx", "openvino", "tensorrt")):
         return "converted_from"
-    if any(k in low for k in ("instruct", "chat", "sft", "dpo", "rlhf", "lora", "coder", "math", "it", "ft")):
+    if any(k in low for k in ("instruct", "chat", "sft", "dpo", "rlhf", "lora", "-it", "-ft")):
         return "finetuned_from"
     return "derived_from"
 
@@ -385,8 +392,6 @@ def main() -> None:
     print(f"    Fetched {len(models_map)} primary models.")
 
     # Upstream closure: find base_models referenced by primary models and fetch missing parents
-    all_ds_edges: list[dict[str, str]] = []
-    all_mm_edges: list[dict[str, str]] = []
     missing_parents: set[str] = set()
     referenced_datasets: set[str] = set()
 
@@ -394,8 +399,6 @@ def main() -> None:
         fm = parse_yaml_front_matter(mobj.get("_readme_text"))
         mobj["_yaml_front_matter"] = fm
         ds_e, mm_e = extract_model_relations(mobj, fm)
-        all_ds_edges.extend(ds_e)
-        all_mm_edges.extend(mm_e)
         for e in ds_e:
             referenced_datasets.add(e["dataset_id"])
         for e in mm_e:
@@ -416,18 +419,10 @@ def main() -> None:
                 res["_yaml_front_matter"] = fm
                 models_map[pid] = res
                 ds_e, mm_e = extract_model_relations(res, fm)
-                all_ds_edges.extend(ds_e)
-                all_mm_edges.extend(mm_e)
                 for e in ds_e:
                     referenced_datasets.add(e["dataset_id"])
             else:
                 log["errors"].append(f"parent_model {pid}: {res['_error']}")
-
-    # Deduplicate edges
-    ds_edge_dedup = {(e["model_id"], e["dataset_id"]): e for e in all_ds_edges}
-    mm_edge_dedup = {(e["child_model_id"], e["parent_model_id"], e["relation_type"]): e for e in all_mm_edges}
-    all_ds_edges = list(ds_edge_dedup.values())
-    all_mm_edges = list(mm_edge_dedup.values())
 
     # Fetch linked datasets + top 20 popular datasets for macro dataset baseline
     top_ds, err = http_get_json("https://huggingface.co/api/datasets?limit=25&sort=downloads&direction=-1&full=true")
@@ -454,26 +449,52 @@ def main() -> None:
 
     print(f"    Fetched {len(datasets_map)} datasets successfully.")
 
-    # Save raw snapshot
-    snapshot = {
-        "collected_at": collected_at,
-        "counts": {
-            "models": len(models_map),
-            "datasets": len(datasets_map),
-            "model_dataset_edges": len(all_ds_edges),
-            "model_model_edges": len(all_mm_edges),
-        },
-        "models": list(models_map.values()),
-        "datasets": list(datasets_map.values()),
-        "model_dataset_edges": all_ds_edges,
-        "model_model_edges": all_mm_edges,
-    }
-    (RAW_DIR / "snapshot.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+    log["elapsed_seconds"] = round(time.time() - t0, 2)
+    save_snapshot({"collected_at": collected_at, "models": list(models_map.values()),
+                   "datasets": list(datasets_map.values())}, log)
 
-    # Export clean processed CSV tables matching Opening PPT Module 1 deliverables
-    print("[5/5] Exporting processed CSV tables (models, datasets, relations)...")
+
+def rebuild_relations(snapshot):
+    ds_edges, mm_edges = [], []
+    for model in snapshot["models"]:
+        fm = parse_yaml_front_matter(model.get("_readme_text")) or model.get("_yaml_front_matter", {})
+        model["_yaml_front_matter"] = fm
+        datasets, parents = extract_model_relations(model, fm)
+        ds_edges.extend(datasets)
+        mm_edges.extend(parents)
+    aliases = snapshot.get("aliases", {})
+    for kind, edges, key in (("models", mm_edges, "parent_model_id"), ("datasets", ds_edges, "dataset_id")):
+        for edge in edges:
+            edge[key] = aliases.get(kind, {}).get(edge[key], edge[key])
+    # A card can cite both the old and current Hub ID.
+    ranking = {"dataset_reference": 0, "evaluated_on": 1, "trained_on": 2}
+    ds_edges.sort(key=lambda edge: ranking[edge["relation_type"]])
+    ds_edges = list({(e["model_id"], e["dataset_id"]): e for e in ds_edges}.values())
+    mm_edges = list({(e["child_model_id"], e["parent_model_id"]): e for e in mm_edges
+                     if e["child_model_id"] != e["parent_model_id"]}.values())
+    snapshot.update(model_dataset_edges=ds_edges, model_model_edges=mm_edges)
+    snapshot["counts"] = {key: len(snapshot[key]) for key in
+                          ("models", "datasets", "model_dataset_edges", "model_model_edges")}
+
+
+def save_snapshot(snapshot, log):
+    rebuild_relations(snapshot)
+    log.update(counts=snapshot["counts"], error_count=len(log.get("errors", [])))
+    for name, obj in (("snapshot", snapshot), ("collect_log", log)):
+        target = RAW_DIR / f"{name}.json"
+        temp = target.with_suffix(".tmp")
+        temp.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+        temp.replace(target)
+    export_tables(snapshot)
+
+
+def export_tables(snapshot):
+    models_map = {m["id"]: m for m in snapshot["models"]}
+    datasets_map = {d["id"]: d for d in snapshot["datasets"]}
+    all_ds_edges = snapshot["model_dataset_edges"]
+    all_mm_edges = snapshot["model_model_edges"]
     with (PROC_DIR / "models.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.writer(f)
+        writer = csv.writer(f, lineterminator="\n")
         writer.writerow([
             "model_id", "author", "pipeline_tag", "downloads", "likes",
             "last_modified", "gated", "license_tags", "yaml_license",
@@ -487,7 +508,7 @@ def main() -> None:
             if isinstance(yaml_lic, list):
                 yaml_lic = ";".join(str(x) for x in yaml_lic)
             bms = [e["parent_model_id"] for e in all_mm_edges if e["child_model_id"] == m["id"]]
-            dsc = sum(1 for e in all_ds_edges if e["model_id"] == m["id"])
+            dsc = sum(1 for e in all_ds_edges if e["model_id"] == m["id"] and e["relation_type"] == "trained_on")
             writer.writerow([
                 m["id"],
                 m.get("author") or (m["id"].split("/")[0] if "/" in m["id"] else ""),
@@ -505,7 +526,7 @@ def main() -> None:
             ])
 
     with (PROC_DIR / "datasets.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.writer(f)
+        writer = csv.writer(f, lineterminator="\n")
         writer.writerow([
             "dataset_id", "author", "downloads", "likes", "last_modified",
             "gated", "license_tags", "yaml_license", "languages", "task_categories",
@@ -536,26 +557,14 @@ def main() -> None:
             ])
 
     with (PROC_DIR / "model_dataset_edges.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=["model_id", "dataset_id", "relation_type", "source", "confidence", "evidence_url"])
+        writer = csv.DictWriter(f, lineterminator="\n", fieldnames=["model_id", "dataset_id", "relation_type", "source", "confidence", "evidence_url", "evidence_text"])
         writer.writeheader()
         writer.writerows(all_ds_edges)
 
     with (PROC_DIR / "model_model_edges.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=["child_model_id", "parent_model_id", "relation_type", "source", "confidence", "evidence_url"])
+        writer = csv.DictWriter(f, lineterminator="\n", fieldnames=["child_model_id", "parent_model_id", "relation_type", "source", "confidence", "evidence_url", "evidence_text"])
         writer.writeheader()
         writer.writerows(all_mm_edges)
-
-    log["elapsed_seconds"] = round(time.time() - t0, 2)
-    log["counts"] = snapshot["counts"]
-    log["error_count"] = len(log["errors"])
-    (RAW_DIR / "collect_log.json").write_text(json.dumps(log, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    print(f"\nDONE in {log['elapsed_seconds']}s!")
-    print(f"  Models: {len(models_map)}")
-    print(f"  Datasets: {len(datasets_map)}")
-    print(f"  Model->Dataset edges: {len(all_ds_edges)}")
-    print(f"  Model->Model edges: {len(all_mm_edges)}")
-    print(f"  Logged warnings/errors: {len(log['errors'])}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,512 @@
+{
+  "model_id": "nvidia/nemotron-speech-streaming-en-0.6b",
+  "license": {
+    "entity_id": "nvidia/nemotron-speech-streaming-en-0.6b",
+    "yaml_licenses": [
+      "other"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md",
+    "card_excerpt": "  https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+    "declared_licenses": [],
+    "license_candidates": [],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "Custom/Other",
+    "primary_source": "hf_tag_other",
+    "raw_tag_licenses": [
+      "other"
+    ],
+    "yaml_license_name": "nvidia-open-model-license",
+    "yaml_license_link": ">-",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Custom-Other",
+      "spdx": "NONE",
+      "commercial_use": "未声明",
+      "attribution": "未声明",
+      "share_alike": "未声明",
+      "derivative_restrictions": "未声明",
+      "field_restrictions": "未声明",
+      "notes": "标注为 other 或自定义协议，未匹配到标准条款模板，需人工查阅原文复核。"
+    },
+    "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+  },
+  "compatibility": {
+    "model_id": "nvidia/nemotron-speech-streaming-en-0.6b",
+    "canonical_license": "Custom/Other",
+    "commercial_use": "未声明",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 0,
+    "direct_datasets_count": 9,
+    "pending_datasets_count": 10,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 9,
+      "unresolved": [
+        "dataset:nvidia/Granary",
+        "dataset:YTC",
+        "dataset:Yodas2",
+        "dataset:LibriLight",
+        "dataset:Switchboard-1",
+        "dataset:WSJ-0",
+        "dataset:WSJ-1",
+        "dataset:voxpopuli"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:nvidia/Granary",
+            "dataset:CSTR-Edinburgh/vctk"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:nvidia/Granary",
+            "dataset:CSTR-Edinburgh/vctk"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "dataset:nvidia/Granary",
+            "dataset:CSTR-Edinburgh/vctk"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "dataset:nvidia/Granary",
+            "dataset:CSTR-Edinburgh/vctk"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:nvidia/Granary",
+            "dataset:CSTR-Edinburgh/vctk"
+          ]
+        }
+      }
+    },
+    "findings_count": 10,
+    "findings": [
+      {
+        "rule_id": "R02_MODEL_CUSTOM_OTHER",
+        "rule_name": "模型使用自定义或 other 许可",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "nvidia/nemotron-speech-streaming-en-0.6b",
+        "upstream_type": "self",
+        "upstream_license": "Custom/Other",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 标注为 other/自定义协议，超出标准 SPDX 规则边界，需人工审阅原始许可全文。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b"
+        ]
+      },
+      {
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "nvidia/nemotron-speech-streaming-en-0.6b",
+        "upstream_type": "reference",
+        "upstream_license": "Custom/Other",
+        "explanation": "发现 10 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md"
+        ],
+        "evidence_text": "openslr/librispeech_asr、fisher_corpus、National-Singapore-Corpus-Part-1、National-Singapore-Corpus-Part-6、europarl、legacy-datasets/multilingual_librispeech、fleurs、mozilla-foundation/common_voice_8_0、MLCommons/peoples_speech、google/speech_commands",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "nvidia/Granary",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-4.0",
+        "explanation": "训练数据集 nvidia/Granary 需核对许可来源。正文还涉及其他许可，需区分模型权重、代码与上游组件。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/nvidia/Granary",
+          "https://huggingface.co/datasets/nvidia/Granary/blob/main/README.md",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L563",
+          "https://huggingface.co/datasets/nvidia/Granary/blob/0fe23a860e3570b111e79a05ebeefc53822161e2/README.md"
+        ],
+        "evidence_text": "training datasets | The majority of the training data comes from NVIDIA Riva ASR training set (250k hours) and the English portion of the Granary dataset [3]:",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "nvidia/Granary"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "YTC",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 YTC 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/YTC",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L565"
+        ],
+        "evidence_text": "training datasets | - YouTube-Commons (YTC) (109.5k hours)",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "YTC"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Yodas2",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 Yodas2 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/Yodas2",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L566"
+        ],
+        "evidence_text": "training datasets | - YODAS2 (102k hours)",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "Yodas2"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "LibriLight",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 LibriLight 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/LibriLight",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L568"
+        ],
+        "evidence_text": "training datasets | - LibriLight (49.5k hours)",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "LibriLight"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Switchboard-1",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 Switchboard-1 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/Switchboard-1",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L574"
+        ],
+        "evidence_text": "training datasets | - Switchboard-1 Dataset",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "Switchboard-1"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "WSJ-0",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 WSJ-0 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/WSJ-0",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L575"
+        ],
+        "evidence_text": "training datasets | - WSJ-0 and WSJ-1",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "WSJ-0"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "WSJ-1",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 WSJ-1 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/WSJ-1",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L575"
+        ],
+        "evidence_text": "training datasets | - WSJ-0 and WSJ-1",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "WSJ-1"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "voxpopuli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 nvidia/nemotron-speech-streaming-en-0.6b 引用的训练数据集 voxpopuli 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/datasets/voxpopuli",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L578"
+        ],
+        "evidence_text": "training datasets | - VoxPopuli (EN)",
+        "path": [
+          "nvidia/nemotron-speech-streaming-en-0.6b",
+          "voxpopuli"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:openslr/librispeech_asr",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: librispeech_asr",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:fisher_corpus",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: fisher_corpus",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:National-Singapore-Corpus-Part-1",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: National-Singapore-Corpus-Part-1",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:National-Singapore-Corpus-Part-6",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: National-Singapore-Corpus-Part-6",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:europarl",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: europarl",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:legacy-datasets/multilingual_librispeech",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: multilingual_librispeech",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:fleurs",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: fleurs",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:mozilla-foundation/common_voice_8_0",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: mozilla-foundation/common_voice_8_0",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:MLCommons/peoples_speech",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: MLCommons/peoples_speech",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:google/speech_commands",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+      "evidence_text": "datasets: google/speech_commands",
+      "confidence": "low"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:nvidia/Granary",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L563",
+      "evidence_text": "training datasets | The majority of the training data comes from NVIDIA Riva ASR training set (250k hours) and the English portion of the Granary dataset [3]:",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:YTC",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L565",
+      "evidence_text": "training datasets | - YouTube-Commons (YTC) (109.5k hours)",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:Yodas2",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L566",
+      "evidence_text": "training datasets | - YODAS2 (102k hours)",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:LibriLight",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L568",
+      "evidence_text": "training datasets | - LibriLight (49.5k hours)",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:Switchboard-1",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L574",
+      "evidence_text": "training datasets | - Switchboard-1 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:WSJ-0",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L575",
+      "evidence_text": "training datasets | - WSJ-0 and WSJ-1",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:WSJ-1",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L575",
+      "evidence_text": "training datasets | - WSJ-0 and WSJ-1",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:CSTR-Edinburgh/vctk",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L577",
+      "evidence_text": "training datasets | - VCTK",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "target": "dataset:voxpopuli",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md#L578",
+      "evidence_text": "training datasets | - VoxPopuli (EN)",
+      "confidence": "medium"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "nvidia/Granary",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "dataset_id": "YTC",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "Yodas2",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "LibriLight",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "Switchboard-1",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "WSJ-0",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "WSJ-1",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "CSTR-Edinburgh/vctk",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "dataset_id": "voxpopuli",
+      "license": "Unspecified"
+    }
+  ]
+}

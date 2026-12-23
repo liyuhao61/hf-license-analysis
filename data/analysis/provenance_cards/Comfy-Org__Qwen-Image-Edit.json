@@ -1,0 +1,162 @@
+{
+  "model_id": "Comfy-Org/Qwen-Image-Edit",
+  "license": {
+    "entity_id": "Comfy-Org/Qwen-Image-Edit",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit/blob/f68ace85e60b4a02a323e394253731947657b7d2/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit"
+  },
+  "compatibility": {
+    "model_id": "Comfy-Org/Qwen-Image-Edit",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Likely Compatible",
+    "upstream_models_count": 4,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 4,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:FireRedTeam/FireRed-Image-Edit-1.0",
+            "model:Qwen/Qwen-Image-Edit",
+            "model:Qwen/Qwen-Image-Edit-2509",
+            "model:Qwen/Qwen-Image-Edit-2511"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:FireRedTeam/FireRed-Image-Edit-1.0",
+            "model:Qwen/Qwen-Image-Edit",
+            "model:Qwen/Qwen-Image-Edit-2509",
+            "model:Qwen/Qwen-Image-Edit-2511"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:FireRedTeam/FireRed-Image-Edit-1.0",
+            "model:Qwen/Qwen-Image-Edit",
+            "model:Qwen/Qwen-Image-Edit-2509",
+            "model:Qwen/Qwen-Image-Edit-2511"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:FireRedTeam/FireRed-Image-Edit-1.0",
+            "model:Qwen/Qwen-Image-Edit",
+            "model:Qwen/Qwen-Image-Edit-2509",
+            "model:Qwen/Qwen-Image-Edit-2511"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:FireRedTeam/FireRed-Image-Edit-1.0",
+            "model:Qwen/Qwen-Image-Edit",
+            "model:Qwen/Qwen-Image-Edit-2509",
+            "model:Qwen/Qwen-Image-Edit-2511"
+          ]
+        }
+      }
+    },
+    "findings_count": 0,
+    "findings": []
+  },
+  "upstream_models": [
+    {
+      "path": [
+        "Comfy-Org/Qwen-Image-Edit",
+        "FireRedTeam/FireRed-Image-Edit-1.0"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: FireRedTeam/FireRed-Image-Edit-1.0",
+      "parent_node": "model:FireRedTeam/FireRed-Image-Edit-1.0",
+      "parent_id": "FireRedTeam/FireRed-Image-Edit-1.0",
+      "relation": "finetuned_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit"
+    },
+    {
+      "path": [
+        "Comfy-Org/Qwen-Image-Edit",
+        "Qwen/Qwen-Image-Edit"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen-Image-Edit",
+      "parent_node": "model:Qwen/Qwen-Image-Edit",
+      "parent_id": "Qwen/Qwen-Image-Edit",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Qwen-Image-Edit",
+        "Qwen/Qwen-Image-Edit-2509"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen-Image-Edit-2509",
+      "parent_node": "model:Qwen/Qwen-Image-Edit-2509",
+      "parent_id": "Qwen/Qwen-Image-Edit-2509",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Qwen-Image-Edit",
+        "Qwen/Qwen-Image-Edit-2511"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen-Image-Edit-2511",
+      "parent_node": "model:Qwen/Qwen-Image-Edit-2511",
+      "parent_id": "Qwen/Qwen-Image-Edit-2511",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit/blob/main/README.md"
+    }
+  ],
+  "dataset_references": [],
+  "direct_datasets": []
+}

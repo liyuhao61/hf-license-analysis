@@ -51,6 +51,30 @@ def _is_share_alike(profile: dict[str, Any]) -> bool:
     return profile.get("share_alike") == "Share-Alike"
 
 
+# Screening order for known terms only. Unknown or ambiguous items stay visible.
+TERM_ORDER = {
+    "commercial_use": ["商用", "受限商用", "非商用", "仅限学术"],
+    "attribution": ["无需署名", "需署名"],
+    "share_alike": ["无", "Share-Alike"],
+    "derivative_restrictions": ["无限制", "条件限制", "严格限制"],
+    "field_restrictions": ["无", "有领域/用途限制"],
+}
+
+
+def summarize_upstream(parents, training, models, datasets):
+    """Report terms on upstream items without assuming they bind the child."""
+    records = [(f"model:{key}", models.get(key)) for key in parents]
+    records += [(f"dataset:{key}", datasets.get(key)) for key in training]
+    missing = [key for key, rec in records if not rec or rec.get("needs_review")
+               or rec["canonical_license"] in {"Unspecified", "Custom/Other"}]
+    result = {}
+    for axis, order in TERM_ORDER.items():
+        values = {key: rec["profile"][axis] for key, rec in records if rec}
+        value = next((v for v in reversed(order) if v in values.values()), "未声明")
+        result[axis] = {"value": value, "sources": [k for k, v in values.items() if v == value]}
+    return {"count": len(records), "unresolved": missing, "dimensions": result}
+
+
 def evaluate_model_compatibility(
     model_id: str,
     model_lic_rec: dict[str, Any],
@@ -92,10 +116,10 @@ def evaluate_model_compatibility(
         })
 
     # Rule R03: Platform tag vs README discrepancy (permissive tag vs restrictive README text)
-    if model_lic_rec.get("discrepancy_type") == "tag_permissive_readme_restrictive":
+    if model_lic_rec.get("needs_review"):
         findings.append({
             "rule_id": "R03_TAG_README_CONFLICT",
-            "rule_name": "平台标签与模型卡正文表述冲突",
+            "rule_name": "模型许可的来源或适用范围待复核",
             "level": "Needs Legal Review",
             "severity": "high",
             "upstream_entity": model_id,
@@ -106,7 +130,17 @@ def evaluate_model_compatibility(
         })
 
     # Check upstream base models
-    upstream_models = graph.get_upstream_base_models(model_id, max_depth=4)
+    upstream_models = graph.get_upstream_base_models(model_id)
+    parent_count = sum(u["hop"] == 1 for u in upstream_models)
+    aggregate = parent_count > 8
+    if aggregate:
+        findings.append({
+            "rule_id": "R15_AGGREGATE", "rule_name": "多基模型仓库需按文件复核",
+            "level": "Needs Legal Review", "severity": "medium", "upstream_entity": model_id,
+            "upstream_type": "self", "upstream_license": m_lic,
+            "explanation": f"该仓库有 {parent_count} 个直接基模型，需核对具体权重文件对应的许可。",
+            "evidence_urls": [m_url],
+        })
     for up in upstream_models:
         pid = up["parent_id"]
         rel = up["relation"]
@@ -115,6 +149,14 @@ def evaluate_model_compatibility(
         p_lic = p_rec["canonical_license"] if p_rec else "Unspecified"
         p_prof = p_rec["profile"] if p_rec else get_license_profile("Unspecified")
         p_url = f"https://huggingface.co/{pid}"
+
+        if p_rec and p_rec.get("needs_review"):
+            findings.append({
+                "rule_id": "R16_BASE_DECLARATIONS", "rule_name": "上游许可的来源或适用范围待复核",
+                "level": "Needs Legal Review", "severity": "medium", "upstream_entity": pid,
+                "upstream_type": f"base_model({rel},hop={hop})", "upstream_license": p_lic,
+                "explanation": p_rec["discrepancy_detail"], "evidence_urls": [m_url, p_url],
+            })
 
         # Rule R04: Base model Non-Commercial -> Derived model Commercial / Restricted Commercial (Over-permissive!)
         if _is_non_commercial(p_prof) and (_is_commercial_open(m_prof) or _is_restricted_commercial(m_prof)):
@@ -182,6 +224,17 @@ def evaluate_model_compatibility(
                 "evidence_urls": [m_url, p_url],
             })
 
+    # Unconfirmed references stay visible without triggering training-only rules.
+    references = [e for e in graph.out_adj.get(f"model:{model_id}", []) if e["relation"] == "dataset_reference"]
+    if references:
+        findings.append({
+            "rule_id": "R17_DATASET_ROLE", "rule_name": "数据集用途待核实",
+            "level": "Insufficient Information", "severity": "low", "upstream_entity": model_id,
+            "upstream_type": "reference", "upstream_license": m_lic,
+            "explanation": f"发现 {len(references)} 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
+            "evidence_urls": [m_url, model_lic_rec.get("card_url", m_url)],
+        })
+
     # Check direct training datasets
     ds_edges = graph.get_direct_datasets(model_id)
     for e in ds_edges:
@@ -245,16 +298,16 @@ def evaluate_model_compatibility(
             })
 
         # Rule R14: Dataset itself has permissive tag vs restrictive README discrepancy
-        if d_rec and d_rec.get("discrepancy_type") == "tag_permissive_readme_restrictive":
+        if d_rec and d_rec.get("needs_review"):
             findings.append({
                 "rule_id": "R14_DATASET_TAG_README_CONFLICT",
-                "rule_name": "训练数据集平台标签与卡片正文许可冲突",
+                "rule_name": "训练数据集许可的来源或适用范围待复核",
                 "level": "Needs Legal Review",
                 "severity": "high",
                 "upstream_entity": did,
                 "upstream_type": "training_dataset",
                 "upstream_license": d_lic,
-                "explanation": f"训练数据集 {did} 存在声明冲突：{d_rec.get('discrepancy_detail', '')}，需人工复核是否允许商用训练。",
+                "explanation": f"训练数据集 {did} 需核对许可来源。{d_rec.get('discrepancy_detail', '')}，需人工复核是否允许商用训练。",
                 "evidence_urls": [m_url, d_url, f"{d_url}/blob/main/README.md"],
             })
 
@@ -272,33 +325,46 @@ def evaluate_model_compatibility(
             "evidence_urls": [m_url],
         })
 
-    # Determine overall compatibility level
+    if not upstream_models and not ds_edges and not references:
+        findings.append({
+            "rule_id": "R18_NO_LINEAGE", "rule_name": "缺少可核验的上游信息",
+            "level": "Insufficient Information", "severity": "low", "upstream_entity": model_id,
+            "upstream_type": "self", "upstream_license": m_lic,
+            "explanation": "缺少可核验的训练数据或上游模型记录，当前只能说明自身许可。",
+            "evidence_urls": [m_url],
+        })
+
+    # Each signal carries its dependency evidence. For ambiguous scopes and
+    # multi-parent bundles, keep the reason but defer the result to review.
+    parents = {u["parent_id"]: u for u in upstream_models}
+    training = {e["target"].removeprefix("dataset:"): e for e in ds_edges}
+    for finding in findings:
+        key = finding["upstream_entity"]
+        is_dataset = finding["upstream_type"] == "training_dataset"
+        edge = (training if is_dataset else parents).get(key, {})
+        rec = (dataset_lic_map if is_dataset else model_lic_map).get(key, {})
+        finding["evidence_text"] = edge.get("evidence_text", "")
+        finding["path"] = edge.get("path", [model_id, key] if edge else [model_id])
+        urls = [*finding["evidence_urls"], edge.get("evidence_url"), rec.get("card_url"),
+                rec.get("license_file_url"), model_lic_rec.get("license_file_url")]
+        if finding["upstream_type"] == "reference":
+            finding["evidence_text"] = "、".join(e["target"].removeprefix("dataset:") for e in references)
+            urls.extend(e.get("evidence_url") for e in references)
+        finding["evidence_urls"] = list(dict.fromkeys(url for url in urls if url))
+        if finding["level"] == "Conflict" and (
+            aggregate or model_lic_rec.get("needs_review") or rec.get("needs_review")
+            or edge.get("confidence") in {"medium", "low"} or edge.get("hop", 1) > 1
+        ):
+            finding.update(level="Needs Legal Review", severity="medium")
+            finding["explanation"] += " 依赖关系或许可范围需核实，降级为复核项。"
+
     if findings:
         overall = max(findings, key=lambda f: LEVEL_PRIORITY[f["level"]])["level"]
     else:
-        # No conflict / review / missing findings!
-        # Distinguish Compatible (has verified upstream & permissive/attribution clear) vs Likely Compatible (no declared upstream datasets/base models)
-        if upstream_models or ds_edges:
-            # Check if attribution propagation note applies
-            needs_attr = m_prof.get("attribution") == "需署名"
-            overall = "Compatible" if not needs_attr else "Likely Compatible"
-            if overall == "Likely Compatible":
-                # Check if all upstream are purely permissive & same or looser
-                all_permissive = all(
-                    (model_lic_map.get(u["parent_id"], {}).get("profile", {}).get("family") in ("Permissive", "Public Domain"))
-                    for u in upstream_models
-                ) and all(
-                    (dataset_lic_map.get(e["target"].replace("dataset:", "", 1), {}).get("profile", {}).get("family") in ("Permissive", "Permissive-Data", "Public Domain"))
-                    for e in ds_edges
-                )
-                if all_permissive:
-                    overall = "Compatible"
-        else:
-            # Model has clear standard permissive license, but no declared datasets or base models in metadata
-            if m_prof.get("family") in ("Permissive", "Public Domain"):
-                overall = "Likely Compatible"
-            else:
-                overall = "Needs Legal Review"
+        licenses = [model_lic_map[k] for k in parents] + [dataset_lic_map[k] for k in training]
+        clear = all(r["profile"]["family"] in ("Permissive", "Permissive-Data", "Public Domain")
+                    for r in [model_lic_rec, *licenses])
+        overall = "Compatible" if clear and ds_edges else "Likely Compatible"
 
     return {
         "model_id": model_id,
@@ -307,6 +373,9 @@ def evaluate_model_compatibility(
         "compatibility_level": overall,
         "upstream_models_count": len(upstream_models),
         "direct_datasets_count": len(ds_edges),
+        "pending_datasets_count": len(references),
+        "aggregate_repository": aggregate,
+        "upstream_terms": summarize_upstream(parents, training, model_lic_map, dataset_lic_map),
         "findings_count": len(findings),
         "findings": findings,
     }

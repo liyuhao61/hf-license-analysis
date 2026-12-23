@@ -2,6 +2,21 @@
   "model_id": "ASLP-lab/YingMusic-Singer-Plus",
   "license": {
     "entity_id": "ASLP-lab/YingMusic-Singer-Plus",
+    "yaml_licenses": [
+      "cc-by-4.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/ASLP-lab/YingMusic-Singer-Plus/blob/main/README.md",
+    "card_excerpt": "![License](https://img.shields.io/badge/License-CC--BY--4.0-lightgrey)",
+    "declared_licenses": [
+      "CC-BY-4.0"
+    ],
+    "license_candidates": [
+      "CC-BY-4.0"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "CC-BY-4.0",
     "primary_source": "hf_tag",
@@ -31,32 +46,70 @@
     "model_id": "ASLP-lab/YingMusic-Singer-Plus",
     "canonical_license": "CC-BY-4.0",
     "commercial_use": "商用",
-    "compatibility_level": "Conflict",
+    "compatibility_level": "Insufficient Information",
     "upstream_models_count": 0,
-    "direct_datasets_count": 1,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 1,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 0,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "未声明",
+          "sources": []
+        },
+        "attribution": {
+          "value": "未声明",
+          "sources": []
+        },
+        "share_alike": {
+          "value": "未声明",
+          "sources": []
+        },
+        "derivative_restrictions": {
+          "value": "未声明",
+          "sources": []
+        },
+        "field_restrictions": {
+          "value": "未声明",
+          "sources": []
+        }
+      }
+    },
     "findings_count": 1,
     "findings": [
       {
-        "rule_id": "R09_COMMERCIAL_MODEL_NC_DATASET",
-        "rule_name": "商用模型使用非商用/学术限用训练数据集",
-        "level": "Conflict",
-        "severity": "high",
-        "upstream_entity": "ASLP-lab/LyricEditBench",
-        "upstream_type": "training_dataset",
-        "upstream_license": "CC-BY-NC-SA-4.0",
-        "explanation": "模型 ASLP-lab/YingMusic-Singer-Plus (CC-BY-4.0) 支持商用，但其训练数据集 ASLP-lab/LyricEditBench 采用 CC-BY-NC-SA-4.0（非商用），存在高风险许可冲突。",
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "ASLP-lab/YingMusic-Singer-Plus",
+        "upstream_type": "reference",
+        "upstream_license": "CC-BY-4.0",
+        "explanation": "发现 1 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
         "evidence_urls": [
           "https://huggingface.co/ASLP-lab/YingMusic-Singer-Plus",
-          "https://huggingface.co/datasets/ASLP-lab/LyricEditBench"
+          "https://huggingface.co/ASLP-lab/YingMusic-Singer-Plus/blob/main/README.md"
+        ],
+        "evidence_text": "ASLP-lab/LyricEditBench",
+        "path": [
+          "ASLP-lab/YingMusic-Singer-Plus"
         ]
       }
     ]
   },
   "upstream_models": [],
-  "direct_datasets": [
+  "dataset_references": [
     {
-      "dataset_id": "ASLP-lab/LyricEditBench",
-      "license": "CC-BY-NC-SA-4.0"
+      "source": "model:ASLP-lab/YingMusic-Singer-Plus",
+      "target": "dataset:ASLP-lab/LyricEditBench",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/ASLP-lab/YingMusic-Singer-Plus",
+      "evidence_text": "datasets: ASLP-lab/LyricEditBench",
+      "confidence": "low"
     }
-  ]
+  ],
+  "direct_datasets": []
 }

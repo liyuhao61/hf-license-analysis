@@ -2,6 +2,21 @@
   "model_id": "Aratako/MioCodec-25Hz-44.1kHz-v2",
   "license": {
     "entity_id": "Aratako/MioCodec-25Hz-44.1kHz-v2",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "MIT",
     "primary_source": "hf_tag",
@@ -31,27 +46,75 @@
     "commercial_use": "商用",
     "compatibility_level": "Insufficient Information",
     "upstream_models_count": 1,
-    "direct_datasets_count": 3,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 3,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 1,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:Aratako/MioCodec-25Hz-24kHz"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:Aratako/MioCodec-25Hz-24kHz"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:Aratako/MioCodec-25Hz-24kHz"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:Aratako/MioCodec-25Hz-24kHz"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:Aratako/MioCodec-25Hz-24kHz"
+          ]
+        }
+      }
+    },
     "findings_count": 1,
     "findings": [
       {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "mythicinfinity/Libriheavy-HQ",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 Aratako/MioCodec-25Hz-44.1kHz-v2 引用的训练数据集 mythicinfinity/Libriheavy-HQ 缺少明确许可信息，无法完成完整合规核验。",
+        "upstream_entity": "Aratako/MioCodec-25Hz-44.1kHz-v2",
+        "upstream_type": "reference",
+        "upstream_license": "MIT",
+        "explanation": "发现 3 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
         "evidence_urls": [
           "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2",
-          "https://huggingface.co/datasets/mythicinfinity/Libriheavy-HQ"
+          "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2/blob/main/README.md"
+        ],
+        "evidence_text": "sarulab-speech/mls_sidon、mythicinfinity/libriheavy、nvidia/hifitts-2",
+        "path": [
+          "Aratako/MioCodec-25Hz-44.1kHz-v2"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "Aratako/MioCodec-25Hz-44.1kHz-v2",
+        "Aratako/MioCodec-25Hz-24kHz"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/MioCodec-25Hz-24kHz",
       "parent_node": "model:Aratako/MioCodec-25Hz-24kHz",
       "parent_id": "Aratako/MioCodec-25Hz-24kHz",
       "relation": "finetuned_from",
@@ -59,18 +122,34 @@
       "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2"
     }
   ],
-  "direct_datasets": [
+  "dataset_references": [
     {
-      "dataset_id": "sarulab-speech/mls_sidon",
-      "license": "CC-BY-4.0"
+      "source": "model:Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "target": "dataset:sarulab-speech/mls_sidon",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "evidence_text": "datasets: sarulab-speech/mls_sidon",
+      "confidence": "low"
     },
     {
-      "dataset_id": "mythicinfinity/Libriheavy-HQ",
-      "license": "Unspecified"
+      "source": "model:Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "target": "dataset:mythicinfinity/libriheavy",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "evidence_text": "datasets: mythicinfinity/Libriheavy-HQ",
+      "confidence": "low"
     },
     {
-      "dataset_id": "nvidia/hifitts-2",
-      "license": "CC-BY-4.0"
+      "source": "model:Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "target": "dataset:nvidia/hifitts-2",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2",
+      "evidence_text": "datasets: nvidia/hifitts-2",
+      "confidence": "low"
     }
-  ]
+  ],
+  "direct_datasets": []
 }

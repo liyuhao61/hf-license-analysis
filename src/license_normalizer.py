@@ -210,7 +210,7 @@ LICENSE_KB: dict[str, dict[str, Any]] = {
         "share_alike": "Share-Alike",
         "derivative_restrictions": "严格限制",
         "field_restrictions": "有领域/用途限制",
-        "notes": "同时限制非商用与相同方式共享，商用模型直接冲突。",
+        "notes": "包含非商业使用和相同方式共享条件，需要结合实际使用方式复核。",
     },
     "CC-BY-NC-ND-4.0": {
         "family": "Non-Commercial",
@@ -240,7 +240,7 @@ LICENSE_KB: dict[str, dict[str, Any]] = {
         "share_alike": "无",
         "derivative_restrictions": "条件限制",
         "field_restrictions": "有领域/用途限制",
-        "notes": "Meta Llama 社区许可：MAU>7亿需额外授权，衍生模型名须含 Llama，且须附带 Acceptable Use Policy。",
+        "notes": "按 Llama 版本核对用户规模、命名、用途政策和再分发条件。",
     },
     "Gemma-Terms-of-Use": {
         "family": "Custom-AI-Model",
@@ -280,7 +280,7 @@ LICENSE_KB: dict[str, dict[str, Any]] = {
         "share_alike": "无",
         "derivative_restrictions": "条件限制",
         "field_restrictions": "有领域/用途限制",
-        "notes": "Stability AI 社区许可：年收入超 100 万美元组织须申请企业授权。",
+        "notes": "需核对当前版本的收入门槛与企业授权条件。",
     },
     "Qwen-Research": {
         "family": "Custom-AI-Model",
@@ -324,6 +324,15 @@ LICENSE_KB: dict[str, dict[str, Any]] = {
     },
 }
 
+# Preserve the declared version even where the five coarse fields coincide.
+for license_id, template in {
+    "CC-BY-2.0": "CC-BY-3.0", "CC-BY-2.5": "CC-BY-3.0",
+    "CC-BY-NC-3.0": "CC-BY-NC-4.0", "CC-BY-NC-SA-3.0": "CC-BY-NC-SA-4.0",
+    "GPL-2.0": "GPL-3.0",
+}.items():
+    LICENSE_KB[license_id] = dict(LICENSE_KB[template], spdx=license_id,
+                                  notes=f"按 {license_id} 对应版本复核授权条件和适用对象。")
+
 # Alias normalization table (case-insensitive substring / exact rules)
 EXACT_ALIAS_MAP: dict[str, str] = {
     "apache-2.0": "Apache-2.0",
@@ -333,32 +342,32 @@ EXACT_ALIAS_MAP: dict[str, str] = {
     "mit": "MIT",
     "bsd-3-clause": "BSD-3-Clause",
     "bsd-2-clause": "BSD-2-Clause",
-    "bsd": "BSD-3-Clause",
+
     "unlicense": "Unlicense",
     "cc0-1.0": "CC0-1.0",
     "cc0": "CC0-1.0",
     "cc-by-4.0": "CC-BY-4.0",
     "cc-by-3.0": "CC-BY-3.0",
-    "cc-by-2.0": "CC-BY-3.0",
+
     "cc-by-sa-4.0": "CC-BY-SA-4.0",
     "cc-by-sa-3.0": "CC-BY-SA-3.0",
     "cc-by-nc-4.0": "CC-BY-NC-4.0",
-    "cc-by-nc-3.0": "CC-BY-NC-4.0",
+
     "cc-by-nc-sa-4.0": "CC-BY-NC-SA-4.0",
-    "cc-by-nc-sa-3.0": "CC-BY-NC-SA-4.0",
+
     "cc-by-nc-nd-4.0": "CC-BY-NC-ND-4.0",
     "odc-by": "ODC-BY-1.0",
     "odc-by-1.0": "ODC-BY-1.0",
     "odbl": "ODbL-1.0",
     "odbl-1.0": "ODbL-1.0",
     "cdla-permissive-2.0": "CDLA-Permissive-2.0",
-    "cdla-permissive-1.0": "CDLA-Permissive-2.0",
+
     "mpl-2.0": "MPL-2.0",
     "lgpl-3.0": "LGPL-3.0",
-    "lgpl": "LGPL-3.0",
+
     "gpl-3.0": "GPL-3.0",
-    "gpl-2.0": "GPL-3.0",
-    "gpl": "GPL-3.0",
+
+
     "agpl-3.0": "AGPL-3.0",
     "llama2": "Llama-Community",
     "llama3": "Llama-Community",
@@ -377,6 +386,8 @@ EXACT_ALIAS_MAP: dict[str, str] = {
     "other": "Custom/Other",
 }
 
+EXACT_ALIAS_MAP.update({name.lower(): name for name in LICENSE_KB})
+
 README_PATTERNS: list[tuple[str, str]] = [
     (r"\bflux\.?1[\-\s]*dev\s+non[\-\s]*commercial\b", "FLUX-1-Dev-NC"),
     (r"\bllama\s*3(?:\.[123])?\s+community\s+license\b|\bmeta\s+llama\s+[23]\b.*?\blicense\b", "Llama-Community"),
@@ -385,9 +396,9 @@ README_PATTERNS: list[tuple[str, str]] = [
     (r"\bcreativeml\s+openrail|\bopenrail\+\+|\bbigscience\s+rail\b", "OpenRAIL"),
     (r"\bdeepseek\s+model\s+license\b", "DeepSeek-License"),
     (r"\bqwen\s+research\s+license\b|\bqwen\s+license\b", "Qwen-Research"),
-    (r"\bcc[\-\s]*by[\-\s]*nc[\-\s]*nd(?:[\-\s]*[34]\.0)?\b", "CC-BY-NC-ND-4.0"),
-    (r"\bcc[\-\s]*by[\-\s]*nc[\-\s]*sa(?:[\-\s]*[34]\.0)?\b", "CC-BY-NC-SA-4.0"),
-    (r"\bcc[\-\s]*by[\-\s]*nc(?:[\-\s]*[34]\.0)?\b|non[\-\s]*commercial\s+use\s+only", "CC-BY-NC-4.0"),
+    (r"\bcc[\-\s]*by[\-\s]*nc[\-\s]*nd[\-\s]*4\.0\b", "CC-BY-NC-ND-4.0"),
+    (r"\bcc[\-\s]*by[\-\s]*nc[\-\s]*sa[\-\s]*4\.0\b", "CC-BY-NC-SA-4.0"),
+    (r"\bcc[\-\s]*by[\-\s]*nc[\-\s]*4\.0\b", "CC-BY-NC-4.0"),
     (r"\bfor\s+(?:academic|research)\s+(?:purposes\s+)?only\b|\bnon[\-\s]*commercial\s+research\s+only\b", "Academic-Research-Only"),
     (r"\bcc[\-\s]*by[\-\s]*sa[\-\s]*4\.0\b", "CC-BY-SA-4.0"),
     (r"\bcc[\-\s]*by[\-\s]*sa[\-\s]*3\.0\b", "CC-BY-SA-3.0"),
@@ -397,11 +408,17 @@ README_PATTERNS: list[tuple[str, str]] = [
     (r"\bodc[\-\s]*by\b", "ODC-BY-1.0"),
     (r"\bodbl\b", "ODbL-1.0"),
     (r"\bapache[\-\s]*(?:license[\-\s]*)?(?:version\s*)?2\.0\b", "Apache-2.0"),
+    (r"\bpermission is hereby granted, free of charge, to any person obtaining a copy", "MIT"),
+    (r"\bcc[- ]by[- ]nc[- ]sa[- ]3\.0\b", "CC-BY-NC-SA-3.0"),
+    (r"\bcc[- ]by[- ]nc[- ]3\.0\b", "CC-BY-NC-3.0"),
+    (r"\bcc[- ]by[- ]2\.5\b", "CC-BY-2.5"),
+    (r"\bcc[- ]by[- ]2\.0\b", "CC-BY-2.0"),
+    (r"\bgpl[- ]3\.0\b|gnu general public license\s+version 3\b", "GPL-3.0"),
+    (r"\bgpl[- ]2\.0\b|gnu general public license\s+version 2\b", "GPL-2.0"),
     (r"\bmit\s+license\b|\blicensed\s+under\s+(?:the\s+)?mit\b", "MIT"),
     (r"\bbsd[\-\s]*3[\-\s]*clause\b", "BSD-3-Clause"),
     (r"\bbsd[\-\s]*2[\-\s]*clause\b", "BSD-2-Clause"),
     (r"\bagpl[\-\s]*3\.0\b", "AGPL-3.0"),
-    (r"\bgpl[\-\s]*3\.0\b|\bgnu\s+general\s+public\s+license\b", "GPL-3.0"),
     (r"\blgpl[\-\s]*3\.0\b", "LGPL-3.0"),
     (r"\bmpl[\-\s]*2\.0\b", "MPL-2.0"),
 ]
@@ -413,7 +430,7 @@ def normalize_single_license(raw: str | None) -> str:
     s = str(raw).strip().lower()
     if s in EXACT_ALIAS_MAP:
         return EXACT_ALIAS_MAP[s]
-    if "flux" in s and ("nc" in s or "non-commercial" in s or "dev" in s):
+    if "flux" in s and ("non-commercial" in s or "noncommercial" in s or "dev" in s):
         return "FLUX-1-Dev-NC"
     if "llama" in s:
         return "Llama-Community"
@@ -421,47 +438,27 @@ def normalize_single_license(raw: str | None) -> str:
         return "Gemma-Terms-of-Use"
     if "stability" in s:
         return "Stability-Community"
-    if "openrail" in s or "rail" in s:
+    if "openrail" in s or re.search(r"\brail\b", s):
         return "OpenRAIL"
     if "deepseek" in s:
         return "DeepSeek-License"
     if "qwen" in s and ("research" in s or "license" in s):
         return "Qwen-Research"
-    if "apache" in s and "2" in s:
+    if "apache" in s and re.search(r"\b2(?:\.0)?(?![.\d])", s):
         return "Apache-2.0"
-    if "cc-by-nc-nd" in s:
-        return "CC-BY-NC-ND-4.0"
-    if "cc-by-nc-sa" in s:
-        return "CC-BY-NC-SA-4.0"
-    if "cc-by-nc" in s or "non-commercial" in s or "noncommercial" in s:
-        return "CC-BY-NC-4.0"
-    if "cc-by-sa-4" in s:
-        return "CC-BY-SA-4.0"
-    if "cc-by-sa" in s:
-        return "CC-BY-SA-3.0"
-    if "cc-by-4" in s:
-        return "CC-BY-4.0"
-    if "cc-by" in s:
-        return "CC-BY-3.0"
+    if s.startswith(("cc-by", "gpl", "agpl", "lgpl", "cdla-", "mpl-")):
+        return "Custom/Other"
     if "cc0" in s:
         return "CC0-1.0"
     if "bsd-3" in s:
         return "BSD-3-Clause"
     if "bsd-2" in s:
         return "BSD-2-Clause"
-    if "agpl" in s:
-        return "AGPL-3.0"
-    if "lgpl" in s:
-        return "LGPL-3.0"
-    if "gpl" in s:
-        return "GPL-3.0"
-    if "mpl" in s:
-        return "MPL-2.0"
     if "odc-by" in s:
         return "ODC-BY-1.0"
     if "odbl" in s:
         return "ODbL-1.0"
-    if "cdla" in s and "permissive" in s:
+    if "cdla" in s and "permissive" in s and "2.0" in s:
         return "CDLA-Permissive-2.0"
     if "academic" in s or "research-only" in s or "research only" in s:
         return "Academic-Research-Only"
@@ -476,8 +473,9 @@ def extract_readme_licenses(readme_text: str | None) -> list[str]:
         return []
     # Strip YAML front matter
     body = re.sub(r"^\ufeff?---\s*\r?\n.*?\r?\n---\s*", "", readme_text, count=1, flags=re.DOTALL)
-    # Focus especially on license section + intro (first 12000 chars)
-    sample = body[:12000].lower()
+    sample = re.sub(r"(?im)^.*(?:code (?:is |only )?(?:licensed|released)|license for (?:the )?code|"
+                    r"source code.{0,30}license|code license|代码许可).*$", "", body).lower()
+    sample = re.sub(r"apache license\s+version 2\.0", "Apache-2.0", sample)
     found: list[str] = []
     for pat, canon in README_PATTERNS:
         if re.search(pat, sample, flags=re.IGNORECASE):
@@ -509,6 +507,16 @@ def extract_entity_license_record(entity: dict[str, Any], entity_type: str = "mo
     norm_yaml_lics = [normalize_single_license(x) for x in yaml_list if str(x).strip()]
     norm_yaml_name = normalize_single_license(yaml_lic_name) if yaml_lic_name else "Unspecified"
 
+    # Keep API cardData and YAML as separate observations when they disagree.
+    api_license = card_data.get("license")
+    if isinstance(api_license, str):
+        api_license = [api_license]
+    for value in api_license or []:
+        if value not in yaml_list:
+            yaml_list = [*yaml_list, value]
+            norm_yaml_lics.append(normalize_single_license(value))
+    file_lics = extract_readme_licenses(entity.get("_license_text"))
+
     # Source 3: README body text
     readme_lics = extract_readme_licenses(readme)
 
@@ -533,6 +541,9 @@ def extract_entity_license_record(entity: dict[str, Any], entity_type: str = "mo
     elif specific_yaml:
         primary = specific_yaml[0]
         primary_source = "yaml_front_matter"
+    elif file_lics:
+        primary = file_lics[0]
+        primary_source = "license_file"
     elif readme_lics:
         primary = readme_lics[0]
         primary_source = "readme_text"
@@ -543,7 +554,10 @@ def extract_entity_license_record(entity: dict[str, Any], entity_type: str = "mo
     # Discrepancy detection (Platform tag vs Card/README)
     discrepancy_type = "consistent"
     discrepancy_detail = ""
-    if not raw_tag_lics and readme_lics:
+    if primary == "Unspecified":
+        discrepancy_type = "all_sources_missing"
+        discrepancy_detail = "现有证据未识别到明确许可，需核对是否缺少来源或访问权限。"
+    elif not raw_tag_lics and readme_lics:
         discrepancy_type = "tag_missing_readme_present"
         discrepancy_detail = f"平台缺少 license 标签，但 README 正文提及 {', '.join(readme_lics[:3])}"
     elif "Custom/Other" in norm_tag_lics and primary not in ("Custom/Other", "Unspecified"):
@@ -564,15 +578,46 @@ def extract_entity_license_record(entity: dict[str, Any], entity_type: str = "mo
             if primary_fam == "Permissive" and restrictive_in_readme:
                 discrepancy_type = "tag_permissive_readme_restrictive"
                 discrepancy_detail = f"平台标签为宽松许可 {primary}，但卡片正文出现受限许可表述 {', '.join(restrictive_in_readme[:2])}"
-    elif not raw_tag_lics and not readme_lics:
-        discrepancy_type = "all_sources_missing"
-        discrepancy_detail = "平台标签、YAML 元数据与 README 正文均未识别到明确许可证"
+    declared = list(dict.fromkeys(specific_tags + specific_yaml + file_lics))
+    if norm_yaml_name not in ("Custom/Other", "Unspecified") and norm_yaml_name not in declared:
+        declared.append(norm_yaml_name)
+    alternatives = list(dict.fromkeys(declared + readme_lics))
+    mixed = len(set(raw_tag_lics)) > 1 or len(set(map(str, yaml_list))) > 1
+    if mixed or len(declared) > 1:
+        discrepancy_type = "multiple_declarations"
+        discrepancy_detail = "检测到多项声明，需核对适用对象、并列许可与可选许可。"
+    elif len(alternatives) > 1 and discrepancy_type != "tag_permissive_readme_restrictive":
+        discrepancy_type = "additional_mentions"
+        discrepancy_detail = "正文还涉及其他许可，需区分模型权重、代码与上游组件。"
+    elif primary_source == "license_file":
+        discrepancy_type = "file_only"
+        discrepancy_detail = "许可仅从仓库许可文件识别，需复核是否覆盖当前对象。"
+    elif primary_source == "readme_text":
+        discrepancy_type = "readme_only"
+        discrepancy_detail = "仅从正文提及的许可推断，需核对适用对象。"
 
     profile = dict(LICENSE_KB.get(primary, LICENSE_KB["Custom/Other"]))
     url = f"https://huggingface.co/{eid}" if entity_type == "model" else f"https://huggingface.co/datasets/{eid}"
 
+    revision = entity.get("sha") or "main"
+    file_name = entity.get("_license_file")
+    excerpt = ""
+    for line in readme.splitlines():
+        if re.search(r"(?i)licen[sc]e|non-commercial|许可协议|仅限研究", line) and not line.startswith("license"):
+            excerpt = line[:360]
+            break
     return {
         "entity_id": eid,
+        "yaml_licenses": yaml_list,
+        "license_file_licenses": file_lics,
+        "license_file_url": f"{url}/blob/{revision}/{file_name}" if file_name else "",
+        "license_excerpt": (entity.get("_license_text") or "")[:450].strip(),
+        "card_url": f"{url}/blob/{revision}/README.md",
+        "card_excerpt": excerpt,
+        "declared_licenses": declared,
+        "license_candidates": alternatives,
+        "needs_review": discrepancy_type in {"multiple_declarations", "additional_mentions", "file_only",
+                                               "tag_permissive_readme_restrictive", "readme_only"},
         "entity_type": entity_type,
         "canonical_license": primary,
         "primary_source": primary_source,

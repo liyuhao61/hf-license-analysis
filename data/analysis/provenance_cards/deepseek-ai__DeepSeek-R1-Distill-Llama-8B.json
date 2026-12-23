@@ -1,0 +1,153 @@
+{
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "license": {
+    "entity_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/blob/main/README.md",
+    "card_excerpt": "  <a href=\"https://github.com/deepseek-ai/DeepSeek-R1/blob/main/LICENSE\" style=\"margin: 2px;\">",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT",
+      "Apache-2.0"
+    ],
+    "needs_review": true,
+    "entity_type": "model",
+    "canonical_license": "MIT",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "mit"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "discrepancy_type": "additional_mentions",
+    "discrepancy_detail": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "MIT",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "极宽松开源许可，允许商用、微调与闭源再分发，需保留版权声明。"
+    },
+    "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+  },
+  "compatibility": {
+    "model_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+    "canonical_license": "MIT",
+    "commercial_use": "商用",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 1,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 1,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "受限商用",
+          "sources": [
+            "model:meta-llama/Llama-3.1-8B"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:meta-llama/Llama-3.1-8B"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:meta-llama/Llama-3.1-8B"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "条件限制",
+          "sources": [
+            "model:meta-llama/Llama-3.1-8B"
+          ]
+        },
+        "field_restrictions": {
+          "value": "有领域/用途限制",
+          "sources": [
+            "model:meta-llama/Llama-3.1-8B"
+          ]
+        }
+      }
+    },
+    "findings_count": 2,
+    "findings": [
+      {
+        "rule_id": "R03_TAG_README_CONFLICT",
+        "rule_name": "模型许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "upstream_type": "self",
+        "upstream_license": "MIT",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+          "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+        ]
+      },
+      {
+        "rule_id": "R05_BASE_RESTRICTED_TO_PERMISSIVE",
+        "rule_name": "基模型含领域/商业限制但衍生模型标为无限制宽松许可",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "meta-llama/Llama-3.1-8B",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Llama-Community",
+        "explanation": "上游基模型 meta-llama/Llama-3.1-8B (Llama-Community) 附带用途/商业限制条款，衍生模型 deepseek-ai/DeepSeek-R1-Distill-Llama-8B 标为宽松许可 MIT，可能遗漏下游条款传递义务。 依赖关系或许可范围需核实，降级为复核项。",
+        "evidence_urls": [
+          "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+          "https://huggingface.co/meta-llama/Llama-3.1-8B",
+          "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/blob/main/README.md#L108",
+          "https://huggingface.co/meta-llama/Llama-3.1-8B/blob/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/README.md",
+          "https://huggingface.co/meta-llama/Llama-3.1-8B/blob/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/LICENSE"
+        ],
+        "evidence_text": "| DeepSeek-R1-Distill-Llama-8B  | [Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) | [🤗 HuggingFace](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B)   |",
+        "path": [
+          "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+          "meta-llama/Llama-3.1-8B"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "path": [
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "meta-llama/Llama-3.1-8B"
+      ],
+      "confidence": "high",
+      "evidence_text": "| DeepSeek-R1-Distill-Llama-8B  | [Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B) | [🤗 HuggingFace](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B)   |",
+      "parent_node": "model:meta-llama/Llama-3.1-8B",
+      "parent_id": "meta-llama/Llama-3.1-8B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/blob/main/README.md#L108"
+    }
+  ],
+  "dataset_references": [],
+  "direct_datasets": []
+}

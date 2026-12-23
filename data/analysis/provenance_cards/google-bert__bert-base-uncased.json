@@ -2,6 +2,21 @@
   "model_id": "google-bert/bert-base-uncased",
   "license": {
     "entity_id": "google-bert/bert-base-uncased",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/google-bert/bert-base-uncased/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "hf_tag",
@@ -29,50 +44,146 @@
     "model_id": "google-bert/bert-base-uncased",
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
-    "compatibility_level": "Insufficient Information",
+    "compatibility_level": "Needs Legal Review",
     "upstream_models_count": 0,
     "direct_datasets_count": 2,
-    "findings_count": 2,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 2,
+      "unresolved": [
+        "dataset:bookcorpus/bookcorpus",
+        "dataset:legacy-datasets/wikipedia"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:legacy-datasets/wikipedia"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:legacy-datasets/wikipedia"
+          ]
+        },
+        "share_alike": {
+          "value": "Share-Alike",
+          "sources": [
+            "dataset:legacy-datasets/wikipedia"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "条件限制",
+          "sources": [
+            "dataset:legacy-datasets/wikipedia"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:legacy-datasets/wikipedia"
+          ]
+        }
+      }
+    },
+    "findings_count": 3,
     "findings": [
       {
         "rule_id": "R12_DATASET_UNSPECIFIED",
         "rule_name": "训练数据集许可缺失或外部未收录",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "bookcorpus",
+        "upstream_entity": "bookcorpus/bookcorpus",
         "upstream_type": "training_dataset",
         "upstream_license": "Unspecified",
-        "explanation": "模型 google-bert/bert-base-uncased 引用的训练数据集 bookcorpus 缺少明确许可信息，无法完成完整合规核验。",
+        "explanation": "模型 google-bert/bert-base-uncased 引用的训练数据集 bookcorpus/bookcorpus 缺少明确许可信息，无法完成完整合规核验。",
         "evidence_urls": [
           "https://huggingface.co/google-bert/bert-base-uncased",
-          "https://huggingface.co/datasets/bookcorpus"
+          "https://huggingface.co/datasets/bookcorpus/bookcorpus",
+          "https://huggingface.co/google-bert/bert-base-uncased/blob/main/README.md#L183",
+          "https://huggingface.co/datasets/bookcorpus/bookcorpus/blob/main/README.md"
+        ],
+        "evidence_text": "training data | The BERT model was pretrained on [BookCorpus](https://yknzhu.wixsite.com/mbweb), a dataset consisting of 11,038",
+        "path": [
+          "google-bert/bert-base-uncased",
+          "bookcorpus/bookcorpus"
         ]
       },
       {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "wikipedia",
+        "rule_id": "R10_SA_DATASET_NON_SA_MODEL",
+        "rule_name": "训练数据集含 Share-Alike 条款但模型未沿用",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "legacy-datasets/wikipedia",
         "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 google-bert/bert-base-uncased 引用的训练数据集 wikipedia 缺少明确许可信息，无法完成完整合规核验。",
+        "upstream_license": "CC-BY-SA-3.0",
+        "explanation": "训练数据集 legacy-datasets/wikipedia 采用 CC-BY-SA-3.0（Share-Alike），模型 google-bert/bert-base-uncased 采用 Apache-2.0；模型权重是否构成数据衍生品存在法律边界争议，需人工复核。",
         "evidence_urls": [
           "https://huggingface.co/google-bert/bert-base-uncased",
-          "https://huggingface.co/datasets/wikipedia"
+          "https://huggingface.co/datasets/legacy-datasets/wikipedia",
+          "https://huggingface.co/google-bert/bert-base-uncased/blob/main/README.md#L184",
+          "https://huggingface.co/datasets/legacy-datasets/wikipedia/blob/main/README.md"
+        ],
+        "evidence_text": "training data | unpublished books and [English Wikipedia](https://en.wikipedia.org/wiki/English_Wikipedia) (excluding lists, tables and",
+        "path": [
+          "google-bert/bert-base-uncased",
+          "legacy-datasets/wikipedia"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "legacy-datasets/wikipedia",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-SA-3.0",
+        "explanation": "训练数据集 legacy-datasets/wikipedia 需核对许可来源。检测到多项声明，需核对适用对象、并列许可与可选许可。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/google-bert/bert-base-uncased",
+          "https://huggingface.co/datasets/legacy-datasets/wikipedia",
+          "https://huggingface.co/datasets/legacy-datasets/wikipedia/blob/main/README.md",
+          "https://huggingface.co/google-bert/bert-base-uncased/blob/main/README.md#L184"
+        ],
+        "evidence_text": "training data | unpublished books and [English Wikipedia](https://en.wikipedia.org/wiki/English_Wikipedia) (excluding lists, tables and",
+        "path": [
+          "google-bert/bert-base-uncased",
+          "legacy-datasets/wikipedia"
         ]
       }
     ]
   },
   "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:google-bert/bert-base-uncased",
+      "target": "dataset:bookcorpus/bookcorpus",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/google-bert/bert-base-uncased/blob/main/README.md#L183",
+      "evidence_text": "training data | The BERT model was pretrained on [BookCorpus](https://yknzhu.wixsite.com/mbweb), a dataset consisting of 11,038",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:google-bert/bert-base-uncased",
+      "target": "dataset:legacy-datasets/wikipedia",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/google-bert/bert-base-uncased/blob/main/README.md#L184",
+      "evidence_text": "training data | unpublished books and [English Wikipedia](https://en.wikipedia.org/wiki/English_Wikipedia) (excluding lists, tables and",
+      "confidence": "medium"
+    }
+  ],
   "direct_datasets": [
     {
-      "dataset_id": "bookcorpus",
+      "dataset_id": "bookcorpus/bookcorpus",
       "license": "Unspecified"
     },
     {
-      "dataset_id": "wikipedia",
-      "license": "Unspecified"
+      "dataset_id": "legacy-datasets/wikipedia",
+      "license": "CC-BY-SA-3.0"
     }
   ]
 }

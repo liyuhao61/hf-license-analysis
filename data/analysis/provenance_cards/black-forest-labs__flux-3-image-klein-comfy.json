@@ -2,6 +2,17 @@
   "model_id": "black-forest-labs/flux-3-image-klein-comfy",
   "license": {
     "entity_id": "black-forest-labs/flux-3-image-klein-comfy",
+    "yaml_licenses": [
+      "other"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [],
+    "license_candidates": [],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "Custom/Other",
     "primary_source": "hf_tag_other",
@@ -30,9 +41,60 @@
     "canonical_license": "Custom/Other",
     "commercial_use": "未声明",
     "compatibility_level": "Needs Legal Review",
-    "upstream_models_count": 4,
+    "upstream_models_count": 5,
     "direct_datasets_count": 0,
-    "findings_count": 4,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 5,
+      "unresolved": [
+        "model:black-forest-labs/flux-3-image-klein",
+        "model:black-forest-labs/flux-3-image-klein-base"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:black-forest-labs/flux-3-image-klein-pup",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:black-forest-labs/flux-3-image-klein-pup",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:black-forest-labs/flux-3-image-klein-pup",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:black-forest-labs/flux-3-image-klein-pup",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:black-forest-labs/flux-3-image-klein-pup",
+            "model:Qwen/Qwen3.5-9B",
+            "model:Qwen/Qwen3.5-9B-Base"
+          ]
+        }
+      }
+    },
+    "findings_count": 3,
     "findings": [
       {
         "rule_id": "R02_MODEL_CUSTOM_OTHER",
@@ -44,7 +106,12 @@
         "upstream_license": "Custom/Other",
         "explanation": "模型 black-forest-labs/flux-3-image-klein-comfy 标注为 other/自定义协议，超出标准 SPDX 规则边界，需人工审阅原始许可全文。",
         "evidence_urls": [
-          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "black-forest-labs/flux-3-image-klein-comfy"
         ]
       },
       {
@@ -58,7 +125,13 @@
         "explanation": "上游基模型 black-forest-labs/flux-3-image-klein 采用 Custom/Other，须人工确认衍生模型 black-forest-labs/flux-3-image-klein-comfy 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-          "https://huggingface.co/black-forest-labs/flux-3-image-klein"
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: black-forest-labs/flux-3-image-klein",
+        "path": [
+          "black-forest-labs/flux-3-image-klein-comfy",
+          "black-forest-labs/flux-3-image-klein"
         ]
       },
       {
@@ -72,27 +145,26 @@
         "explanation": "上游基模型 black-forest-labs/flux-3-image-klein-base 采用 Custom/Other，须人工确认衍生模型 black-forest-labs/flux-3-image-klein-comfy 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-          "https://huggingface.co/black-forest-labs/flux-3-image-klein-base"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "Qwen/Qwen3.5-9B",
-        "upstream_type": "base_model(finetuned_from,hop=2)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 Qwen/Qwen3.5-9B 许可未声明或未收录，无法完整验证 black-forest-labs/flux-3-image-klein-comfy 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-          "https://huggingface.co/Qwen/Qwen3.5-9B"
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-base",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/README.md",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-base/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: black-forest-labs/flux-3-image-klein-base",
+        "path": [
+          "black-forest-labs/flux-3-image-klein-comfy",
+          "black-forest-labs/flux-3-image-klein-base"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/flux-3-image-klein"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: black-forest-labs/flux-3-image-klein",
       "parent_node": "model:black-forest-labs/flux-3-image-klein",
       "parent_id": "black-forest-labs/flux-3-image-klein",
       "relation": "finetuned_from",
@@ -100,6 +172,12 @@
       "evidence_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
     },
     {
+      "path": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/flux-3-image-klein-base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: black-forest-labs/flux-3-image-klein-base",
       "parent_node": "model:black-forest-labs/flux-3-image-klein-base",
       "parent_id": "black-forest-labs/flux-3-image-klein-base",
       "relation": "derived_from",
@@ -107,6 +185,12 @@
       "evidence_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/README.md"
     },
     {
+      "path": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/flux-3-image-klein-pup"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: black-forest-labs/flux-3-image-klein-pup",
       "parent_node": "model:black-forest-labs/flux-3-image-klein-pup",
       "parent_id": "black-forest-labs/flux-3-image-klein-pup",
       "relation": "derived_from",
@@ -114,12 +198,35 @@
       "evidence_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/README.md"
     },
     {
+      "path": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/flux-3-image-klein-pup",
+        "Qwen/Qwen3.5-9B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3.5-9B",
       "parent_node": "model:Qwen/Qwen3.5-9B",
       "parent_id": "Qwen/Qwen3.5-9B",
       "relation": "finetuned_from",
       "hop": 2,
       "evidence_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-pup"
+    },
+    {
+      "path": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/flux-3-image-klein-pup",
+        "Qwen/Qwen3.5-9B",
+        "Qwen/Qwen3.5-9B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3.5-9B-Base",
+      "parent_node": "model:Qwen/Qwen3.5-9B-Base",
+      "parent_id": "Qwen/Qwen3.5-9B-Base",
+      "relation": "finetuned_from",
+      "hop": 3,
+      "evidence_url": "https://huggingface.co/Qwen/Qwen3.5-9B"
     }
   ],
+  "dataset_references": [],
   "direct_datasets": []
 }

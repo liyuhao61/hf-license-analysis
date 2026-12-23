@@ -2,6 +2,21 @@
   "model_id": "autogluon/chronos-2",
   "license": {
     "entity_id": "autogluon/chronos-2",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/autogluon/chronos-2/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "hf_tag",
@@ -29,13 +44,122 @@
     "model_id": "autogluon/chronos-2",
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
-    "compatibility_level": "Compatible",
+    "compatibility_level": "Needs Legal Review",
     "upstream_models_count": 0,
     "direct_datasets_count": 2,
-    "findings_count": 0,
-    "findings": []
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 2,
+      "unresolved": [
+        "dataset:autogluon/chronos_datasets",
+        "dataset:Salesforce/GiftEvalPretrain"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:autogluon/chronos_datasets",
+            "dataset:Salesforce/GiftEvalPretrain"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:autogluon/chronos_datasets",
+            "dataset:Salesforce/GiftEvalPretrain"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "dataset:autogluon/chronos_datasets",
+            "dataset:Salesforce/GiftEvalPretrain"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "dataset:autogluon/chronos_datasets",
+            "dataset:Salesforce/GiftEvalPretrain"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:autogluon/chronos_datasets",
+            "dataset:Salesforce/GiftEvalPretrain"
+          ]
+        }
+      }
+    },
+    "findings_count": 2,
+    "findings": [
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "autogluon/chronos_datasets",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-4.0",
+        "explanation": "训练数据集 autogluon/chronos_datasets 需核对许可来源。仅从正文提及的许可推断，需核对适用对象。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/autogluon/chronos-2",
+          "https://huggingface.co/datasets/autogluon/chronos_datasets",
+          "https://huggingface.co/datasets/autogluon/chronos_datasets/blob/main/README.md",
+          "https://huggingface.co/autogluon/chronos-2/blob/main/README.md#L164"
+        ],
+        "evidence_text": "training data | - Subset of [Chronos Datasets](https://huggingface.co/datasets/autogluon/chronos_datasets) (excluding test portion of datasets that overlap with GIFT-Eval)",
+        "path": [
+          "autogluon/chronos-2",
+          "autogluon/chronos_datasets"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "Salesforce/GiftEvalPretrain",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Apache-2.0",
+        "explanation": "训练数据集 Salesforce/GiftEvalPretrain 需核对许可来源。平台标签为宽松许可 Apache-2.0，但卡片正文出现受限许可表述 Academic-Research-Only，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/autogluon/chronos-2",
+          "https://huggingface.co/datasets/Salesforce/GiftEvalPretrain",
+          "https://huggingface.co/datasets/Salesforce/GiftEvalPretrain/blob/main/README.md",
+          "https://huggingface.co/autogluon/chronos-2/blob/main/README.md#L165"
+        ],
+        "evidence_text": "training data | - Subset of [GIFT-Eval Pretrain](https://huggingface.co/datasets/Salesforce/GiftEvalPretrain)",
+        "path": [
+          "autogluon/chronos-2",
+          "Salesforce/GiftEvalPretrain"
+        ]
+      }
+    ]
   },
   "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:autogluon/chronos-2",
+      "target": "dataset:autogluon/chronos_datasets",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/autogluon/chronos-2/blob/main/README.md#L164",
+      "evidence_text": "training data | - Subset of [Chronos Datasets](https://huggingface.co/datasets/autogluon/chronos_datasets) (excluding test portion of datasets that overlap with GIFT-Eval)",
+      "confidence": "high"
+    },
+    {
+      "source": "model:autogluon/chronos-2",
+      "target": "dataset:Salesforce/GiftEvalPretrain",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/autogluon/chronos-2/blob/main/README.md#L165",
+      "evidence_text": "training data | - Subset of [GIFT-Eval Pretrain](https://huggingface.co/datasets/Salesforce/GiftEvalPretrain)",
+      "confidence": "high"
+    }
+  ],
   "direct_datasets": [
     {
       "dataset_id": "autogluon/chronos_datasets",

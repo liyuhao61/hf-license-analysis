@@ -1,0 +1,251 @@
+{
+  "model_id": "jhu-clsp/mmBERT-small",
+  "license": {
+    "entity_id": "jhu-clsp/mmBERT-small",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md",
+    "card_excerpt": "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT"
+    ],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "MIT",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "mit"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "MIT",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "极宽松开源许可，允许商用、微调与闭源再分发，需保留版权声明。"
+    },
+    "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small"
+  },
+  "compatibility": {
+    "model_id": "jhu-clsp/mmBERT-small",
+    "canonical_license": "MIT",
+    "commercial_use": "商用",
+    "compatibility_level": "Insufficient Information",
+    "upstream_models_count": 0,
+    "direct_datasets_count": 7,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 7,
+      "unresolved": [
+        "dataset:jhu-clsp/mmbert-pretrain-p2-fineweb2-langs",
+        "dataset:jhu-clsp/mmbert-pretrain-p3-fineweb2-langs"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:jhu-clsp/mmBERT-decay-data",
+            "dataset:jhu-clsp/mmBERT-midtraining-data",
+            "dataset:orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+            "dataset:orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+            "dataset:orionweller/mmBERT-pretrain-p3-others"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:jhu-clsp/mmBERT-decay-data",
+            "dataset:jhu-clsp/mmBERT-midtraining-data",
+            "dataset:orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+            "dataset:orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+            "dataset:orionweller/mmBERT-pretrain-p3-others"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "dataset:jhu-clsp/mmBERT-decay-data",
+            "dataset:jhu-clsp/mmBERT-midtraining-data",
+            "dataset:orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+            "dataset:orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+            "dataset:orionweller/mmBERT-pretrain-p3-others"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "dataset:jhu-clsp/mmBERT-decay-data",
+            "dataset:jhu-clsp/mmBERT-midtraining-data",
+            "dataset:orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+            "dataset:orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+            "dataset:orionweller/mmBERT-pretrain-p3-others"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:jhu-clsp/mmBERT-decay-data",
+            "dataset:jhu-clsp/mmBERT-midtraining-data",
+            "dataset:orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+            "dataset:orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+            "dataset:orionweller/mmBERT-pretrain-p3-others"
+          ]
+        }
+      }
+    },
+    "findings_count": 2,
+    "findings": [
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "jhu-clsp/mmbert-pretrain-p2-fineweb2-langs",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 jhu-clsp/mmBERT-small 引用的训练数据集 jhu-clsp/mmbert-pretrain-p2-fineweb2-langs 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/jhu-clsp/mmBERT-small",
+          "https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p2-fineweb2-langs",
+          "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L2265"
+        ],
+        "evidence_text": "training data | | [Pre-training P2](https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p2-fineweb2-langs) | - | Extension data for pre-training |",
+        "path": [
+          "jhu-clsp/mmBERT-small",
+          "jhu-clsp/mmbert-pretrain-p2-fineweb2-langs"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "jhu-clsp/mmbert-pretrain-p3-fineweb2-langs",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 jhu-clsp/mmBERT-small 引用的训练数据集 jhu-clsp/mmbert-pretrain-p3-fineweb2-langs 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/jhu-clsp/mmBERT-small",
+          "https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p3-fineweb2-langs",
+          "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L2266"
+        ],
+        "evidence_text": "training data | | [Pre-training P3](https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p3-fineweb2-langs) | - | Final pre-training data |",
+        "path": [
+          "jhu-clsp/mmBERT-small",
+          "jhu-clsp/mmbert-pretrain-p3-fineweb2-langs"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:jhu-clsp/mmBERT-decay-data",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L1909",
+      "evidence_text": "training data | | Decay Phase | [mmbert-decay](https://huggingface.co/datasets/jhu-clsp/mmbert-decay-data) | 100B | 1833 languages, premium quality |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:jhu-clsp/mmBERT-midtraining-data",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L1908",
+      "evidence_text": "training data | | Mid-training | [mmbert-midtraining](https://huggingface.co/datasets/jhu-clsp/mmbert-midtraining-data) | 600B | 110 languages, context extension to 8K |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L1905",
+      "evidence_text": "training data | | Pre-training P1 | [mmbert-pretrain-p1](https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p1-fineweb2-langs) | 2.3T | 60 languages, foundational training |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L1906",
+      "evidence_text": "training data | | Pre-training P2 | [mmbert-pretrain-p2](https://huggingface.co/datasets/jhu-clsp/mmBERT-pretrain-p2-fineweb2-remaining) | - | Extension data for pre-training phase |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:orionweller/mmBERT-pretrain-p3-others",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L1907",
+      "evidence_text": "training data | | Pre-training P3 | [mmbert-pretrain-p3](https://huggingface.co/datasets/jhu-clsp/mmBERT-pretrain-p3-others) | - | Final pre-training data |",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:jhu-clsp/mmbert-pretrain-p2-fineweb2-langs",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L2265",
+      "evidence_text": "training data | | [Pre-training P2](https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p2-fineweb2-langs) | - | Extension data for pre-training |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:jhu-clsp/mmBERT-small",
+      "target": "dataset:jhu-clsp/mmbert-pretrain-p3-fineweb2-langs",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/jhu-clsp/mmBERT-small/blob/abc32620dd4f6ab06f5fbe905dc25f310618e09f/README.md#L2266",
+      "evidence_text": "training data | | [Pre-training P3](https://huggingface.co/datasets/jhu-clsp/mmbert-pretrain-p3-fineweb2-langs) | - | Final pre-training data |",
+      "confidence": "high"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "jhu-clsp/mmBERT-decay-data",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "jhu-clsp/mmBERT-midtraining-data",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "orionweller/mmBERT-pretrain-p1-fineweb2-langs",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "orionweller/mmBERT-pretrain-p2-fineweb2-remaining",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "orionweller/mmBERT-pretrain-p3-others",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "jhu-clsp/mmbert-pretrain-p2-fineweb2-langs",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "jhu-clsp/mmbert-pretrain-p3-fineweb2-langs",
+      "license": "Unspecified"
+    }
+  ]
+}

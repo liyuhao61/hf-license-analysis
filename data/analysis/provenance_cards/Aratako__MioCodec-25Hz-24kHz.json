@@ -2,6 +2,21 @@
   "model_id": "Aratako/MioCodec-25Hz-24kHz",
   "license": {
     "entity_id": "Aratako/MioCodec-25Hz-24kHz",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "MIT",
     "primary_source": "hf_tag",
@@ -29,58 +44,120 @@
     "model_id": "Aratako/MioCodec-25Hz-24kHz",
     "canonical_license": "MIT",
     "commercial_use": "商用",
-    "compatibility_level": "Insufficient Information",
+    "compatibility_level": "Compatible",
     "upstream_models_count": 0,
     "direct_datasets_count": 4,
-    "findings_count": 2,
-    "findings": [
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "mythicinfinity/Libriheavy-HQ",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 Aratako/MioCodec-25Hz-24kHz 引用的训练数据集 mythicinfinity/Libriheavy-HQ 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz",
-          "https://huggingface.co/datasets/mythicinfinity/Libriheavy-HQ"
-        ]
-      },
-      {
-        "rule_id": "R12_DATASET_UNSPECIFIED",
-        "rule_name": "训练数据集许可缺失或外部未收录",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "amphion/Emilia-Dataset",
-        "upstream_type": "training_dataset",
-        "upstream_license": "Unspecified",
-        "explanation": "模型 Aratako/MioCodec-25Hz-24kHz 引用的训练数据集 amphion/Emilia-Dataset 缺少明确许可信息，无法完成完整合规核验。",
-        "evidence_urls": [
-          "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz",
-          "https://huggingface.co/datasets/amphion/Emilia-Dataset"
-        ]
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 4,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:sarulab-speech/mls_sidon",
+            "dataset:mythicinfinity/libriheavy",
+            "dataset:nvidia/hifitts-2",
+            "dataset:Amphion/Emilia-Dataset"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:sarulab-speech/mls_sidon",
+            "dataset:mythicinfinity/libriheavy",
+            "dataset:nvidia/hifitts-2",
+            "dataset:Amphion/Emilia-Dataset"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "dataset:sarulab-speech/mls_sidon",
+            "dataset:mythicinfinity/libriheavy",
+            "dataset:nvidia/hifitts-2",
+            "dataset:Amphion/Emilia-Dataset"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "dataset:sarulab-speech/mls_sidon",
+            "dataset:mythicinfinity/libriheavy",
+            "dataset:nvidia/hifitts-2",
+            "dataset:Amphion/Emilia-Dataset"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:sarulab-speech/mls_sidon",
+            "dataset:mythicinfinity/libriheavy",
+            "dataset:nvidia/hifitts-2",
+            "dataset:Amphion/Emilia-Dataset"
+          ]
+        }
       }
-    ]
+    },
+    "findings_count": 0,
+    "findings": []
   },
   "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:Aratako/MioCodec-25Hz-24kHz",
+      "target": "dataset:sarulab-speech/mls_sidon",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz/blob/main/README.md#L141",
+      "evidence_text": "📚 training data | | **English** | ~4,000h | [MLS-Sidon](https://huggingface.co/datasets/sarulab-speech/mls_sidon) |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:Aratako/MioCodec-25Hz-24kHz",
+      "target": "dataset:mythicinfinity/libriheavy",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz/blob/main/README.md#L140",
+      "evidence_text": "📚 training data | | **English** | ~500h | [Libriheavy-HQ](https://huggingface.co/datasets/mythicinfinity/Libriheavy-HQ) |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:Aratako/MioCodec-25Hz-24kHz",
+      "target": "dataset:nvidia/hifitts-2",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz/blob/main/README.md#L142",
+      "evidence_text": "📚 training data | | **English** | ~9,000h | [HiFiTTS-2](https://huggingface.co/datasets/nvidia/hifitts-2) |",
+      "confidence": "high"
+    },
+    {
+      "source": "model:Aratako/MioCodec-25Hz-24kHz",
+      "target": "dataset:Amphion/Emilia-Dataset",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-24kHz/blob/main/README.md#L143",
+      "evidence_text": "📚 training data | | **English** | ~27,000h | [Emilia-YODAS](https://huggingface.co/datasets/amphion/Emilia-Dataset) |",
+      "confidence": "high"
+    }
+  ],
   "direct_datasets": [
     {
       "dataset_id": "sarulab-speech/mls_sidon",
       "license": "CC-BY-4.0"
     },
     {
-      "dataset_id": "mythicinfinity/Libriheavy-HQ",
-      "license": "Unspecified"
+      "dataset_id": "mythicinfinity/libriheavy",
+      "license": "Apache-2.0"
     },
     {
       "dataset_id": "nvidia/hifitts-2",
       "license": "CC-BY-4.0"
     },
     {
-      "dataset_id": "amphion/Emilia-Dataset",
-      "license": "Unspecified"
+      "dataset_id": "Amphion/Emilia-Dataset",
+      "license": "CC-BY-4.0"
     }
   ]
 }

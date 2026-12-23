@@ -2,6 +2,21 @@
   "model_id": "HuggingFaceH4/zephyr-7b-beta",
   "license": {
     "entity_id": "HuggingFaceH4/zephyr-7b-beta",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/main/README.md",
+    "card_excerpt": "- **License:** MIT",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "MIT",
     "primary_source": "hf_tag",
@@ -32,26 +47,101 @@
     "compatibility_level": "Insufficient Information",
     "upstream_models_count": 1,
     "direct_datasets_count": 2,
-    "findings_count": 1,
+    "pending_datasets_count": 2,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 3,
+      "unresolved": [
+        "dataset:openbmb/UltraFeedback"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:mistralai/Mistral-7B-v0.1",
+            "dataset:openbmb/UltraChat"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:mistralai/Mistral-7B-v0.1",
+            "dataset:openbmb/UltraChat"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:mistralai/Mistral-7B-v0.1",
+            "dataset:openbmb/UltraChat"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:mistralai/Mistral-7B-v0.1",
+            "dataset:openbmb/UltraChat"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:mistralai/Mistral-7B-v0.1",
+            "dataset:openbmb/UltraChat"
+          ]
+        }
+      }
+    },
+    "findings_count": 2,
     "findings": [
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
         "level": "Insufficient Information",
         "severity": "low",
-        "upstream_entity": "mistralai/Mistral-7B-v0.1",
-        "upstream_type": "base_model(finetuned_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 mistralai/Mistral-7B-v0.1 许可未声明或未收录，无法完整验证 HuggingFaceH4/zephyr-7b-beta 的继承兼容性。",
+        "upstream_entity": "HuggingFaceH4/zephyr-7b-beta",
+        "upstream_type": "reference",
+        "upstream_license": "MIT",
+        "explanation": "发现 2 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
         "evidence_urls": [
           "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
-          "https://huggingface.co/mistralai/Mistral-7B-v0.1"
+          "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/main/README.md"
+        ],
+        "evidence_text": "HuggingFaceH4/ultrachat_200k、HuggingFaceH4/ultrafeedback_binarized",
+        "path": [
+          "HuggingFaceH4/zephyr-7b-beta"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "openbmb/UltraFeedback",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 HuggingFaceH4/zephyr-7b-beta 引用的训练数据集 openbmb/UltraFeedback 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
+          "https://huggingface.co/datasets/openbmb/UltraFeedback",
+          "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/main/README.md#L247"
+        ],
+        "evidence_text": "intended uses & limitations | We then further aligned the model with [🤗 TRL's](https://github.com/huggingface/trl) `DPOTrainer` on the [openbmb/UltraFeedback](https://huggingface.co/datasets/openbmb/UltraFeedback) dataset, which contains 64k prompts and model completions that are ranked by GPT-4.",
+        "path": [
+          "HuggingFaceH4/zephyr-7b-beta",
+          "openbmb/UltraFeedback"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "HuggingFaceH4/zephyr-7b-beta",
+        "mistralai/Mistral-7B-v0.1"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mistralai/Mistral-7B-v0.1",
       "parent_node": "model:mistralai/Mistral-7B-v0.1",
       "parent_id": "mistralai/Mistral-7B-v0.1",
       "relation": "finetuned_from",
@@ -59,14 +149,52 @@
       "evidence_url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta"
     }
   ],
+  "dataset_references": [
+    {
+      "source": "model:HuggingFaceH4/zephyr-7b-beta",
+      "target": "dataset:HuggingFaceH4/ultrachat_200k",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
+      "evidence_text": "datasets: HuggingFaceH4/ultrachat_200k",
+      "confidence": "low"
+    },
+    {
+      "source": "model:HuggingFaceH4/zephyr-7b-beta",
+      "target": "dataset:HuggingFaceH4/ultrafeedback_binarized",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
+      "evidence_text": "datasets: HuggingFaceH4/ultrafeedback_binarized",
+      "confidence": "low"
+    },
+    {
+      "source": "model:HuggingFaceH4/zephyr-7b-beta",
+      "target": "dataset:openbmb/UltraChat",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/main/README.md#L246",
+      "evidence_text": "intended uses & limitations | The model was initially fine-tuned on a filtered and preprocessed of the [`UltraChat`](https://huggingface.co/datasets/stingning/ultrachat) dataset, which contains a diverse range of synthetic dialogues generated by ChatGPT.",
+      "confidence": "high"
+    },
+    {
+      "source": "model:HuggingFaceH4/zephyr-7b-beta",
+      "target": "dataset:openbmb/UltraFeedback",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/main/README.md#L247",
+      "evidence_text": "intended uses & limitations | We then further aligned the model with [🤗 TRL's](https://github.com/huggingface/trl) `DPOTrainer` on the [openbmb/UltraFeedback](https://huggingface.co/datasets/openbmb/UltraFeedback) dataset, which contains 64k prompts and model completions that are ranked by GPT-4.",
+      "confidence": "high"
+    }
+  ],
   "direct_datasets": [
     {
-      "dataset_id": "HuggingFaceH4/ultrachat_200k",
+      "dataset_id": "openbmb/UltraChat",
       "license": "MIT"
     },
     {
-      "dataset_id": "HuggingFaceH4/ultrafeedback_binarized",
-      "license": "MIT"
+      "dataset_id": "openbmb/UltraFeedback",
+      "license": "Unspecified"
     }
   ]
 }

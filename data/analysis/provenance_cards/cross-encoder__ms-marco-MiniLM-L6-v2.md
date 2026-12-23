@@ -16,17 +16,18 @@
 | 衍生限制 | 无限制 |
 | 领域限制 | 无 |
 
-## 2. 上游基模型谱系
-- (Hop 1) `quantized_from` -> `cross-encoder/ms-marco-MiniLM-L12-v2` (https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
-- (Hop 2) `quantized_from` -> `microsoft/MiniLM-L12-H384-uncased` (https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2)
+许可候选：Apache-2.0。
 
-## 3. 关联训练数据集
-- `sentence-transformers/msmarco` — 许可证：`Unspecified`
+## 2. 上游基模型谱系
+上游已知条件中各维度最严格的一项为 商用 商用、署名 需署名、相同方式共享 无、衍生 无限制、用途 无。其中 0 项上游仍需核实。是否适用于当前权重需分别确认。
+
+- cross-encoder/ms-marco-MiniLM-L6-v2 → cross-encoder/ms-marco-MiniLM-L12-v2 (Hop 1) `quantized_from` -> `cross-encoder/ms-marco-MiniLM-L12-v2` (https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
+- cross-encoder/ms-marco-MiniLM-L6-v2 → cross-encoder/ms-marco-MiniLM-L12-v2 → microsoft/MiniLM-L12-H384-uncased (Hop 2) `quantized_from` -> `microsoft/MiniLM-L12-H384-uncased` (https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2)
+
+## 3. 数据集引用和用途
+- `sentence-transformers/msmarco` · `Unspecified` [用途待核实](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
 
 ## 4. 兼容性分析与证据链
-- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
-  - 说明：上游基模型 microsoft/MiniLM-L12-H384-uncased 许可未声明或未收录，无法完整验证 cross-encoder/ms-marco-MiniLM-L6-v2 的继承兼容性。
-  - 证据：https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2, https://huggingface.co/microsoft/MiniLM-L12-H384-uncased
-- **[Insufficient Information] 训练数据集许可缺失或外部未收录** (`R12_DATASET_UNSPECIFIED`)
-  - 说明：模型 cross-encoder/ms-marco-MiniLM-L6-v2 引用的训练数据集 sentence-transformers/msmarco 缺少明确许可信息，无法完成完整合规核验。
-  - 证据：https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2, https://huggingface.co/datasets/sentence-transformers/msmarco
+- **[Insufficient Information] 数据集用途待核实** (`R17_DATASET_ROLE`)
+  - 说明：发现 1 项数据集引用，缺少明确训练或评测证据。详见关联列表。
+  - 证据：https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2, https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/blob/main/README.md

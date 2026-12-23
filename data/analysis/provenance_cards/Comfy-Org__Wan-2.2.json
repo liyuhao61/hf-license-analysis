@@ -2,6 +2,21 @@
   "model_id": "Comfy-Org/Wan-2.2",
   "license": {
     "entity_id": "Comfy-Org/Wan-2.2",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "hf_tag",
@@ -29,11 +44,84 @@
     "model_id": "Comfy-Org/Wan-2.2",
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
-    "compatibility_level": "Insufficient Information",
-    "upstream_models_count": 14,
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 13,
     "direct_datasets_count": 0,
-    "findings_count": 11,
+    "pending_datasets_count": 0,
+    "aggregate_repository": true,
+    "upstream_terms": {
+      "count": 13,
+      "unresolved": [
+        "model:Wan-AI/Wan2.2-Animate-14B",
+        "model:nvidia/ChronoEdit-14B-Diffusers",
+        "model:alibaba-pai/Wan2.2-Fun-A14B-Control-Camera",
+        "model:alibaba-pai/Wan2.2-Fun-A14B-Control",
+        "model:alibaba-pai/Wan2.2-Fun-5B-Control",
+        "model:alibaba-pai/Wan2.2-Fun-5B-InP",
+        "model:alibaba-pai/Wan2.2-Fun-A14B-InP",
+        "model:alibaba-pai/Wan2.2-VACE-Fun-A14B",
+        "model:Wan-AI/Wan2.2-S2V-14B",
+        "model:Wan-AI/Wan2.2-T2V-A14B",
+        "model:Wan-AI/Wan2.2-TI2V-5B"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:Wan-AI/Wan2.2-I2V-A14B",
+            "model:lightx2v/Wan2.2-Distill-Loras"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:Wan-AI/Wan2.2-I2V-A14B",
+            "model:lightx2v/Wan2.2-Distill-Loras"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:Wan-AI/Wan2.2-I2V-A14B",
+            "model:lightx2v/Wan2.2-Distill-Loras"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:Wan-AI/Wan2.2-I2V-A14B",
+            "model:lightx2v/Wan2.2-Distill-Loras"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:Wan-AI/Wan2.2-I2V-A14B",
+            "model:lightx2v/Wan2.2-Distill-Loras"
+          ]
+        }
+      }
+    },
+    "findings_count": 12,
     "findings": [
+      {
+        "rule_id": "R15_AGGREGATE",
+        "rule_name": "多基模型仓库需按文件复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "Comfy-Org/Wan-2.2",
+        "upstream_type": "self",
+        "upstream_license": "Apache-2.0",
+        "explanation": "该仓库有 13 个直接基模型，需核对具体权重文件对应的许可。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.2",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "Comfy-Org/Wan-2.2"
+        ]
+      },
       {
         "rule_id": "R08_BASE_UNSPECIFIED",
         "rule_name": "上游基模型许可信息缺失",
@@ -46,6 +134,11 @@
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
           "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.2-Animate-14B",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "Wan-AI/Wan2.2-Animate-14B"
         ]
       },
       {
@@ -59,7 +152,13 @@
         "explanation": "上游基模型 nvidia/ChronoEdit-14B-Diffusers 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/nvidia/ChronoEdit-14B-Diffusers"
+          "https://huggingface.co/nvidia/ChronoEdit-14B-Diffusers",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: nvidia/ChronoEdit-14B-Diffusers",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "nvidia/ChronoEdit-14B-Diffusers"
         ]
       },
       {
@@ -73,7 +172,13 @@
         "explanation": "上游基模型 alibaba-pai/Wan2.2-Fun-A14B-Control-Camera 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-Control-Camera"
+          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-Control-Camera",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-A14B-Control-Camera",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "alibaba-pai/Wan2.2-Fun-A14B-Control-Camera"
         ]
       },
       {
@@ -87,7 +192,13 @@
         "explanation": "上游基模型 alibaba-pai/Wan2.2-Fun-A14B-Control 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-Control"
+          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-Control",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-A14B-Control",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "alibaba-pai/Wan2.2-Fun-A14B-Control"
         ]
       },
       {
@@ -101,7 +212,13 @@
         "explanation": "上游基模型 alibaba-pai/Wan2.2-Fun-5B-Control 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control"
+          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-5B-Control",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "alibaba-pai/Wan2.2-Fun-5B-Control"
         ]
       },
       {
@@ -115,7 +232,13 @@
         "explanation": "上游基模型 alibaba-pai/Wan2.2-Fun-5B-InP 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-InP"
+          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-InP",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-5B-InP",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "alibaba-pai/Wan2.2-Fun-5B-InP"
         ]
       },
       {
@@ -129,7 +252,13 @@
         "explanation": "上游基模型 alibaba-pai/Wan2.2-Fun-A14B-InP 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-InP"
+          "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-InP",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-A14B-InP",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "alibaba-pai/Wan2.2-Fun-A14B-InP"
         ]
       },
       {
@@ -143,7 +272,13 @@
         "explanation": "上游基模型 alibaba-pai/Wan2.2-VACE-Fun-A14B 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B"
+          "https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.2-VACE-Fun-A14B",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "alibaba-pai/Wan2.2-VACE-Fun-A14B"
         ]
       },
       {
@@ -157,7 +292,13 @@
         "explanation": "上游基模型 Wan-AI/Wan2.2-S2V-14B 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/Wan-AI/Wan2.2-S2V-14B"
+          "https://huggingface.co/Wan-AI/Wan2.2-S2V-14B",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.2-S2V-14B",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "Wan-AI/Wan2.2-S2V-14B"
         ]
       },
       {
@@ -171,7 +312,13 @@
         "explanation": "上游基模型 Wan-AI/Wan2.2-T2V-A14B 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B"
+          "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.2-T2V-A14B",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "Wan-AI/Wan2.2-T2V-A14B"
         ]
       },
       {
@@ -185,13 +332,25 @@
         "explanation": "上游基模型 Wan-AI/Wan2.2-TI2V-5B 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.2 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/Comfy-Org/Wan-2.2",
-          "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B"
+          "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+          "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.2-TI2V-5B",
+        "path": [
+          "Comfy-Org/Wan-2.2",
+          "Wan-AI/Wan2.2-TI2V-5B"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "Wan-AI/Wan2.2-Animate-14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.2-Animate-14B",
       "parent_node": "model:Wan-AI/Wan2.2-Animate-14B",
       "parent_id": "Wan-AI/Wan2.2-Animate-14B",
       "relation": "finetuned_from",
@@ -199,6 +358,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "nvidia/ChronoEdit-14B-Diffusers"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: nvidia/ChronoEdit-14B-Diffusers",
       "parent_node": "model:nvidia/ChronoEdit-14B-Diffusers",
       "parent_id": "nvidia/ChronoEdit-14B-Diffusers",
       "relation": "derived_from",
@@ -206,6 +371,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "alibaba-pai/Wan2.2-Fun-A14B-Control-Camera"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-A14B-Control-Camera",
       "parent_node": "model:alibaba-pai/Wan2.2-Fun-A14B-Control-Camera",
       "parent_id": "alibaba-pai/Wan2.2-Fun-A14B-Control-Camera",
       "relation": "derived_from",
@@ -213,6 +384,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "alibaba-pai/Wan2.2-Fun-A14B-Control"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-A14B-Control",
       "parent_node": "model:alibaba-pai/Wan2.2-Fun-A14B-Control",
       "parent_id": "alibaba-pai/Wan2.2-Fun-A14B-Control",
       "relation": "derived_from",
@@ -220,6 +397,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "alibaba-pai/Wan2.2-Fun-5B-Control"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-5B-Control",
       "parent_node": "model:alibaba-pai/Wan2.2-Fun-5B-Control",
       "parent_id": "alibaba-pai/Wan2.2-Fun-5B-Control",
       "relation": "derived_from",
@@ -227,6 +410,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "alibaba-pai/Wan2.2-Fun-5B-InP"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-5B-InP",
       "parent_node": "model:alibaba-pai/Wan2.2-Fun-5B-InP",
       "parent_id": "alibaba-pai/Wan2.2-Fun-5B-InP",
       "relation": "derived_from",
@@ -234,6 +423,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "alibaba-pai/Wan2.2-Fun-A14B-InP"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.2-Fun-A14B-InP",
       "parent_node": "model:alibaba-pai/Wan2.2-Fun-A14B-InP",
       "parent_id": "alibaba-pai/Wan2.2-Fun-A14B-InP",
       "relation": "derived_from",
@@ -241,6 +436,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "alibaba-pai/Wan2.2-VACE-Fun-A14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.2-VACE-Fun-A14B",
       "parent_node": "model:alibaba-pai/Wan2.2-VACE-Fun-A14B",
       "parent_id": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
       "relation": "derived_from",
@@ -248,6 +449,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "Wan-AI/Wan2.2-I2V-A14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.2-I2V-A14B",
       "parent_node": "model:Wan-AI/Wan2.2-I2V-A14B",
       "parent_id": "Wan-AI/Wan2.2-I2V-A14B",
       "relation": "derived_from",
@@ -255,6 +462,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "Wan-AI/Wan2.2-S2V-14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.2-S2V-14B",
       "parent_node": "model:Wan-AI/Wan2.2-S2V-14B",
       "parent_id": "Wan-AI/Wan2.2-S2V-14B",
       "relation": "derived_from",
@@ -262,6 +475,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "Wan-AI/Wan2.2-T2V-A14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.2-T2V-A14B",
       "parent_node": "model:Wan-AI/Wan2.2-T2V-A14B",
       "parent_id": "Wan-AI/Wan2.2-T2V-A14B",
       "relation": "derived_from",
@@ -269,6 +488,12 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "Wan-AI/Wan2.2-TI2V-5B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.2-TI2V-5B",
       "parent_node": "model:Wan-AI/Wan2.2-TI2V-5B",
       "parent_id": "Wan-AI/Wan2.2-TI2V-5B",
       "relation": "derived_from",
@@ -276,19 +501,19 @@
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
     },
     {
+      "path": [
+        "Comfy-Org/Wan-2.2",
+        "lightx2v/Wan2.2-Distill-Loras"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: lightx2v/Wan2.2-Distill-Loras",
       "parent_node": "model:lightx2v/Wan2.2-Distill-Loras",
       "parent_id": "lightx2v/Wan2.2-Distill-Loras",
       "relation": "derived_from",
       "hop": 1,
       "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md"
-    },
-    {
-      "parent_node": "model:Wan-AI/Wan2.2-I2V-A14B",
-      "parent_id": "Wan-AI/Wan2.2-I2V-A14B",
-      "relation": "finetuned_from",
-      "hop": 2,
-      "evidence_url": "https://huggingface.co/lightx2v/Wan2.2-Distill-Loras"
     }
   ],
+  "dataset_references": [],
   "direct_datasets": []
 }

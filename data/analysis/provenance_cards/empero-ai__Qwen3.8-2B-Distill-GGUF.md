@@ -5,7 +5,7 @@
 - **任务类型**：text-generation
 - **下载量 / 点赞量**：609,775 / 188
 - **规范化许可证**：`Apache-2.0`（主要来源：`hf_tag`）
-- **综合兼容等级**：**`Insufficient Information`**
+- **综合兼容等级**：**`Likely Compatible`**
 
 ## 1. 许可证五维结构化画像
 | 维度 | 结构化取值 |
@@ -16,18 +16,17 @@
 | 衍生限制 | 无限制 |
 | 领域限制 | 无 |
 
-## 2. 上游基模型谱系
-- (Hop 1) `quantized_from` -> `empero-ai/Qwen3.8-2B-Distill` (https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF)
-- (Hop 1) `quantized_from` -> `empero-ai/Qwen3.8-2B` (https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/blob/main/README.md)
-- (Hop 2) `finetuned_from` -> `Qwen/Qwen3.5-2B` (https://huggingface.co/empero-ai/Qwen3.8-2B-Distill)
+许可候选：Apache-2.0。
 
-## 3. 关联训练数据集
-- 未在元数据中声明训练数据集
+## 2. 上游基模型谱系
+上游已知条件中各维度最严格的一项为 商用 商用、署名 需署名、相同方式共享 无、衍生 无限制、用途 无。其中 0 项上游仍需核实。是否适用于当前权重需分别确认。
+
+- empero-ai/Qwen3.8-2B-Distill-GGUF → empero-ai/Qwen3.8-2B-Distill (Hop 1) `quantized_from` -> `empero-ai/Qwen3.8-2B-Distill` (https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/blob/main/README.md)
+- empero-ai/Qwen3.8-2B-Distill-GGUF → Qwen/Qwen3.5-2B (Hop 1) `derived_from` -> `Qwen/Qwen3.5-2B` (https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/blob/main/README.md#L96)
+- empero-ai/Qwen3.8-2B-Distill-GGUF → Qwen/Qwen3.5-2B → Qwen/Qwen3.5-2B-Base (Hop 2) `finetuned_from` -> `Qwen/Qwen3.5-2B-Base` (https://huggingface.co/Qwen/Qwen3.5-2B)
+
+## 3. 数据集引用和用途
+- 当前快照缺少明确的训练用途证据
 
 ## 4. 兼容性分析与证据链
-- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
-  - 说明：上游基模型 empero-ai/Qwen3.8-2B 许可未声明或未收录，无法完整验证 empero-ai/Qwen3.8-2B-Distill-GGUF 的继承兼容性。
-  - 证据：https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF, https://huggingface.co/empero-ai/Qwen3.8-2B
-- **[Insufficient Information] 上游基模型许可信息缺失** (`R08_BASE_UNSPECIFIED`)
-  - 说明：上游基模型 Qwen/Qwen3.5-2B 许可未声明或未收录，无法完整验证 empero-ai/Qwen3.8-2B-Distill-GGUF 的继承兼容性。
-  - 证据：https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF, https://huggingface.co/Qwen/Qwen3.5-2B
+- 未检出高风险或待复核冲突项。

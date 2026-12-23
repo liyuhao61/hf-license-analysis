@@ -1,0 +1,56 @@
+{
+  "scope": "开发期定向回归案例，仅检查给定对象和候选对，不能估算全平台效果。",
+  "regression": {
+    "model_license": {
+      "n": 17,
+      "correct": 17,
+      "accuracy": 1.0,
+      "errors": []
+    },
+    "dataset_license": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "errors": []
+    },
+    "role": {
+      "n": 18,
+      "correct": 18,
+      "accuracy": 1.0,
+      "positive": "trained_on",
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "errors": []
+    },
+    "parent": {
+      "n": 9,
+      "correct": 9,
+      "accuracy": 1.0,
+      "positive": "yes",
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "errors": []
+    }
+  },
+  "independent_review": {
+    "n": 80,
+    "tasks": {
+      "model_license": 14,
+      "risk": 20,
+      "role": 18,
+      "parent": 14,
+      "dataset_license": 14
+    },
+    "completed_a": 0,
+    "completed_b": 0,
+    "status": "pending"
+  }
+}

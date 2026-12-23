@@ -1,0 +1,553 @@
+{
+  "model_id": "Comfy-Org/Wan-2.1",
+  "license": {
+    "entity_id": "Comfy-Org/Wan-2.1",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/ddc3310a3aea914622253a6ef0f14b114ef62f3d/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1"
+  },
+  "compatibility": {
+    "model_id": "Comfy-Org/Wan-2.1",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 14,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 0,
+    "aggregate_repository": true,
+    "upstream_terms": {
+      "count": 14,
+      "unresolved": [
+        "model:MAGREF-Video/MAGREF",
+        "model:Wan-AI/Wan2.1-FLF2V-14B-720P",
+        "model:alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+        "model:alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+        "model:alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+        "model:alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+        "model:Wan-AI/Wan2.1-I2V-14B-480P",
+        "model:Wan-AI/Wan2.1-I2V-14B-720P",
+        "model:Wan-AI/Wan2.1-T2V-1.3B",
+        "model:Wan-AI/Wan2.1-T2V-14B",
+        "model:htdong/Wan-Alpha",
+        "model:MeiGen-AI/InfiniteTalk"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:Wan-AI/Wan2.1-VACE-1.3B",
+            "model:Wan-AI/Wan2.1-VACE-14B"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:Wan-AI/Wan2.1-VACE-1.3B",
+            "model:Wan-AI/Wan2.1-VACE-14B"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:Wan-AI/Wan2.1-VACE-1.3B",
+            "model:Wan-AI/Wan2.1-VACE-14B"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:Wan-AI/Wan2.1-VACE-1.3B",
+            "model:Wan-AI/Wan2.1-VACE-14B"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:Wan-AI/Wan2.1-VACE-1.3B",
+            "model:Wan-AI/Wan2.1-VACE-14B"
+          ]
+        }
+      }
+    },
+    "findings_count": 13,
+    "findings": [
+      {
+        "rule_id": "R15_AGGREGATE",
+        "rule_name": "多基模型仓库需按文件复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "Comfy-Org/Wan-2.1",
+        "upstream_type": "self",
+        "upstream_license": "Apache-2.0",
+        "explanation": "该仓库有 14 个直接基模型，需核对具体权重文件对应的许可。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/ddc3310a3aea914622253a6ef0f14b114ef62f3d/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "Comfy-Org/Wan-2.1"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "MAGREF-Video/MAGREF",
+        "upstream_type": "base_model(finetuned_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 MAGREF-Video/MAGREF 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/MAGREF-Video/MAGREF"
+        ],
+        "evidence_text": "base_model: MAGREF-Video/MAGREF",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "MAGREF-Video/MAGREF"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Wan-AI/Wan2.1-FLF2V-14B-720P",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 Wan-AI/Wan2.1-FLF2V-14B-720P 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.1-FLF2V-14B-720P",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "Wan-AI/Wan2.1-FLF2V-14B-720P"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Wan-AI/Wan2.1-I2V-14B-480P",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 Wan-AI/Wan2.1-I2V-14B-480P 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.1-I2V-14B-480P",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "Wan-AI/Wan2.1-I2V-14B-480P"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Wan-AI/Wan2.1-I2V-14B-720P",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 Wan-AI/Wan2.1-I2V-14B-720P 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.1-I2V-14B-720P",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "Wan-AI/Wan2.1-I2V-14B-720P"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Wan-AI/Wan2.1-T2V-1.3B",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 Wan-AI/Wan2.1-T2V-1.3B 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.1-T2V-1.3B",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "Wan-AI/Wan2.1-T2V-1.3B"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "Wan-AI/Wan2.1-T2V-14B",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 Wan-AI/Wan2.1-T2V-14B 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Wan-AI/Wan2.1-T2V-14B",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "Wan-AI/Wan2.1-T2V-14B"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "htdong/Wan-Alpha",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 htdong/Wan-Alpha 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/htdong/Wan-Alpha",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: htdong/Wan-Alpha",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "htdong/Wan-Alpha"
+        ]
+      },
+      {
+        "rule_id": "R08_BASE_UNSPECIFIED",
+        "rule_name": "上游基模型许可信息缺失",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "MeiGen-AI/InfiniteTalk",
+        "upstream_type": "base_model(derived_from,hop=1)",
+        "upstream_license": "Unspecified",
+        "explanation": "上游基模型 MeiGen-AI/InfiniteTalk 许可未声明或未收录，无法完整验证 Comfy-Org/Wan-2.1 的继承兼容性。",
+        "evidence_urls": [
+          "https://huggingface.co/Comfy-Org/Wan-2.1",
+          "https://huggingface.co/MeiGen-AI/InfiniteTalk",
+          "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: MeiGen-AI/InfiniteTalk",
+        "path": [
+          "Comfy-Org/Wan-2.1",
+          "MeiGen-AI/InfiniteTalk"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "MAGREF-Video/MAGREF"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: MAGREF-Video/MAGREF",
+      "parent_node": "model:MAGREF-Video/MAGREF",
+      "parent_id": "MAGREF-Video/MAGREF",
+      "relation": "finetuned_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-FLF2V-14B-720P"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "parent_node": "model:Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "parent_id": "Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+      "parent_node": "model:alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+      "parent_id": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+      "parent_node": "model:alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+      "parent_id": "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+      "parent_node": "model:alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+      "parent_id": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+      "parent_node": "model:alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+      "parent_id": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-I2V-14B-480P"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-I2V-14B-480P",
+      "parent_node": "model:Wan-AI/Wan2.1-I2V-14B-480P",
+      "parent_id": "Wan-AI/Wan2.1-I2V-14B-480P",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-I2V-14B-720P"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-I2V-14B-720P",
+      "parent_node": "model:Wan-AI/Wan2.1-I2V-14B-720P",
+      "parent_id": "Wan-AI/Wan2.1-I2V-14B-720P",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-T2V-1.3B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-T2V-1.3B",
+      "parent_node": "model:Wan-AI/Wan2.1-T2V-1.3B",
+      "parent_id": "Wan-AI/Wan2.1-T2V-1.3B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-T2V-14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-T2V-14B",
+      "parent_node": "model:Wan-AI/Wan2.1-T2V-14B",
+      "parent_id": "Wan-AI/Wan2.1-T2V-14B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-VACE-1.3B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-VACE-1.3B",
+      "parent_node": "model:Wan-AI/Wan2.1-VACE-1.3B",
+      "parent_id": "Wan-AI/Wan2.1-VACE-1.3B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "Wan-AI/Wan2.1-VACE-14B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Wan-AI/Wan2.1-VACE-14B",
+      "parent_node": "model:Wan-AI/Wan2.1-VACE-14B",
+      "parent_id": "Wan-AI/Wan2.1-VACE-14B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "htdong/Wan-Alpha"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: htdong/Wan-Alpha",
+      "parent_node": "model:htdong/Wan-Alpha",
+      "parent_id": "htdong/Wan-Alpha",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    },
+    {
+      "path": [
+        "Comfy-Org/Wan-2.1",
+        "MeiGen-AI/InfiniteTalk"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: MeiGen-AI/InfiniteTalk",
+      "parent_node": "model:MeiGen-AI/InfiniteTalk",
+      "parent_id": "MeiGen-AI/InfiniteTalk",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/Comfy-Org/Wan-2.1/blob/main/README.md"
+    }
+  ],
+  "dataset_references": [],
+  "direct_datasets": []
+}

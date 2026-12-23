@@ -2,6 +2,29 @@
   "model_id": "audio-cpp/audio.cpp-gguf",
   "license": {
     "entity_id": "audio-cpp/audio.cpp-gguf",
+    "yaml_licenses": [
+      "other"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+    "card_excerpt": "The table lists the GGUF packages currently provided by this repository. License",
+    "declared_licenses": [],
+    "license_candidates": [
+      "Stability-Community",
+      "CC-BY-NC-ND-4.0",
+      "CC-BY-NC-SA-4.0",
+      "CC-BY-NC-4.0",
+      "CC-BY-SA-4.0",
+      "CC-BY-4.0",
+      "Apache-2.0",
+      "GPL-3.0",
+      "MIT",
+      "BSD-3-Clause",
+      "BSD-2-Clause"
+    ],
+    "needs_review": true,
     "entity_type": "model",
     "canonical_license": "Stability-Community",
     "primary_source": "readme_text",
@@ -18,12 +41,13 @@
       "CC-BY-SA-4.0",
       "CC-BY-4.0",
       "Apache-2.0",
+      "GPL-3.0",
+      "MIT",
       "BSD-3-Clause",
-      "BSD-2-Clause",
-      "GPL-3.0"
+      "BSD-2-Clause"
     ],
-    "discrepancy_type": "tag_other_refined_by_card",
-    "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Stability-Community",
+    "discrepancy_type": "additional_mentions",
+    "discrepancy_detail": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
     "profile": {
       "family": "Custom-AI-Model",
       "spdx": "NONE",
@@ -32,7 +56,7 @@
       "share_alike": "无",
       "derivative_restrictions": "条件限制",
       "field_restrictions": "有领域/用途限制",
-      "notes": "Stability AI 社区许可：年收入超 100 万美元组织须申请企业授权。"
+      "notes": "需核对当前版本的收入门槛与企业授权条件。"
     },
     "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf"
   },
@@ -40,11 +64,257 @@
     "model_id": "audio-cpp/audio.cpp-gguf",
     "canonical_license": "Stability-Community",
     "commercial_use": "受限商用",
-    "compatibility_level": "Conflict",
-    "upstream_models_count": 110,
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 109,
     "direct_datasets_count": 0,
-    "findings_count": 67,
+    "pending_datasets_count": 0,
+    "aggregate_repository": true,
+    "upstream_terms": {
+      "count": 109,
+      "unresolved": [
+        "model:myned-ai/pocket-tts-greek",
+        "model:kobimusic/dettato",
+        "model:kobimusic/dettato-evidence",
+        "model:kobimusic/dettato-grouper",
+        "model:kobimusic/dettato-drums",
+        "model:gradium/phonon-40m-fr",
+        "model:gradium/phonon-40m-multilingual",
+        "model:Reson8/Rumble-2-Flash",
+        "model:ibm-granite/granite-speech-5.0-2b",
+        "model:VoxDance-Lab/VoxMel-0.6B",
+        "model:alibabasglab/MossFormer2_SR_48K",
+        "model:alibabasglab/MossFormer2_SE_48K",
+        "model:alibabasglab/MossFormer2_SS_16K",
+        "model:oruk/orukeet",
+        "model:HeartMuLa/MuLaCover",
+        "model:MiniMaxAI/MiniMax-H3",
+        "model:ACE-Step/Ace-Step1.5",
+        "model:ACE-Step/acestep-v15-base",
+        "model:Banafo/Kroko-ASR",
+        "model:ConwayResearch/Underdog-Bark-3.0",
+        "model:dots-studio/dots.tts-mf",
+        "model:dots-studio/dots.tts-soar",
+        "model:FermionResearch/Phonon-2",
+        "model:fishaudio/s2-pro",
+        "model:ai-sage/GigaAM-Multilingual",
+        "model:ai-sage/GigaAM-Multilingual-v2",
+        "model:ai-sage/GigaAM-v3",
+        "model:IndexTeam/IndexTTS-2",
+        "model:IndexTeam/IndexTTS-2.5",
+        "model:OpenBMB/VoxCPM2",
+        "model:Qwen/Qwen3-ASR-0.6B",
+        "model:Qwen/Qwen3-ASR-1.7B-hf",
+        "model:Qwen/Qwen3-ForcedAligner-0.6B",
+        "model:Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+        "model:Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+        "model:Qwen/Qwen3-TTS-Tokenizer-12Hz",
+        "model:RMSnow/Vevo2",
+        "model:bosonai/higgs-audio-v3-stt",
+        "model:bosonai/higgs-audio-v3-tts-4b",
+        "model:k2-fsa/OmniVoice",
+        "model:KaleComputer/kale-tts-1-nano",
+        "model:KaleComputer/kale-tts-1-tiny",
+        "model:KittenML/kitten-tts-2",
+        "model:llm-jp/llm-jp-3-150m",
+        "model:microsoft/VibeVoice-ASR",
+        "model:microsoft/VibeVoice-ASR-Streaming-7B",
+        "model:mlx-community/SeedVC-MLX",
+        "model:mlx-community/mel-roformer-mlx",
+        "model:mlx-community/supertonic-3-mlx",
+        "model:mlx-community/wavlm-base-plus-mlx",
+        "model:neuphonic/neutts-2e",
+        "model:syvai/hviske-v5.3",
+        "model:nvidia/diar_sortformer_4spk-v1",
+        "model:nvidia/magpie_tts_multilingual_357m",
+        "model:nvidia/nemotron-3.5-asr-streaming-0.6b",
+        "model:nvidia/personaplex-7b-v1",
+        "model:owensong/Inflect-Micro-v2",
+        "model:stabilityai/stable-audio-3-medium",
+        "model:stabilityai/stable-audio-3-small-music",
+        "model:stabilityai/stable-audio-3-small-sfx",
+        "model:third-intelligence/Haas-ja-v1.0",
+        "model:KaleComputer/kale-tts-1-base",
+        "model:nvidia/nemotron-speech-streaming-en-0.6b",
+        "model:kyutai/moshiko-pytorch-bf16",
+        "model:hexgrad/Kokoro-82M",
+        "model:yl4579/StyleTTS2-LJSpeech"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "非商用",
+          "sources": [
+            "model:HeartMuLa/MuLaCover",
+            "model:MuScriptor/muscriptor-small"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:ACE-Music/Ace-Step1.5",
+            "model:KittenML/kitten-tts-2-mini",
+            "model:KittenML/kitten-tts-mini-0.8",
+            "model:ASLP-lab/YingMusic-Singer-Plus",
+            "model:Ekam/Libra-TTS",
+            "model:ASLP-lab/M5-TTS-50M-VoiceClone",
+            "model:ASLP-lab/M5-TTS-50M-CustomVoice",
+            "model:ASLP-lab/M5-TTS-Audio-Tokenizer",
+            "model:charactr/vocos-mel-24khz",
+            "model:HeartMuLa/MuLaCover",
+            "model:OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+            "model:Aratako/Irodori-TTS-500M-v3",
+            "model:Aratako/Irodori-TTS-600M-v3-VoiceDesign",
+            "model:Aratako/Irodori-TTS-v4.1-Small",
+            "model:Aratako/MioCodec-25Hz-44.1kHz-v2",
+            "model:Aratako/MioTTS-1.7B",
+            "model:Aratako/Semantic-DACVAE-Japanese-32dim",
+            "model:Banafo/Kroko-ASR",
+            "model:FermionResearch/Phonon-2",
+            "model:FunAudioLLM/Fun-ASR-Nano-2512-hf",
+            "model:HeartMuLa/HeartCodec-oss-20260123",
+            "model:HeartMuLa/HeartMuLa-oss-3B",
+            "model:HeartMuLa/HeartMuLaGen",
+            "model:ASLP-lab/MeanVC2",
+            "model:OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
+            "model:OpenMOSS-Team/MOSS-Audio-Tokenizer-v2",
+            "model:OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+            "model:OpenMOSS-Team/MOSS-TTS-Nano-100M",
+            "model:Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+            "model:Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+            "model:ResembleAI/chatterbox",
+            "model:KaleComputer/kale-tts-1-nano",
+            "model:KaleComputer/kale-tts-1-tiny",
+            "model:KittenML/kitten-tts-2",
+            "model:kyutai/pocket-tts",
+            "model:microsoft/VibeVoice-1.5B",
+            "model:mistralai/Voxtral-Mini-4B-Realtime-2602",
+            "model:MuScriptor/muscriptor-small",
+            "model:nvidia/parakeet-tdt-0.6b-v3",
+            "model:Qwen/Qwen3-1.7B",
+            "model:Aratako/Irodori-TTS-500M-v2",
+            "model:Aratako/Irodori-TTS-v4-Small",
+            "model:Aratako/MioCodec-25Hz-24kHz",
+            "model:Qwen/Qwen3-1.7B-Base",
+            "model:Aratako/Semantic-DACVAE-Japanese",
+            "model:facebook/dacvae-watermarked",
+            "model:Qwen/Qwen3-0.6B",
+            "model:KaleComputer/kale-tts-1-base",
+            "model:mistralai/Ministral-3-3B-Base-2512",
+            "model:kyutai/moshiko-pytorch-bf16",
+            "model:Qwen/Qwen3-0.6B-Base",
+            "model:hexgrad/Kokoro-82M"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:ACE-Music/Ace-Step1.5",
+            "model:KittenML/kitten-tts-2-mini",
+            "model:KittenML/kitten-tts-mini-0.8",
+            "model:ASLP-lab/YingMusic-Singer-Plus",
+            "model:Ekam/Libra-TTS",
+            "model:ASLP-lab/M5-TTS-50M-VoiceClone",
+            "model:ASLP-lab/M5-TTS-50M-CustomVoice",
+            "model:ASLP-lab/M5-TTS-Audio-Tokenizer",
+            "model:charactr/vocos-mel-24khz",
+            "model:HeartMuLa/MuLaCover",
+            "model:OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+            "model:Aratako/Irodori-TTS-500M-v3",
+            "model:Aratako/Irodori-TTS-600M-v3-VoiceDesign",
+            "model:Aratako/Irodori-TTS-v4.1-Small",
+            "model:Aratako/MioCodec-25Hz-44.1kHz-v2",
+            "model:Aratako/MioTTS-1.7B",
+            "model:Aratako/Semantic-DACVAE-Japanese-32dim",
+            "model:Banafo/Kroko-ASR",
+            "model:FermionResearch/Phonon-2",
+            "model:FunAudioLLM/Fun-ASR-Nano-2512-hf",
+            "model:HeartMuLa/HeartCodec-oss-20260123",
+            "model:HeartMuLa/HeartMuLa-oss-3B",
+            "model:HeartMuLa/HeartMuLaGen",
+            "model:ASLP-lab/MeanVC2",
+            "model:OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
+            "model:OpenMOSS-Team/MOSS-Audio-Tokenizer-v2",
+            "model:OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+            "model:OpenMOSS-Team/MOSS-TTS-Nano-100M",
+            "model:Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+            "model:Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+            "model:ResembleAI/chatterbox",
+            "model:KaleComputer/kale-tts-1-nano",
+            "model:KaleComputer/kale-tts-1-tiny",
+            "model:KittenML/kitten-tts-2",
+            "model:kyutai/pocket-tts",
+            "model:microsoft/VibeVoice-1.5B",
+            "model:mistralai/Voxtral-Mini-4B-Realtime-2602",
+            "model:MuScriptor/muscriptor-small",
+            "model:nvidia/parakeet-tdt-0.6b-v3",
+            "model:Qwen/Qwen3-1.7B",
+            "model:Aratako/Irodori-TTS-500M-v2",
+            "model:Aratako/Irodori-TTS-v4-Small",
+            "model:Aratako/MioCodec-25Hz-24kHz",
+            "model:Qwen/Qwen3-1.7B-Base",
+            "model:Aratako/Semantic-DACVAE-Japanese",
+            "model:facebook/dacvae-watermarked",
+            "model:Qwen/Qwen3-0.6B",
+            "model:KaleComputer/kale-tts-1-base",
+            "model:mistralai/Ministral-3-3B-Base-2512",
+            "model:kyutai/moshiko-pytorch-bf16",
+            "model:Qwen/Qwen3-0.6B-Base",
+            "model:hexgrad/Kokoro-82M"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "条件限制",
+          "sources": [
+            "model:HeartMuLa/MuLaCover",
+            "model:MuScriptor/muscriptor-small"
+          ]
+        },
+        "field_restrictions": {
+          "value": "有领域/用途限制",
+          "sources": [
+            "model:HeartMuLa/MuLaCover",
+            "model:MuScriptor/muscriptor-small"
+          ]
+        }
+      }
+    },
+    "findings_count": 70,
     "findings": [
+      {
+        "rule_id": "R03_TAG_README_CONFLICT",
+        "rule_name": "模型许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "audio-cpp/audio.cpp-gguf",
+        "upstream_type": "self",
+        "upstream_license": "Stability-Community",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "audio-cpp/audio.cpp-gguf"
+        ]
+      },
+      {
+        "rule_id": "R15_AGGREGATE",
+        "rule_name": "多基模型仓库需按文件复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "audio-cpp/audio.cpp-gguf",
+        "upstream_type": "self",
+        "upstream_license": "Stability-Community",
+        "explanation": "该仓库有 94 个直接基模型，需核对具体权重文件对应的许可。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "audio-cpp/audio.cpp-gguf"
+        ]
+      },
       {
         "rule_id": "R08_BASE_UNSPECIFIED",
         "rule_name": "上游基模型许可信息缺失",
@@ -56,7 +326,13 @@
         "explanation": "上游基模型 myned-ai/pocket-tts-greek 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/myned-ai/pocket-tts-greek"
+          "https://huggingface.co/myned-ai/pocket-tts-greek",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: myned-ai/pocket-tts-greek",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "myned-ai/pocket-tts-greek"
         ]
       },
       {
@@ -70,7 +346,13 @@
         "explanation": "上游基模型 kobimusic/dettato 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/kobimusic/dettato"
+          "https://huggingface.co/kobimusic/dettato",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: kobimusic/dettato",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "kobimusic/dettato"
         ]
       },
       {
@@ -84,7 +366,13 @@
         "explanation": "上游基模型 kobimusic/dettato-evidence 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/kobimusic/dettato-evidence"
+          "https://huggingface.co/kobimusic/dettato-evidence",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: kobimusic/dettato-evidence",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "kobimusic/dettato-evidence"
         ]
       },
       {
@@ -98,7 +386,13 @@
         "explanation": "上游基模型 kobimusic/dettato-grouper 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/kobimusic/dettato-grouper"
+          "https://huggingface.co/kobimusic/dettato-grouper",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: kobimusic/dettato-grouper",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "kobimusic/dettato-grouper"
         ]
       },
       {
@@ -112,7 +406,13 @@
         "explanation": "上游基模型 kobimusic/dettato-drums 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/kobimusic/dettato-drums"
+          "https://huggingface.co/kobimusic/dettato-drums",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: kobimusic/dettato-drums",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "kobimusic/dettato-drums"
         ]
       },
       {
@@ -126,7 +426,13 @@
         "explanation": "上游基模型 gradium/phonon-40m-fr 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/gradium/phonon-40m-fr"
+          "https://huggingface.co/gradium/phonon-40m-fr",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: gradium/phonon-40m-fr",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "gradium/phonon-40m-fr"
         ]
       },
       {
@@ -140,7 +446,13 @@
         "explanation": "上游基模型 gradium/phonon-40m-multilingual 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/gradium/phonon-40m-multilingual"
+          "https://huggingface.co/gradium/phonon-40m-multilingual",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: gradium/phonon-40m-multilingual",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "gradium/phonon-40m-multilingual"
         ]
       },
       {
@@ -154,7 +466,13 @@
         "explanation": "上游基模型 Reson8/Rumble-2-Flash 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Reson8/Rumble-2-Flash"
+          "https://huggingface.co/Reson8/Rumble-2-Flash",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Reson8/Rumble-2-Flash",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Reson8/Rumble-2-Flash"
         ]
       },
       {
@@ -168,7 +486,13 @@
         "explanation": "上游基模型 ibm-granite/granite-speech-5.0-2b 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+          "https://huggingface.co/ibm-granite/granite-speech-5.0-2b",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ibm-granite/granite-speech-5.0-2b",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ibm-granite/granite-speech-5.0-2b"
         ]
       },
       {
@@ -182,21 +506,13 @@
         "explanation": "上游基模型 VoxDance-Lab/VoxMel-0.6B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/VoxDance-Lab/VoxMel-0.6B"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "charactr/vocos-mel-24khz",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 charactr/vocos-mel-24khz 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/charactr/vocos-mel-24khz"
+          "https://huggingface.co/VoxDance-Lab/VoxMel-0.6B",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: VoxDance-Lab/VoxMel-0.6B",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "VoxDance-Lab/VoxMel-0.6B"
         ]
       },
       {
@@ -210,7 +526,13 @@
         "explanation": "上游基模型 alibabasglab/MossFormer2_SR_48K 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/alibabasglab/MossFormer2_SR_48K"
+          "https://huggingface.co/alibabasglab/MossFormer2_SR_48K",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibabasglab/MossFormer2_SR_48K",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "alibabasglab/MossFormer2_SR_48K"
         ]
       },
       {
@@ -224,7 +546,13 @@
         "explanation": "上游基模型 alibabasglab/MossFormer2_SE_48K 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/alibabasglab/MossFormer2_SE_48K"
+          "https://huggingface.co/alibabasglab/MossFormer2_SE_48K",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibabasglab/MossFormer2_SE_48K",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "alibabasglab/MossFormer2_SE_48K"
         ]
       },
       {
@@ -238,7 +566,13 @@
         "explanation": "上游基模型 alibabasglab/MossFormer2_SS_16K 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/alibabasglab/MossFormer2_SS_16K"
+          "https://huggingface.co/alibabasglab/MossFormer2_SS_16K",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: alibabasglab/MossFormer2_SS_16K",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "alibabasglab/MossFormer2_SS_16K"
         ]
       },
       {
@@ -252,21 +586,55 @@
         "explanation": "上游基模型 oruk/orukeet 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/oruk/orukeet"
+          "https://huggingface.co/oruk/orukeet",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: oruk/orukeet",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "oruk/orukeet"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "HeartMuLa/MuLaCover",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "CC-BY-NC-4.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/HeartMuLa/MuLaCover",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/HeartMuLa/MuLaCover/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: HeartMuLa/MuLaCover",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "HeartMuLa/MuLaCover"
         ]
       },
       {
         "rule_id": "R04_BASE_NC_TO_COMMERCIAL",
         "rule_name": "基模型非商用但衍生模型标为可商用/受限商用",
-        "level": "Conflict",
-        "severity": "high",
+        "level": "Needs Legal Review",
+        "severity": "medium",
         "upstream_entity": "HeartMuLa/MuLaCover",
         "upstream_type": "base_model(quantized_from,hop=1)",
         "upstream_license": "CC-BY-NC-4.0",
-        "explanation": "上游基模型 HeartMuLa/MuLaCover (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。",
+        "explanation": "上游基模型 HeartMuLa/MuLaCover (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。 依赖关系或许可范围需核实，降级为复核项。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/HeartMuLa/MuLaCover"
+          "https://huggingface.co/HeartMuLa/MuLaCover",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/HeartMuLa/MuLaCover/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: HeartMuLa/MuLaCover",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "HeartMuLa/MuLaCover"
         ]
       },
       {
@@ -280,7 +648,14 @@
         "explanation": "上游基模型 MiniMaxAI/MiniMax-H3 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+          "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: MiniMaxAI/MiniMax-H3",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "MiniMaxAI/MiniMax-H3"
         ]
       },
       {
@@ -294,7 +669,13 @@
         "explanation": "上游基模型 ACE-Step/Ace-Step1.5 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ACE-Step/Ace-Step1.5"
+          "https://huggingface.co/ACE-Step/Ace-Step1.5",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ACE-Step/Ace-Step1.5",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ACE-Step/Ace-Step1.5"
         ]
       },
       {
@@ -308,7 +689,34 @@
         "explanation": "上游基模型 ACE-Step/acestep-v15-base 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ACE-Step/acestep-v15-base"
+          "https://huggingface.co/ACE-Step/acestep-v15-base",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ACE-Step/acestep-v15-base",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ACE-Step/acestep-v15-base"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "Banafo/Kroko-ASR",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "仅从正文提及的许可推断，需核对适用对象。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/Banafo/Kroko-ASR",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/Banafo/Kroko-ASR/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Banafo/Kroko-ASR",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Banafo/Kroko-ASR"
         ]
       },
       {
@@ -322,7 +730,13 @@
         "explanation": "上游基模型 ConwayResearch/Underdog-Bark-3.0 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0"
+          "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ConwayResearch/Underdog-Bark-3.0",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ConwayResearch/Underdog-Bark-3.0"
         ]
       },
       {
@@ -336,7 +750,13 @@
         "explanation": "上游基模型 dots-studio/dots.tts-mf 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/dots-studio/dots.tts-mf"
+          "https://huggingface.co/dots-studio/dots.tts-mf",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: dots-studio/dots.tts-mf",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "dots-studio/dots.tts-mf"
         ]
       },
       {
@@ -350,7 +770,34 @@
         "explanation": "上游基模型 dots-studio/dots.tts-soar 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/dots-studio/dots.tts-soar"
+          "https://huggingface.co/dots-studio/dots.tts-soar",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: dots-studio/dots.tts-soar",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "dots-studio/dots.tts-soar"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "FermionResearch/Phonon-2",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "CC-BY-4.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/FermionResearch/Phonon-2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/FermionResearch/Phonon-2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: FermionResearch/Phonon-2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "FermionResearch/Phonon-2"
         ]
       },
       {
@@ -364,7 +811,13 @@
         "explanation": "上游基模型 fishaudio/s2-pro 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/fishaudio/s2-pro"
+          "https://huggingface.co/fishaudio/s2-pro",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: fishaudio/s2-pro",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "fishaudio/s2-pro"
         ]
       },
       {
@@ -378,7 +831,13 @@
         "explanation": "上游基模型 ai-sage/GigaAM-Multilingual 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ai-sage/GigaAM-Multilingual"
+          "https://huggingface.co/ai-sage/GigaAM-Multilingual",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ai-sage/GigaAM-Multilingual",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ai-sage/GigaAM-Multilingual"
         ]
       },
       {
@@ -392,7 +851,13 @@
         "explanation": "上游基模型 ai-sage/GigaAM-Multilingual-v2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ai-sage/GigaAM-Multilingual-v2"
+          "https://huggingface.co/ai-sage/GigaAM-Multilingual-v2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ai-sage/GigaAM-Multilingual-v2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ai-sage/GigaAM-Multilingual-v2"
         ]
       },
       {
@@ -406,7 +871,13 @@
         "explanation": "上游基模型 ai-sage/GigaAM-v3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ai-sage/GigaAM-v3"
+          "https://huggingface.co/ai-sage/GigaAM-v3",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: ai-sage/GigaAM-v3",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "ai-sage/GigaAM-v3"
         ]
       },
       {
@@ -420,7 +891,14 @@
         "explanation": "上游基模型 IndexTeam/IndexTTS-2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/IndexTeam/IndexTTS-2"
+          "https://huggingface.co/IndexTeam/IndexTTS-2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/IndexTeam/IndexTTS-2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: IndexTeam/IndexTTS-2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "IndexTeam/IndexTTS-2"
         ]
       },
       {
@@ -434,7 +912,14 @@
         "explanation": "上游基模型 IndexTeam/IndexTTS-2.5 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+          "https://huggingface.co/IndexTeam/IndexTTS-2.5",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/IndexTeam/IndexTTS-2.5/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: IndexTeam/IndexTTS-2.5",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "IndexTeam/IndexTTS-2.5"
         ]
       },
       {
@@ -448,7 +933,13 @@
         "explanation": "上游基模型 OpenBMB/VoxCPM2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/OpenBMB/VoxCPM2"
+          "https://huggingface.co/OpenBMB/VoxCPM2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: OpenBMB/VoxCPM2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "OpenBMB/VoxCPM2"
         ]
       },
       {
@@ -462,7 +953,13 @@
         "explanation": "上游基模型 Qwen/Qwen3-ASR-0.6B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+          "https://huggingface.co/Qwen/Qwen3-ASR-0.6B",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Qwen/Qwen3-ASR-0.6B",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Qwen/Qwen3-ASR-0.6B"
         ]
       },
       {
@@ -476,7 +973,13 @@
         "explanation": "上游基模型 Qwen/Qwen3-ASR-1.7B-hf 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf"
+          "https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Qwen/Qwen3-ASR-1.7B-hf",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Qwen/Qwen3-ASR-1.7B-hf"
         ]
       },
       {
@@ -490,7 +993,13 @@
         "explanation": "上游基模型 Qwen/Qwen3-ForcedAligner-0.6B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B"
+          "https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Qwen/Qwen3-ForcedAligner-0.6B",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Qwen/Qwen3-ForcedAligner-0.6B"
         ]
       },
       {
@@ -504,21 +1013,13 @@
         "explanation": "上游基模型 Qwen/Qwen3-TTS-12Hz-0.6B-Base 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 Qwen/Qwen3-TTS-12Hz-1.7B-Base 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+          "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
         ]
       },
       {
@@ -532,7 +1033,13 @@
         "explanation": "上游基模型 Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+          "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
         ]
       },
       {
@@ -546,21 +1053,13 @@
         "explanation": "上游基模型 Qwen/Qwen3-TTS-Tokenizer-12Hz 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/Qwen/Qwen3-TTS-Tokenizer-12Hz"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "ResembleAI/chatterbox",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 ResembleAI/chatterbox 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/ResembleAI/chatterbox"
+          "https://huggingface.co/Qwen/Qwen3-TTS-Tokenizer-12Hz",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Qwen/Qwen3-TTS-Tokenizer-12Hz",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "Qwen/Qwen3-TTS-Tokenizer-12Hz"
         ]
       },
       {
@@ -574,7 +1073,13 @@
         "explanation": "上游基模型 RMSnow/Vevo2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/RMSnow/Vevo2"
+          "https://huggingface.co/RMSnow/Vevo2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: RMSnow/Vevo2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "RMSnow/Vevo2"
         ]
       },
       {
@@ -588,7 +1093,13 @@
         "explanation": "上游基模型 bosonai/higgs-audio-v3-stt 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/bosonai/higgs-audio-v3-stt"
+          "https://huggingface.co/bosonai/higgs-audio-v3-stt",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: bosonai/higgs-audio-v3-stt",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "bosonai/higgs-audio-v3-stt"
         ]
       },
       {
@@ -602,7 +1113,13 @@
         "explanation": "上游基模型 bosonai/higgs-audio-v3-tts-4b 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/bosonai/higgs-audio-v3-tts-4b"
+          "https://huggingface.co/bosonai/higgs-audio-v3-tts-4b",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: bosonai/higgs-audio-v3-tts-4b",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "bosonai/higgs-audio-v3-tts-4b"
         ]
       },
       {
@@ -616,21 +1133,77 @@
         "explanation": "上游基模型 k2-fsa/OmniVoice 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/k2-fsa/OmniVoice"
+          "https://huggingface.co/k2-fsa/OmniVoice",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/k2-fsa/OmniVoice/blob/3fc979d1cd72492cd679c5ac2611e0d7ac047ba1/README.md"
+        ],
+        "evidence_text": "base_model: k2-fsa/OmniVoice",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "k2-fsa/OmniVoice"
         ]
       },
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "kyutai/pocket-tts",
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "KaleComputer/kale-tts-1-nano",
         "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 kyutai/pocket-tts 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/kyutai/pocket-tts"
+          "https://huggingface.co/KaleComputer/kale-tts-1-nano",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/KaleComputer/kale-tts-1-nano/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: KaleComputer/kale-tts-1-nano",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "KaleComputer/kale-tts-1-nano"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "KaleComputer/kale-tts-1-tiny",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: KaleComputer/kale-tts-1-tiny",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "KaleComputer/kale-tts-1-tiny"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "KittenML/kitten-tts-2",
+        "upstream_type": "base_model(quantized_from,hop=1)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "仅从正文提及的许可推断，需核对适用对象。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/KittenML/kitten-tts-2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/KittenML/kitten-tts-2/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: KittenML/kitten-tts-2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "KittenML/kitten-tts-2"
         ]
       },
       {
@@ -644,21 +1217,13 @@
         "explanation": "上游基模型 llm-jp/llm-jp-3-150m 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/llm-jp/llm-jp-3-150m"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "microsoft/VibeVoice-1.5B",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 microsoft/VibeVoice-1.5B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/microsoft/VibeVoice-1.5B"
+          "https://huggingface.co/llm-jp/llm-jp-3-150m",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: llm-jp/llm-jp-3-150m",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "llm-jp/llm-jp-3-150m"
         ]
       },
       {
@@ -672,7 +1237,13 @@
         "explanation": "上游基模型 microsoft/VibeVoice-ASR 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/microsoft/VibeVoice-ASR"
+          "https://huggingface.co/microsoft/VibeVoice-ASR",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: microsoft/VibeVoice-ASR",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "microsoft/VibeVoice-ASR"
         ]
       },
       {
@@ -686,21 +1257,13 @@
         "explanation": "上游基模型 microsoft/VibeVoice-ASR-Streaming-7B 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 mistralai/Voxtral-Mini-4B-Realtime-2602 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+          "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: microsoft/VibeVoice-ASR-Streaming-7B",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "microsoft/VibeVoice-ASR-Streaming-7B"
         ]
       },
       {
@@ -714,7 +1277,13 @@
         "explanation": "上游基模型 mlx-community/SeedVC-MLX 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/mlx-community/SeedVC-MLX"
+          "https://huggingface.co/mlx-community/SeedVC-MLX",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: mlx-community/SeedVC-MLX",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "mlx-community/SeedVC-MLX"
         ]
       },
       {
@@ -728,7 +1297,13 @@
         "explanation": "上游基模型 mlx-community/mel-roformer-mlx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/mlx-community/mel-roformer-mlx"
+          "https://huggingface.co/mlx-community/mel-roformer-mlx",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: mlx-community/mel-roformer-mlx",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "mlx-community/mel-roformer-mlx"
         ]
       },
       {
@@ -742,7 +1317,13 @@
         "explanation": "上游基模型 mlx-community/supertonic-3-mlx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/mlx-community/supertonic-3-mlx"
+          "https://huggingface.co/mlx-community/supertonic-3-mlx",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: mlx-community/supertonic-3-mlx",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "mlx-community/supertonic-3-mlx"
         ]
       },
       {
@@ -756,21 +1337,34 @@
         "explanation": "上游基模型 mlx-community/wavlm-base-plus-mlx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/mlx-community/wavlm-base-plus-mlx"
+          "https://huggingface.co/mlx-community/wavlm-base-plus-mlx",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: mlx-community/wavlm-base-plus-mlx",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "mlx-community/wavlm-base-plus-mlx"
         ]
       },
       {
         "rule_id": "R04_BASE_NC_TO_COMMERCIAL",
         "rule_name": "基模型非商用但衍生模型标为可商用/受限商用",
-        "level": "Conflict",
-        "severity": "high",
+        "level": "Needs Legal Review",
+        "severity": "medium",
         "upstream_entity": "MuScriptor/muscriptor-small",
         "upstream_type": "base_model(quantized_from,hop=1)",
         "upstream_license": "CC-BY-NC-4.0",
-        "explanation": "上游基模型 MuScriptor/muscriptor-small (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。",
+        "explanation": "上游基模型 MuScriptor/muscriptor-small (CC-BY-NC-4.0) 禁止商用，但衍生模型 audio-cpp/audio.cpp-gguf 标注为 Stability-Community（受限商用），存在过度宽松风险。 依赖关系或许可范围需核实，降级为复核项。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/MuScriptor/muscriptor-small"
+          "https://huggingface.co/MuScriptor/muscriptor-small",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/MuScriptor/muscriptor-small/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: MuScriptor/muscriptor-small",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "MuScriptor/muscriptor-small"
         ]
       },
       {
@@ -784,7 +1378,13 @@
         "explanation": "上游基模型 neuphonic/neutts-2e 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/neuphonic/neutts-2e"
+          "https://huggingface.co/neuphonic/neutts-2e",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: neuphonic/neutts-2e",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "neuphonic/neutts-2e"
         ]
       },
       {
@@ -798,7 +1398,13 @@
         "explanation": "上游基模型 syvai/hviske-v5.3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/syvai/hviske-v5.3"
+          "https://huggingface.co/syvai/hviske-v5.3",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: syvai/hviske-v5.3",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "syvai/hviske-v5.3"
         ]
       },
       {
@@ -812,7 +1418,13 @@
         "explanation": "上游基模型 nvidia/diar_sortformer_4spk-v1 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/nvidia/diar_sortformer_4spk-v1"
+          "https://huggingface.co/nvidia/diar_sortformer_4spk-v1",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: nvidia/diar_sortformer_4spk-v1",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "nvidia/diar_sortformer_4spk-v1"
         ]
       },
       {
@@ -826,49 +1438,55 @@
         "explanation": "上游基模型 nvidia/magpie_tts_multilingual_357m 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
+          "https://huggingface.co/nvidia/magpie_tts_multilingual_357m",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: nvidia/magpie_tts_multilingual_357m",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "nvidia/magpie_tts_multilingual_357m"
         ]
       },
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
+        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
+        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
+        "level": "Needs Legal Review",
+        "severity": "medium",
         "upstream_entity": "nvidia/nemotron-3.5-asr-streaming-0.6b",
         "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 nvidia/nemotron-3.5-asr-streaming-0.6b 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
+        "upstream_license": "Custom/Other",
+        "explanation": "上游基模型 nvidia/nemotron-3.5-asr-streaming-0.6b 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+          "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/blob/ea30d66debe3740a08b573244286791d423d6b3e/README.md"
+        ],
+        "evidence_text": "base_model: nvidia/nemotron-3.5-asr-streaming-0.6b",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "nvidia/nemotron-3.5-asr-streaming-0.6b"
         ]
       },
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "nvidia/parakeet-tdt-0.6b-v3",
-        "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 nvidia/parakeet-tdt-0.6b-v3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
-        "evidence_urls": [
-          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
-        ]
-      },
-      {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
+        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
+        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
+        "level": "Needs Legal Review",
+        "severity": "medium",
         "upstream_entity": "nvidia/personaplex-7b-v1",
         "upstream_type": "base_model(quantized_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 nvidia/personaplex-7b-v1 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
+        "upstream_license": "Custom/Other",
+        "explanation": "上游基模型 nvidia/personaplex-7b-v1 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/nvidia/personaplex-7b-v1"
+          "https://huggingface.co/nvidia/personaplex-7b-v1",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md",
+          "https://huggingface.co/nvidia/personaplex-7b-v1/blob/fdaf4090a61cb315c138a1faee287ffd6c716309/README.md"
+        ],
+        "evidence_text": "base_model: nvidia/personaplex-7b-v1",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "nvidia/personaplex-7b-v1"
         ]
       },
       {
@@ -882,7 +1500,13 @@
         "explanation": "上游基模型 owensong/Inflect-Micro-v2 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/owensong/Inflect-Micro-v2"
+          "https://huggingface.co/owensong/Inflect-Micro-v2",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: owensong/Inflect-Micro-v2",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "owensong/Inflect-Micro-v2"
         ]
       },
       {
@@ -896,7 +1520,13 @@
         "explanation": "上游基模型 stabilityai/stable-audio-3-medium 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/stabilityai/stable-audio-3-medium"
+          "https://huggingface.co/stabilityai/stable-audio-3-medium",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: stabilityai/stable-audio-3-medium",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "stabilityai/stable-audio-3-medium"
         ]
       },
       {
@@ -910,7 +1540,13 @@
         "explanation": "上游基模型 stabilityai/stable-audio-3-small-music 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/stabilityai/stable-audio-3-small-music"
+          "https://huggingface.co/stabilityai/stable-audio-3-small-music",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: stabilityai/stable-audio-3-small-music",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "stabilityai/stable-audio-3-small-music"
         ]
       },
       {
@@ -924,7 +1560,13 @@
         "explanation": "上游基模型 stabilityai/stable-audio-3-small-sfx 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/stabilityai/stable-audio-3-small-sfx"
+          "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: stabilityai/stable-audio-3-small-sfx",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "stabilityai/stable-audio-3-small-sfx"
         ]
       },
       {
@@ -938,35 +1580,102 @@
         "explanation": "上游基模型 third-intelligence/Haas-ja-v1.0 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/third-intelligence/Haas-ja-v1.0"
+          "https://huggingface.co/third-intelligence/Haas-ja-v1.0",
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: third-intelligence/Haas-ja-v1.0",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "third-intelligence/Haas-ja-v1.0"
         ]
       },
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "nvidia/parakeet-tdt-0.6b-v3",
-        "upstream_type": "base_model(quantized_from,hop=2)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 nvidia/parakeet-tdt-0.6b-v3 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "KaleComputer/kale-tts-1-base",
+        "upstream_type": "base_model(finetuned_from,hop=2)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+          "https://huggingface.co/KaleComputer/kale-tts-1-base",
+          "https://huggingface.co/KaleComputer/kale-tts-1-nano",
+          "https://huggingface.co/KaleComputer/kale-tts-1-base/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: KaleComputer/kale-tts-1-base",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "KaleComputer/kale-tts-1-nano",
+          "KaleComputer/kale-tts-1-base"
         ]
       },
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
-        "upstream_entity": "facebook/dacvae-watermarked",
+        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
+        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "nvidia/nemotron-speech-streaming-en-0.6b",
+        "upstream_type": "base_model(derived_from,hop=2)",
+        "upstream_license": "Custom/Other",
+        "explanation": "上游基模型 nvidia/nemotron-speech-streaming-en-0.6b 采用 Custom/Other，须人工确认衍生模型 audio-cpp/audio.cpp-gguf 是否完整传递了 Acceptable Use / 命名与再分发条款。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b",
+          "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/blob/ea30d66debe3740a08b573244286791d423d6b3e/README.md#L305",
+          "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/ebe59e5a817142986528bbbee5dba8db7b38ed50/README.md"
+        ],
+        "evidence_text": "**This model was developed based on [nvidia/nemotron-speech-streaming-en-0.6b](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b).**",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "nvidia/nemotron-3.5-asr-streaming-0.6b",
+          "nvidia/nemotron-speech-streaming-en-0.6b"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "kyutai/moshiko-pytorch-bf16",
+        "upstream_type": "base_model(finetuned_from,hop=2)",
+        "upstream_license": "CC-BY-4.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+          "https://huggingface.co/kyutai/moshiko-pytorch-bf16",
+          "https://huggingface.co/nvidia/personaplex-7b-v1",
+          "https://huggingface.co/kyutai/moshiko-pytorch-bf16/blob/2bfc9ae6e89079a5cc7ed2a68436010d91a3d289/README.md"
+        ],
+        "evidence_text": "base_model: kyutai/moshiko-pytorch-bf16",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "nvidia/personaplex-7b-v1",
+          "kyutai/moshiko-pytorch-bf16"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "hexgrad/Kokoro-82M",
         "upstream_type": "base_model(finetuned_from,hop=3)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 facebook/dacvae-watermarked 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/facebook/dacvae-watermarked"
+          "https://huggingface.co/hexgrad/Kokoro-82M",
+          "https://huggingface.co/KaleComputer/kale-tts-1-base",
+          "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: hexgrad/Kokoro-82M",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "KaleComputer/kale-tts-1-nano",
+          "KaleComputer/kale-tts-1-base",
+          "hexgrad/Kokoro-82M"
         ]
       },
       {
@@ -980,13 +1689,29 @@
         "explanation": "上游基模型 yl4579/StyleTTS2-LJSpeech 许可未声明或未收录，无法完整验证 audio-cpp/audio.cpp-gguf 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech"
+          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech",
+          "https://huggingface.co/hexgrad/Kokoro-82M",
+          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech/blob/359e81ba0dc3756215905fa8e1f4ddbab6438a22/README.md"
+        ],
+        "evidence_text": "base_model: yl4579/StyleTTS2-LJSpeech",
+        "path": [
+          "audio-cpp/audio.cpp-gguf",
+          "KaleComputer/kale-tts-1-nano",
+          "KaleComputer/kale-tts-1-base",
+          "hexgrad/Kokoro-82M",
+          "yl4579/StyleTTS2-LJSpeech"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ACE-Music/Ace-Step1.5"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ACE-Music/Ace-Step1.5",
       "parent_node": "model:ACE-Music/Ace-Step1.5",
       "parent_id": "ACE-Music/Ace-Step1.5",
       "relation": "quantized_from",
@@ -994,6 +1719,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "myned-ai/pocket-tts-greek"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: myned-ai/pocket-tts-greek",
       "parent_node": "model:myned-ai/pocket-tts-greek",
       "parent_id": "myned-ai/pocket-tts-greek",
       "relation": "quantized_from",
@@ -1001,6 +1732,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KittenML/kitten-tts-2-mini"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KittenML/kitten-tts-2-mini",
       "parent_node": "model:KittenML/kitten-tts-2-mini",
       "parent_id": "KittenML/kitten-tts-2-mini",
       "relation": "quantized_from",
@@ -1008,6 +1745,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KittenML/kitten-tts-mini-0.8"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KittenML/kitten-tts-mini-0.8",
       "parent_node": "model:KittenML/kitten-tts-mini-0.8",
       "parent_id": "KittenML/kitten-tts-mini-0.8",
       "relation": "quantized_from",
@@ -1015,6 +1758,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ASLP-lab/YingMusic-Singer-Plus"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ASLP-lab/YingMusic-Singer-Plus",
       "parent_node": "model:ASLP-lab/YingMusic-Singer-Plus",
       "parent_id": "ASLP-lab/YingMusic-Singer-Plus",
       "relation": "quantized_from",
@@ -1022,6 +1771,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Ekam/Libra-TTS"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Ekam/Libra-TTS",
       "parent_node": "model:Ekam/Libra-TTS",
       "parent_id": "Ekam/Libra-TTS",
       "relation": "quantized_from",
@@ -1029,6 +1784,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "kobimusic/dettato"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: kobimusic/dettato",
       "parent_node": "model:kobimusic/dettato",
       "parent_id": "kobimusic/dettato",
       "relation": "quantized_from",
@@ -1036,6 +1797,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "kobimusic/dettato-evidence"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: kobimusic/dettato-evidence",
       "parent_node": "model:kobimusic/dettato-evidence",
       "parent_id": "kobimusic/dettato-evidence",
       "relation": "quantized_from",
@@ -1043,6 +1810,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "kobimusic/dettato-grouper"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: kobimusic/dettato-grouper",
       "parent_node": "model:kobimusic/dettato-grouper",
       "parent_id": "kobimusic/dettato-grouper",
       "relation": "quantized_from",
@@ -1050,6 +1823,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "kobimusic/dettato-drums"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: kobimusic/dettato-drums",
       "parent_node": "model:kobimusic/dettato-drums",
       "parent_id": "kobimusic/dettato-drums",
       "relation": "quantized_from",
@@ -1057,6 +1836,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "gradium/phonon-40m-fr"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: gradium/phonon-40m-fr",
       "parent_node": "model:gradium/phonon-40m-fr",
       "parent_id": "gradium/phonon-40m-fr",
       "relation": "quantized_from",
@@ -1064,6 +1849,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "gradium/phonon-40m-multilingual"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: gradium/phonon-40m-multilingual",
       "parent_node": "model:gradium/phonon-40m-multilingual",
       "parent_id": "gradium/phonon-40m-multilingual",
       "relation": "quantized_from",
@@ -1071,6 +1862,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Reson8/Rumble-2-Flash"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Reson8/Rumble-2-Flash",
       "parent_node": "model:Reson8/Rumble-2-Flash",
       "parent_id": "Reson8/Rumble-2-Flash",
       "relation": "quantized_from",
@@ -1078,6 +1875,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ASLP-lab/M5-TTS-50M-VoiceClone"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ASLP-lab/M5-TTS-50M-VoiceClone",
       "parent_node": "model:ASLP-lab/M5-TTS-50M-VoiceClone",
       "parent_id": "ASLP-lab/M5-TTS-50M-VoiceClone",
       "relation": "quantized_from",
@@ -1085,6 +1888,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ASLP-lab/M5-TTS-50M-CustomVoice"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ASLP-lab/M5-TTS-50M-CustomVoice",
       "parent_node": "model:ASLP-lab/M5-TTS-50M-CustomVoice",
       "parent_id": "ASLP-lab/M5-TTS-50M-CustomVoice",
       "relation": "quantized_from",
@@ -1092,6 +1901,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ASLP-lab/M5-TTS-Audio-Tokenizer"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ASLP-lab/M5-TTS-Audio-Tokenizer",
       "parent_node": "model:ASLP-lab/M5-TTS-Audio-Tokenizer",
       "parent_id": "ASLP-lab/M5-TTS-Audio-Tokenizer",
       "relation": "quantized_from",
@@ -1099,6 +1914,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ibm-granite/granite-speech-5.0-2b"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ibm-granite/granite-speech-5.0-2b",
       "parent_node": "model:ibm-granite/granite-speech-5.0-2b",
       "parent_id": "ibm-granite/granite-speech-5.0-2b",
       "relation": "quantized_from",
@@ -1106,6 +1927,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "VoxDance-Lab/VoxMel-0.6B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: VoxDance-Lab/VoxMel-0.6B",
       "parent_node": "model:VoxDance-Lab/VoxMel-0.6B",
       "parent_id": "VoxDance-Lab/VoxMel-0.6B",
       "relation": "quantized_from",
@@ -1113,6 +1940,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "charactr/vocos-mel-24khz"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: charactr/vocos-mel-24khz",
       "parent_node": "model:charactr/vocos-mel-24khz",
       "parent_id": "charactr/vocos-mel-24khz",
       "relation": "quantized_from",
@@ -1120,6 +1953,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "alibabasglab/MossFormer2_SR_48K"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibabasglab/MossFormer2_SR_48K",
       "parent_node": "model:alibabasglab/MossFormer2_SR_48K",
       "parent_id": "alibabasglab/MossFormer2_SR_48K",
       "relation": "quantized_from",
@@ -1127,6 +1966,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "alibabasglab/MossFormer2_SE_48K"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibabasglab/MossFormer2_SE_48K",
       "parent_node": "model:alibabasglab/MossFormer2_SE_48K",
       "parent_id": "alibabasglab/MossFormer2_SE_48K",
       "relation": "quantized_from",
@@ -1134,6 +1979,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "alibabasglab/MossFormer2_SS_16K"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: alibabasglab/MossFormer2_SS_16K",
       "parent_node": "model:alibabasglab/MossFormer2_SS_16K",
       "parent_id": "alibabasglab/MossFormer2_SS_16K",
       "relation": "quantized_from",
@@ -1141,6 +1992,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "oruk/orukeet"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: oruk/orukeet",
       "parent_node": "model:oruk/orukeet",
       "parent_id": "oruk/orukeet",
       "relation": "quantized_from",
@@ -1148,6 +2005,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "HeartMuLa/MuLaCover"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: HeartMuLa/MuLaCover",
       "parent_node": "model:HeartMuLa/MuLaCover",
       "parent_id": "HeartMuLa/MuLaCover",
       "relation": "quantized_from",
@@ -1155,6 +2018,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenMOSS-Team/MOSS-SoundEffect-v2.0"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: OpenMOSS-Team/MOSS-SoundEffect-v2.0",
       "parent_node": "model:OpenMOSS-Team/MOSS-SoundEffect-v2.0",
       "parent_id": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
       "relation": "quantized_from",
@@ -1162,6 +2031,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "MiniMaxAI/MiniMax-H3"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: MiniMaxAI/MiniMax-H3",
       "parent_node": "model:MiniMaxAI/MiniMax-H3",
       "parent_id": "MiniMaxAI/MiniMax-H3",
       "relation": "quantized_from",
@@ -1169,6 +2044,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ACE-Step/Ace-Step1.5"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ACE-Step/Ace-Step1.5",
       "parent_node": "model:ACE-Step/Ace-Step1.5",
       "parent_id": "ACE-Step/Ace-Step1.5",
       "relation": "quantized_from",
@@ -1176,6 +2057,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ACE-Step/acestep-v15-base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ACE-Step/acestep-v15-base",
       "parent_node": "model:ACE-Step/acestep-v15-base",
       "parent_id": "ACE-Step/acestep-v15-base",
       "relation": "quantized_from",
@@ -1183,6 +2070,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Irodori-TTS-500M-v3"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Irodori-TTS-500M-v3",
       "parent_node": "model:Aratako/Irodori-TTS-500M-v3",
       "parent_id": "Aratako/Irodori-TTS-500M-v3",
       "relation": "quantized_from",
@@ -1190,6 +2083,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Irodori-TTS-600M-v3-VoiceDesign"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Irodori-TTS-600M-v3-VoiceDesign",
       "parent_node": "model:Aratako/Irodori-TTS-600M-v3-VoiceDesign",
       "parent_id": "Aratako/Irodori-TTS-600M-v3-VoiceDesign",
       "relation": "quantized_from",
@@ -1197,6 +2096,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Irodori-TTS-v4.1-Small"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Irodori-TTS-v4.1-Small",
       "parent_node": "model:Aratako/Irodori-TTS-v4.1-Small",
       "parent_id": "Aratako/Irodori-TTS-v4.1-Small",
       "relation": "quantized_from",
@@ -1204,6 +2109,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/MioCodec-25Hz-44.1kHz-v2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/MioCodec-25Hz-44.1kHz-v2",
       "parent_node": "model:Aratako/MioCodec-25Hz-44.1kHz-v2",
       "parent_id": "Aratako/MioCodec-25Hz-44.1kHz-v2",
       "relation": "quantized_from",
@@ -1211,6 +2122,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/MioTTS-1.7B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/MioTTS-1.7B",
       "parent_node": "model:Aratako/MioTTS-1.7B",
       "parent_id": "Aratako/MioTTS-1.7B",
       "relation": "quantized_from",
@@ -1218,6 +2135,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Semantic-DACVAE-Japanese-32dim"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Semantic-DACVAE-Japanese-32dim",
       "parent_node": "model:Aratako/Semantic-DACVAE-Japanese-32dim",
       "parent_id": "Aratako/Semantic-DACVAE-Japanese-32dim",
       "relation": "quantized_from",
@@ -1225,6 +2148,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Banafo/Kroko-ASR"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Banafo/Kroko-ASR",
       "parent_node": "model:Banafo/Kroko-ASR",
       "parent_id": "Banafo/Kroko-ASR",
       "relation": "quantized_from",
@@ -1232,6 +2161,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ConwayResearch/Underdog-Bark-3.0"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ConwayResearch/Underdog-Bark-3.0",
       "parent_node": "model:ConwayResearch/Underdog-Bark-3.0",
       "parent_id": "ConwayResearch/Underdog-Bark-3.0",
       "relation": "quantized_from",
@@ -1239,6 +2174,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "dots-studio/dots.tts-mf"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: dots-studio/dots.tts-mf",
       "parent_node": "model:dots-studio/dots.tts-mf",
       "parent_id": "dots-studio/dots.tts-mf",
       "relation": "quantized_from",
@@ -1246,6 +2187,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "dots-studio/dots.tts-soar"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: dots-studio/dots.tts-soar",
       "parent_node": "model:dots-studio/dots.tts-soar",
       "parent_id": "dots-studio/dots.tts-soar",
       "relation": "quantized_from",
@@ -1253,6 +2200,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "FermionResearch/Phonon-2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: FermionResearch/Phonon-2",
       "parent_node": "model:FermionResearch/Phonon-2",
       "parent_id": "FermionResearch/Phonon-2",
       "relation": "quantized_from",
@@ -1260,6 +2213,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "fishaudio/s2-pro"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: fishaudio/s2-pro",
       "parent_node": "model:fishaudio/s2-pro",
       "parent_id": "fishaudio/s2-pro",
       "relation": "quantized_from",
@@ -1267,6 +2226,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "FunAudioLLM/Fun-ASR-Nano-2512-hf"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: FunAudioLLM/Fun-ASR-Nano-2512-hf",
       "parent_node": "model:FunAudioLLM/Fun-ASR-Nano-2512-hf",
       "parent_id": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
       "relation": "quantized_from",
@@ -1274,6 +2239,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ai-sage/GigaAM-Multilingual"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ai-sage/GigaAM-Multilingual",
       "parent_node": "model:ai-sage/GigaAM-Multilingual",
       "parent_id": "ai-sage/GigaAM-Multilingual",
       "relation": "quantized_from",
@@ -1281,6 +2252,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ai-sage/GigaAM-Multilingual-v2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ai-sage/GigaAM-Multilingual-v2",
       "parent_node": "model:ai-sage/GigaAM-Multilingual-v2",
       "parent_id": "ai-sage/GigaAM-Multilingual-v2",
       "relation": "quantized_from",
@@ -1288,6 +2265,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ai-sage/GigaAM-v3"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ai-sage/GigaAM-v3",
       "parent_node": "model:ai-sage/GigaAM-v3",
       "parent_id": "ai-sage/GigaAM-v3",
       "relation": "quantized_from",
@@ -1295,6 +2278,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "HeartMuLa/HeartCodec-oss-20260123"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: HeartMuLa/HeartCodec-oss-20260123",
       "parent_node": "model:HeartMuLa/HeartCodec-oss-20260123",
       "parent_id": "HeartMuLa/HeartCodec-oss-20260123",
       "relation": "quantized_from",
@@ -1302,6 +2291,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "HeartMuLa/HeartMuLa-oss-3B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: HeartMuLa/HeartMuLa-oss-3B",
       "parent_node": "model:HeartMuLa/HeartMuLa-oss-3B",
       "parent_id": "HeartMuLa/HeartMuLa-oss-3B",
       "relation": "quantized_from",
@@ -1309,6 +2304,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "HeartMuLa/HeartMuLaGen"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: HeartMuLa/HeartMuLaGen",
       "parent_node": "model:HeartMuLa/HeartMuLaGen",
       "parent_id": "HeartMuLa/HeartMuLaGen",
       "relation": "quantized_from",
@@ -1316,6 +2317,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "IndexTeam/IndexTTS-2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: IndexTeam/IndexTTS-2",
       "parent_node": "model:IndexTeam/IndexTTS-2",
       "parent_id": "IndexTeam/IndexTTS-2",
       "relation": "quantized_from",
@@ -1323,6 +2330,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "IndexTeam/IndexTTS-2.5"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: IndexTeam/IndexTTS-2.5",
       "parent_node": "model:IndexTeam/IndexTTS-2.5",
       "parent_id": "IndexTeam/IndexTTS-2.5",
       "relation": "quantized_from",
@@ -1330,6 +2343,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ASLP-lab/MeanVC2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ASLP-lab/MeanVC2",
       "parent_node": "model:ASLP-lab/MeanVC2",
       "parent_id": "ASLP-lab/MeanVC2",
       "relation": "quantized_from",
@@ -1337,6 +2356,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenBMB/VoxCPM2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: OpenBMB/VoxCPM2",
       "parent_node": "model:OpenBMB/VoxCPM2",
       "parent_id": "OpenBMB/VoxCPM2",
       "relation": "quantized_from",
@@ -1344,6 +2369,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
       "parent_node": "model:OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
       "parent_id": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
       "relation": "quantized_from",
@@ -1351,6 +2382,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenMOSS-Team/MOSS-Audio-Tokenizer-v2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: OpenMOSS-Team/MOSS-Audio-Tokenizer-v2",
       "parent_node": "model:OpenMOSS-Team/MOSS-Audio-Tokenizer-v2",
       "parent_id": "OpenMOSS-Team/MOSS-Audio-Tokenizer-v2",
       "relation": "quantized_from",
@@ -1358,6 +2395,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
       "parent_node": "model:OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
       "parent_id": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
       "relation": "quantized_from",
@@ -1365,6 +2408,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenMOSS-Team/MOSS-TTS-Nano-100M"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: OpenMOSS-Team/MOSS-TTS-Nano-100M",
       "parent_node": "model:OpenMOSS-Team/MOSS-TTS-Nano-100M",
       "parent_id": "OpenMOSS-Team/MOSS-TTS-Nano-100M",
       "relation": "quantized_from",
@@ -1372,6 +2421,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-ASR-0.6B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-ASR-0.6B",
       "parent_node": "model:Qwen/Qwen3-ASR-0.6B",
       "parent_id": "Qwen/Qwen3-ASR-0.6B",
       "relation": "quantized_from",
@@ -1379,6 +2434,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-ASR-1.7B-hf"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-ASR-1.7B-hf",
       "parent_node": "model:Qwen/Qwen3-ASR-1.7B-hf",
       "parent_id": "Qwen/Qwen3-ASR-1.7B-hf",
       "relation": "quantized_from",
@@ -1386,6 +2447,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-ForcedAligner-0.6B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-ForcedAligner-0.6B",
       "parent_node": "model:Qwen/Qwen3-ForcedAligner-0.6B",
       "parent_id": "Qwen/Qwen3-ForcedAligner-0.6B",
       "relation": "quantized_from",
@@ -1393,6 +2460,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-TTS-12Hz-0.6B-Base",
       "parent_node": "model:Qwen/Qwen3-TTS-12Hz-0.6B-Base",
       "parent_id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
       "relation": "quantized_from",
@@ -1400,6 +2473,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-TTS-12Hz-1.7B-Base",
       "parent_node": "model:Qwen/Qwen3-TTS-12Hz-1.7B-Base",
       "parent_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
       "relation": "quantized_from",
@@ -1407,6 +2486,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
       "parent_node": "model:Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
       "parent_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
       "relation": "quantized_from",
@@ -1414,6 +2499,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
       "parent_node": "model:Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
       "parent_id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
       "relation": "quantized_from",
@@ -1421,6 +2512,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Qwen/Qwen3-TTS-Tokenizer-12Hz"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-TTS-Tokenizer-12Hz",
       "parent_node": "model:Qwen/Qwen3-TTS-Tokenizer-12Hz",
       "parent_id": "Qwen/Qwen3-TTS-Tokenizer-12Hz",
       "relation": "quantized_from",
@@ -1428,6 +2525,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "ResembleAI/chatterbox"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: ResembleAI/chatterbox",
       "parent_node": "model:ResembleAI/chatterbox",
       "parent_id": "ResembleAI/chatterbox",
       "relation": "quantized_from",
@@ -1435,6 +2538,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "RMSnow/Vevo2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: RMSnow/Vevo2",
       "parent_node": "model:RMSnow/Vevo2",
       "parent_id": "RMSnow/Vevo2",
       "relation": "quantized_from",
@@ -1442,6 +2551,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "bosonai/higgs-audio-v3-stt"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: bosonai/higgs-audio-v3-stt",
       "parent_node": "model:bosonai/higgs-audio-v3-stt",
       "parent_id": "bosonai/higgs-audio-v3-stt",
       "relation": "quantized_from",
@@ -1449,6 +2564,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "bosonai/higgs-audio-v3-tts-4b"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: bosonai/higgs-audio-v3-tts-4b",
       "parent_node": "model:bosonai/higgs-audio-v3-tts-4b",
       "parent_id": "bosonai/higgs-audio-v3-tts-4b",
       "relation": "quantized_from",
@@ -1456,6 +2577,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "k2-fsa/OmniVoice"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: k2-fsa/OmniVoice",
       "parent_node": "model:k2-fsa/OmniVoice",
       "parent_id": "k2-fsa/OmniVoice",
       "relation": "quantized_from",
@@ -1463,6 +2590,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KaleComputer/kale-tts-1-nano"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KaleComputer/kale-tts-1-nano",
       "parent_node": "model:KaleComputer/kale-tts-1-nano",
       "parent_id": "KaleComputer/kale-tts-1-nano",
       "relation": "quantized_from",
@@ -1470,6 +2603,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KaleComputer/kale-tts-1-tiny"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KaleComputer/kale-tts-1-tiny",
       "parent_node": "model:KaleComputer/kale-tts-1-tiny",
       "parent_id": "KaleComputer/kale-tts-1-tiny",
       "relation": "quantized_from",
@@ -1477,6 +2616,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KittenML/kitten-tts-2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KittenML/kitten-tts-2",
       "parent_node": "model:KittenML/kitten-tts-2",
       "parent_id": "KittenML/kitten-tts-2",
       "relation": "quantized_from",
@@ -1484,6 +2629,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "kyutai/pocket-tts"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: kyutai/pocket-tts",
       "parent_node": "model:kyutai/pocket-tts",
       "parent_id": "kyutai/pocket-tts",
       "relation": "quantized_from",
@@ -1491,6 +2642,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "llm-jp/llm-jp-3-150m"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: llm-jp/llm-jp-3-150m",
       "parent_node": "model:llm-jp/llm-jp-3-150m",
       "parent_id": "llm-jp/llm-jp-3-150m",
       "relation": "quantized_from",
@@ -1498,6 +2655,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "microsoft/VibeVoice-1.5B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: microsoft/VibeVoice-1.5B",
       "parent_node": "model:microsoft/VibeVoice-1.5B",
       "parent_id": "microsoft/VibeVoice-1.5B",
       "relation": "quantized_from",
@@ -1505,6 +2668,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "microsoft/VibeVoice-ASR"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: microsoft/VibeVoice-ASR",
       "parent_node": "model:microsoft/VibeVoice-ASR",
       "parent_id": "microsoft/VibeVoice-ASR",
       "relation": "quantized_from",
@@ -1512,6 +2681,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "microsoft/VibeVoice-ASR-Streaming-7B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: microsoft/VibeVoice-ASR-Streaming-7B",
       "parent_node": "model:microsoft/VibeVoice-ASR-Streaming-7B",
       "parent_id": "microsoft/VibeVoice-ASR-Streaming-7B",
       "relation": "quantized_from",
@@ -1519,6 +2694,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "mistralai/Voxtral-Mini-4B-Realtime-2602"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mistralai/Voxtral-Mini-4B-Realtime-2602",
       "parent_node": "model:mistralai/Voxtral-Mini-4B-Realtime-2602",
       "parent_id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
       "relation": "quantized_from",
@@ -1526,6 +2707,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "mlx-community/SeedVC-MLX"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mlx-community/SeedVC-MLX",
       "parent_node": "model:mlx-community/SeedVC-MLX",
       "parent_id": "mlx-community/SeedVC-MLX",
       "relation": "quantized_from",
@@ -1533,6 +2720,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "mlx-community/mel-roformer-mlx"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mlx-community/mel-roformer-mlx",
       "parent_node": "model:mlx-community/mel-roformer-mlx",
       "parent_id": "mlx-community/mel-roformer-mlx",
       "relation": "quantized_from",
@@ -1540,6 +2733,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "mlx-community/supertonic-3-mlx"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mlx-community/supertonic-3-mlx",
       "parent_node": "model:mlx-community/supertonic-3-mlx",
       "parent_id": "mlx-community/supertonic-3-mlx",
       "relation": "quantized_from",
@@ -1547,6 +2746,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "mlx-community/wavlm-base-plus-mlx"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mlx-community/wavlm-base-plus-mlx",
       "parent_node": "model:mlx-community/wavlm-base-plus-mlx",
       "parent_id": "mlx-community/wavlm-base-plus-mlx",
       "relation": "quantized_from",
@@ -1554,6 +2759,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "MuScriptor/muscriptor-small"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: MuScriptor/muscriptor-small",
       "parent_node": "model:MuScriptor/muscriptor-small",
       "parent_id": "MuScriptor/muscriptor-small",
       "relation": "quantized_from",
@@ -1561,6 +2772,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "neuphonic/neutts-2e"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: neuphonic/neutts-2e",
       "parent_node": "model:neuphonic/neutts-2e",
       "parent_id": "neuphonic/neutts-2e",
       "relation": "quantized_from",
@@ -1568,6 +2785,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "syvai/hviske-v5.3"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: syvai/hviske-v5.3",
       "parent_node": "model:syvai/hviske-v5.3",
       "parent_id": "syvai/hviske-v5.3",
       "relation": "quantized_from",
@@ -1575,6 +2798,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/diar_sortformer_4spk-v1"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: nvidia/diar_sortformer_4spk-v1",
       "parent_node": "model:nvidia/diar_sortformer_4spk-v1",
       "parent_id": "nvidia/diar_sortformer_4spk-v1",
       "relation": "quantized_from",
@@ -1582,6 +2811,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/magpie_tts_multilingual_357m"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: nvidia/magpie_tts_multilingual_357m",
       "parent_node": "model:nvidia/magpie_tts_multilingual_357m",
       "parent_id": "nvidia/magpie_tts_multilingual_357m",
       "relation": "quantized_from",
@@ -1589,6 +2824,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/nemotron-3.5-asr-streaming-0.6b"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: nvidia/nemotron-3.5-asr-streaming-0.6b",
       "parent_node": "model:nvidia/nemotron-3.5-asr-streaming-0.6b",
       "parent_id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
       "relation": "quantized_from",
@@ -1596,6 +2837,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/parakeet-tdt-0.6b-v3"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: nvidia/parakeet-tdt-0.6b-v3",
       "parent_node": "model:nvidia/parakeet-tdt-0.6b-v3",
       "parent_id": "nvidia/parakeet-tdt-0.6b-v3",
       "relation": "quantized_from",
@@ -1603,6 +2850,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/personaplex-7b-v1"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: nvidia/personaplex-7b-v1",
       "parent_node": "model:nvidia/personaplex-7b-v1",
       "parent_id": "nvidia/personaplex-7b-v1",
       "relation": "quantized_from",
@@ -1610,6 +2863,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "owensong/Inflect-Micro-v2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: owensong/Inflect-Micro-v2",
       "parent_node": "model:owensong/Inflect-Micro-v2",
       "parent_id": "owensong/Inflect-Micro-v2",
       "relation": "quantized_from",
@@ -1617,6 +2876,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "stabilityai/stable-audio-3-medium"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: stabilityai/stable-audio-3-medium",
       "parent_node": "model:stabilityai/stable-audio-3-medium",
       "parent_id": "stabilityai/stable-audio-3-medium",
       "relation": "quantized_from",
@@ -1624,6 +2889,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "stabilityai/stable-audio-3-small-music"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: stabilityai/stable-audio-3-small-music",
       "parent_node": "model:stabilityai/stable-audio-3-small-music",
       "parent_id": "stabilityai/stable-audio-3-small-music",
       "relation": "quantized_from",
@@ -1631,6 +2902,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "stabilityai/stable-audio-3-small-sfx"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: stabilityai/stable-audio-3-small-sfx",
       "parent_node": "model:stabilityai/stable-audio-3-small-sfx",
       "parent_id": "stabilityai/stable-audio-3-small-sfx",
       "relation": "quantized_from",
@@ -1638,6 +2915,12 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "third-intelligence/Haas-ja-v1.0"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: third-intelligence/Haas-ja-v1.0",
       "parent_node": "model:third-intelligence/Haas-ja-v1.0",
       "parent_id": "third-intelligence/Haas-ja-v1.0",
       "relation": "quantized_from",
@@ -1645,13 +2928,13 @@
       "evidence_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/README.md"
     },
     {
-      "parent_node": "model:Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-      "parent_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-      "relation": "quantized_from",
-      "hop": 2,
-      "evidence_url": "https://huggingface.co/Ekam/Libra-TTS"
-    },
-    {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+        "Qwen/Qwen3-1.7B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-1.7B",
       "parent_node": "model:Qwen/Qwen3-1.7B",
       "parent_id": "Qwen/Qwen3-1.7B",
       "relation": "finetuned_from",
@@ -1659,6 +2942,13 @@
       "evidence_url": "https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Irodori-TTS-500M-v3",
+        "Aratako/Irodori-TTS-500M-v2"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Irodori-TTS-500M-v2",
       "parent_node": "model:Aratako/Irodori-TTS-500M-v2",
       "parent_id": "Aratako/Irodori-TTS-500M-v2",
       "relation": "finetuned_from",
@@ -1666,13 +2956,13 @@
       "evidence_url": "https://huggingface.co/Aratako/Irodori-TTS-500M-v3"
     },
     {
-      "parent_node": "model:Aratako/Irodori-TTS-500M-v2",
-      "parent_id": "Aratako/Irodori-TTS-500M-v2",
-      "relation": "finetuned_from",
-      "hop": 2,
-      "evidence_url": "https://huggingface.co/Aratako/Irodori-TTS-600M-v3-VoiceDesign"
-    },
-    {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Irodori-TTS-v4.1-Small",
+        "Aratako/Irodori-TTS-v4-Small"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Irodori-TTS-v4-Small",
       "parent_node": "model:Aratako/Irodori-TTS-v4-Small",
       "parent_id": "Aratako/Irodori-TTS-v4-Small",
       "relation": "finetuned_from",
@@ -1680,6 +2970,13 @@
       "evidence_url": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/MioCodec-25Hz-44.1kHz-v2",
+        "Aratako/MioCodec-25Hz-24kHz"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/MioCodec-25Hz-24kHz",
       "parent_node": "model:Aratako/MioCodec-25Hz-24kHz",
       "parent_id": "Aratako/MioCodec-25Hz-24kHz",
       "relation": "finetuned_from",
@@ -1687,6 +2984,13 @@
       "evidence_url": "https://huggingface.co/Aratako/MioCodec-25Hz-44.1kHz-v2"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/MioTTS-1.7B",
+        "Qwen/Qwen3-1.7B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-1.7B-Base",
       "parent_node": "model:Qwen/Qwen3-1.7B-Base",
       "parent_id": "Qwen/Qwen3-1.7B-Base",
       "relation": "finetuned_from",
@@ -1694,6 +2998,13 @@
       "evidence_url": "https://huggingface.co/Aratako/MioTTS-1.7B"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Semantic-DACVAE-Japanese-32dim",
+        "Aratako/Semantic-DACVAE-Japanese"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Aratako/Semantic-DACVAE-Japanese",
       "parent_node": "model:Aratako/Semantic-DACVAE-Japanese",
       "parent_id": "Aratako/Semantic-DACVAE-Japanese",
       "relation": "finetuned_from",
@@ -1701,13 +3012,41 @@
       "evidence_url": "https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim"
     },
     {
-      "parent_node": "model:nvidia/parakeet-tdt-0.6b-v3",
-      "parent_id": "nvidia/parakeet-tdt-0.6b-v3",
-      "relation": "quantized_from",
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "Aratako/Semantic-DACVAE-Japanese-32dim",
+        "facebook/dacvae-watermarked"
+      ],
+      "confidence": "medium",
+      "evidence_text": "Like its predecessor, this model is based on [facebook/dacvae-watermarked](https://huggingface.co/facebook/dacvae-watermarked) and integrates WavLM semantic distillation inspired by the",
+      "parent_node": "model:facebook/dacvae-watermarked",
+      "parent_id": "facebook/dacvae-watermarked",
+      "relation": "derived_from",
       "hop": 2,
-      "evidence_url": "https://huggingface.co/FermionResearch/Phonon-2"
+      "evidence_url": "https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim/blob/main/README.md#L18"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "k2-fsa/OmniVoice",
+        "Qwen/Qwen3-0.6B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-0.6B",
+      "parent_node": "model:Qwen/Qwen3-0.6B",
+      "parent_id": "Qwen/Qwen3-0.6B",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/k2-fsa/OmniVoice"
+    },
+    {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KaleComputer/kale-tts-1-nano",
+        "KaleComputer/kale-tts-1-base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KaleComputer/kale-tts-1-base",
       "parent_node": "model:KaleComputer/kale-tts-1-base",
       "parent_id": "KaleComputer/kale-tts-1-base",
       "relation": "finetuned_from",
@@ -1715,34 +3054,71 @@
       "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-nano"
     },
     {
-      "parent_node": "model:KaleComputer/kale-tts-1-base",
-      "parent_id": "KaleComputer/kale-tts-1-base",
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "mistralai/Voxtral-Mini-4B-Realtime-2602",
+        "mistralai/Ministral-3-3B-Base-2512"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: mistralai/Ministral-3-3B-Base-2512",
+      "parent_node": "model:mistralai/Ministral-3-3B-Base-2512",
+      "parent_id": "mistralai/Ministral-3-3B-Base-2512",
       "relation": "finetuned_from",
       "hop": 2,
-      "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-tiny"
+      "evidence_url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
     },
     {
-      "parent_node": "model:Qwen/Qwen3-1.7B-Base",
-      "parent_id": "Qwen/Qwen3-1.7B-Base",
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/nemotron-3.5-asr-streaming-0.6b",
+        "nvidia/nemotron-speech-streaming-en-0.6b"
+      ],
+      "confidence": "medium",
+      "evidence_text": "**This model was developed based on [nvidia/nemotron-speech-streaming-en-0.6b](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b).**",
+      "parent_node": "model:nvidia/nemotron-speech-streaming-en-0.6b",
+      "parent_id": "nvidia/nemotron-speech-streaming-en-0.6b",
+      "relation": "derived_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/blob/ea30d66debe3740a08b573244286791d423d6b3e/README.md#L305"
+    },
+    {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "nvidia/personaplex-7b-v1",
+        "kyutai/moshiko-pytorch-bf16"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: kyutai/moshiko-pytorch-bf16",
+      "parent_node": "model:kyutai/moshiko-pytorch-bf16",
+      "parent_id": "kyutai/moshiko-pytorch-bf16",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/nvidia/personaplex-7b-v1"
+    },
+    {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "k2-fsa/OmniVoice",
+        "Qwen/Qwen3-0.6B",
+        "Qwen/Qwen3-0.6B-Base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen3-0.6B-Base",
+      "parent_node": "model:Qwen/Qwen3-0.6B-Base",
+      "parent_id": "Qwen/Qwen3-0.6B-Base",
       "relation": "finetuned_from",
       "hop": 3,
-      "evidence_url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+      "evidence_url": "https://huggingface.co/Qwen/Qwen3-0.6B"
     },
     {
-      "parent_node": "model:Aratako/Irodori-TTS-600M-v3-VoiceDesign",
-      "parent_id": "Aratako/Irodori-TTS-600M-v3-VoiceDesign",
-      "relation": "finetuned_from",
-      "hop": 3,
-      "evidence_url": "https://huggingface.co/Aratako/Irodori-TTS-v4-Small"
-    },
-    {
-      "parent_node": "model:facebook/dacvae-watermarked",
-      "parent_id": "facebook/dacvae-watermarked",
-      "relation": "finetuned_from",
-      "hop": 3,
-      "evidence_url": "https://huggingface.co/Aratako/Semantic-DACVAE-Japanese"
-    },
-    {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KaleComputer/kale-tts-1-nano",
+        "KaleComputer/kale-tts-1-base",
+        "hexgrad/Kokoro-82M"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: hexgrad/Kokoro-82M",
       "parent_node": "model:hexgrad/Kokoro-82M",
       "parent_id": "hexgrad/Kokoro-82M",
       "relation": "finetuned_from",
@@ -1750,6 +3126,15 @@
       "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-base"
     },
     {
+      "path": [
+        "audio-cpp/audio.cpp-gguf",
+        "KaleComputer/kale-tts-1-nano",
+        "KaleComputer/kale-tts-1-base",
+        "hexgrad/Kokoro-82M",
+        "yl4579/StyleTTS2-LJSpeech"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: yl4579/StyleTTS2-LJSpeech",
       "parent_node": "model:yl4579/StyleTTS2-LJSpeech",
       "parent_id": "yl4579/StyleTTS2-LJSpeech",
       "relation": "finetuned_from",
@@ -1757,5 +3142,6 @@
       "evidence_url": "https://huggingface.co/hexgrad/Kokoro-82M"
     }
   ],
+  "dataset_references": [],
   "direct_datasets": []
 }

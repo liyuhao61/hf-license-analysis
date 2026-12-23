@@ -1,0 +1,317 @@
+{
+  "model_id": "allenai/OLMo-2-1124-7B-Instruct",
+  "license": {
+    "entity_id": "allenai/OLMo-2-1124-7B-Instruct",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md",
+    "card_excerpt": "- **License:** Apache 2.0",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0",
+      "Gemma-Terms-of-Use"
+    ],
+    "needs_review": true,
+    "entity_type": "model",
+    "canonical_license": "Apache-2.0",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "apache-2.0"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [
+      "Gemma-Terms-of-Use",
+      "Apache-2.0"
+    ],
+    "discrepancy_type": "additional_mentions",
+    "discrepancy_detail": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "Apache-2.0",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "宽松开源许可，允许商用与衍生，需保留版权与变更声明。"
+    },
+    "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct"
+  },
+  "compatibility": {
+    "model_id": "allenai/OLMo-2-1124-7B-Instruct",
+    "canonical_license": "Apache-2.0",
+    "commercial_use": "商用",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 3,
+    "direct_datasets_count": 3,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 6,
+      "unresolved": [
+        "model:allenai/OLMo-2-1124-7B-DPO",
+        "model:allenai/OLMo-2-1124-7B-SFT",
+        "dataset:allenai/olmo-2-1124-7b-preference-mix",
+        "dataset:allenai/tulu-3-sft-olmo-2-mixture"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:allenai/OLMo-2-1124-7B-DPO",
+            "model:allenai/OLMo-2-1124-7B-SFT",
+            "model:allenai/OLMo-2-1124-7B",
+            "dataset:allenai/RLVR-GSM",
+            "dataset:allenai/olmo-2-1124-7b-preference-mix",
+            "dataset:allenai/tulu-3-sft-olmo-2-mixture"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:allenai/OLMo-2-1124-7B-DPO",
+            "model:allenai/OLMo-2-1124-7B-SFT",
+            "model:allenai/OLMo-2-1124-7B",
+            "dataset:allenai/RLVR-GSM",
+            "dataset:allenai/olmo-2-1124-7b-preference-mix",
+            "dataset:allenai/tulu-3-sft-olmo-2-mixture"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:allenai/OLMo-2-1124-7B-DPO",
+            "model:allenai/OLMo-2-1124-7B-SFT",
+            "model:allenai/OLMo-2-1124-7B",
+            "dataset:allenai/RLVR-GSM",
+            "dataset:allenai/olmo-2-1124-7b-preference-mix",
+            "dataset:allenai/tulu-3-sft-olmo-2-mixture"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:allenai/OLMo-2-1124-7B-DPO",
+            "model:allenai/OLMo-2-1124-7B-SFT",
+            "model:allenai/OLMo-2-1124-7B",
+            "dataset:allenai/RLVR-GSM",
+            "dataset:allenai/olmo-2-1124-7b-preference-mix",
+            "dataset:allenai/tulu-3-sft-olmo-2-mixture"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:allenai/OLMo-2-1124-7B-DPO",
+            "model:allenai/OLMo-2-1124-7B-SFT",
+            "model:allenai/OLMo-2-1124-7B",
+            "dataset:allenai/RLVR-GSM",
+            "dataset:allenai/olmo-2-1124-7b-preference-mix",
+            "dataset:allenai/tulu-3-sft-olmo-2-mixture"
+          ]
+        }
+      }
+    },
+    "findings_count": 5,
+    "findings": [
+      {
+        "rule_id": "R03_TAG_README_CONFLICT",
+        "rule_name": "模型许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "allenai/OLMo-2-1124-7B-Instruct",
+        "upstream_type": "self",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "allenai/OLMo-2-1124-7B-Instruct"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "allenai/OLMo-2-1124-7B-DPO",
+        "upstream_type": "base_model(finetuned_from,hop=1)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-DPO",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-DPO/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: allenai/OLMo-2-1124-7B-DPO",
+        "path": [
+          "allenai/OLMo-2-1124-7B-Instruct",
+          "allenai/OLMo-2-1124-7B-DPO"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "allenai/OLMo-2-1124-7B-SFT",
+        "upstream_type": "base_model(finetuned_from,hop=2)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-SFT",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-DPO",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-SFT/blob/1de02c0175118a9de5854aec80a1f970e701e928/README.md"
+        ],
+        "evidence_text": "base_model: allenai/OLMo-2-1124-7B-SFT",
+        "path": [
+          "allenai/OLMo-2-1124-7B-Instruct",
+          "allenai/OLMo-2-1124-7B-DPO",
+          "allenai/OLMo-2-1124-7B-SFT"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "allenai/olmo-2-1124-7b-preference-mix",
+        "upstream_type": "training_dataset",
+        "upstream_license": "ODC-BY-1.0",
+        "explanation": "训练数据集 allenai/olmo-2-1124-7b-preference-mix 需核对许可来源。正文还涉及其他许可，需区分模型权重、代码与上游组件。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+          "https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix",
+          "https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix/blob/main/README.md",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md#L23",
+          "https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix/blob/316c96f092e87bc07b30d04116280bb80d70a0fb/README.md"
+        ],
+        "evidence_text": "release documentation | ant of the [Tülu 3 dataset](https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture) and further DPO training on [this dataset](https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix), and finally RLVR training using [this data](https://huggingface.co/datasets/allenai/RLVR-GSM).",
+        "path": [
+          "allenai/OLMo-2-1124-7B-Instruct",
+          "allenai/olmo-2-1124-7b-preference-mix"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "allenai/tulu-3-sft-olmo-2-mixture",
+        "upstream_type": "training_dataset",
+        "upstream_license": "ODC-BY-1.0",
+        "explanation": "训练数据集 allenai/tulu-3-sft-olmo-2-mixture 需核对许可来源。正文还涉及其他许可，需区分模型权重、代码与上游组件。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+          "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+          "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/blob/main/README.md",
+          "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md#L23",
+          "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/blob/2d335ef93d9ad35e718e201c2aabefa08032a3d3/README.md"
+        ],
+        "evidence_text": "release documentation | uggingface.co/allenai/OLMo2-7B-1124) model, which has undergone supervised finetuning on an OLMo-specific variant of the [Tülu 3 dataset](https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture) and further DPO training on [this dataset](https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix), and finally RLVR training using [this data](https://huggingface.co/datasets/alle",
+        "path": [
+          "allenai/OLMo-2-1124-7B-Instruct",
+          "allenai/tulu-3-sft-olmo-2-mixture"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "path": [
+        "allenai/OLMo-2-1124-7B-Instruct",
+        "allenai/OLMo-2-1124-7B-DPO"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: allenai/OLMo-2-1124-7B-DPO",
+      "parent_node": "model:allenai/OLMo-2-1124-7B-DPO",
+      "parent_id": "allenai/OLMo-2-1124-7B-DPO",
+      "relation": "finetuned_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct"
+    },
+    {
+      "path": [
+        "allenai/OLMo-2-1124-7B-Instruct",
+        "allenai/OLMo-2-1124-7B-DPO",
+        "allenai/OLMo-2-1124-7B-SFT"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: allenai/OLMo-2-1124-7B-SFT",
+      "parent_node": "model:allenai/OLMo-2-1124-7B-SFT",
+      "parent_id": "allenai/OLMo-2-1124-7B-SFT",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-DPO"
+    },
+    {
+      "path": [
+        "allenai/OLMo-2-1124-7B-Instruct",
+        "allenai/OLMo-2-1124-7B-DPO",
+        "allenai/OLMo-2-1124-7B-SFT",
+        "allenai/OLMo-2-1124-7B"
+      ],
+      "confidence": "medium",
+      "evidence_text": "base_model: allenai/OLMo2-7B-1124",
+      "parent_node": "model:allenai/OLMo-2-1124-7B",
+      "parent_id": "allenai/OLMo-2-1124-7B",
+      "relation": "finetuned_from",
+      "hop": 3,
+      "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-SFT/blob/main/README.md"
+    }
+  ],
+  "dataset_references": [
+    {
+      "source": "model:allenai/OLMo-2-1124-7B-Instruct",
+      "target": "dataset:allenai/RLVR-GSM",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md#L23",
+      "evidence_text": "release documentation | ing on [this dataset](https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix), and finally RLVR training using [this data](https://huggingface.co/datasets/allenai/RLVR-GSM).",
+      "confidence": "high"
+    },
+    {
+      "source": "model:allenai/OLMo-2-1124-7B-Instruct",
+      "target": "dataset:allenai/olmo-2-1124-7b-preference-mix",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md#L23",
+      "evidence_text": "release documentation | ant of the [Tülu 3 dataset](https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture) and further DPO training on [this dataset](https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix), and finally RLVR training using [this data](https://huggingface.co/datasets/allenai/RLVR-GSM).",
+      "confidence": "high"
+    },
+    {
+      "source": "model:allenai/OLMo-2-1124-7B-Instruct",
+      "target": "dataset:allenai/tulu-3-sft-olmo-2-mixture",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/main/README.md#L23",
+      "evidence_text": "release documentation | uggingface.co/allenai/OLMo2-7B-1124) model, which has undergone supervised finetuning on an OLMo-specific variant of the [Tülu 3 dataset](https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture) and further DPO training on [this dataset](https://huggingface.co/datasets/allenai/olmo-2-1124-7b-preference-mix), and finally RLVR training using [this data](https://huggingface.co/datasets/alle",
+      "confidence": "high"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "allenai/RLVR-GSM",
+      "license": "MIT"
+    },
+    {
+      "dataset_id": "allenai/olmo-2-1124-7b-preference-mix",
+      "license": "ODC-BY-1.0"
+    },
+    {
+      "dataset_id": "allenai/tulu-3-sft-olmo-2-mixture",
+      "license": "ODC-BY-1.0"
+    }
+  ]
+}

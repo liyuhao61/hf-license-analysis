@@ -2,6 +2,19 @@
   "model_id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
   "license": {
     "entity_id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+    "yaml_licenses": [
+      "other"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md",
+    "card_excerpt": "## License",
+    "declared_licenses": [],
+    "license_candidates": [
+      "Apache-2.0"
+    ],
+    "needs_review": true,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "readme_text",
@@ -13,8 +26,8 @@
     "readme_detected_licenses": [
       "Apache-2.0"
     ],
-    "discrepancy_type": "tag_other_refined_by_card",
-    "discrepancy_detail": "平台标签笼统标为 other，通过卡片/正文细化为 Apache-2.0",
+    "discrepancy_type": "readme_only",
+    "discrepancy_detail": "仅从正文提及的许可推断，需核对适用对象。",
     "profile": {
       "family": "Permissive",
       "spdx": "Apache-2.0",
@@ -32,10 +45,80 @@
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
     "compatibility_level": "Needs Legal Review",
-    "upstream_models_count": 8,
+    "upstream_models_count": 6,
     "direct_datasets_count": 0,
-    "findings_count": 6,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 6,
+      "unresolved": [
+        "model:Pika-Labs/Pika-H3-Flex",
+        "model:lightx2v/Minimax-h3-Turbo",
+        "model:MiniMaxAI/MiniMax-H3"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
+            "model:WarmBloodAban/Minimax-h3_Singularity",
+            "model:pdmd2026/pdmd_2NFE_lora"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
+            "model:WarmBloodAban/Minimax-h3_Singularity",
+            "model:pdmd2026/pdmd_2NFE_lora"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
+            "model:WarmBloodAban/Minimax-h3_Singularity",
+            "model:pdmd2026/pdmd_2NFE_lora"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
+            "model:WarmBloodAban/Minimax-h3_Singularity",
+            "model:pdmd2026/pdmd_2NFE_lora"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
+            "model:WarmBloodAban/Minimax-h3_Singularity",
+            "model:pdmd2026/pdmd_2NFE_lora"
+          ]
+        }
+      }
+    },
+    "findings_count": 4,
     "findings": [
+      {
+        "rule_id": "R03_TAG_README_CONFLICT",
+        "rule_name": "模型许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "upstream_type": "self",
+        "upstream_license": "Apache-2.0",
+        "explanation": "仅从正文提及的许可推断，需核对适用对象。",
+        "evidence_urls": [
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "Pika-Labs/Pika-H3-Flex-Turbo-LoRA"
+        ]
+      },
       {
         "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
         "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
@@ -47,21 +130,36 @@
         "explanation": "上游基模型 Pika-Labs/Pika-H3-Flex 采用 Custom/Other，须人工确认衍生模型 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-          "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md",
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: Pika-Labs/Pika-H3-Flex",
+        "path": [
+          "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+          "Pika-Labs/Pika-H3-Flex"
         ]
       },
       {
-        "rule_id": "R08_BASE_UNSPECIFIED",
-        "rule_name": "上游基模型许可信息缺失",
-        "level": "Insufficient Information",
-        "severity": "low",
+        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
+        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
+        "level": "Needs Legal Review",
+        "severity": "medium",
         "upstream_entity": "lightx2v/Minimax-h3-Turbo",
         "upstream_type": "base_model(finetuned_from,hop=1)",
-        "upstream_license": "Unspecified",
-        "explanation": "上游基模型 lightx2v/Minimax-h3-Turbo 许可未声明或未收录，无法完整验证 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 的继承兼容性。",
+        "upstream_license": "Custom/Other",
+        "explanation": "上游基模型 lightx2v/Minimax-h3-Turbo 采用 Custom/Other，须人工确认衍生模型 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-          "https://huggingface.co/lightx2v/Minimax-h3-Turbo"
+          "https://huggingface.co/lightx2v/Minimax-h3-Turbo",
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md",
+          "https://huggingface.co/lightx2v/Minimax-h3-Turbo/blob/ff0edf44b7a96e1b1b4a0c84287dfe9f6a7d133e/README.md",
+          "https://huggingface.co/lightx2v/Minimax-h3-Turbo/blob/ff0edf44b7a96e1b1b4a0c84287dfe9f6a7d133e/LICENSE"
+        ],
+        "evidence_text": "base_model: lightx2v/Minimax-h3-Turbo",
+        "path": [
+          "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+          "lightx2v/Minimax-h3-Turbo"
         ]
       },
       {
@@ -75,55 +173,26 @@
         "explanation": "上游基模型 MiniMaxAI/MiniMax-H3 采用 Custom/Other，须人工确认衍生模型 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 是否完整传递了 Acceptable Use / 命名与再分发条款。",
         "evidence_urls": [
           "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-          "https://huggingface.co/MiniMaxAI/MiniMax-H3"
-        ]
-      },
-      {
-        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
-        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
-        "level": "Needs Legal Review",
-        "severity": "medium",
-        "upstream_entity": "MiniMaxAI/MiniMax-H3",
-        "upstream_type": "base_model(finetuned_from,hop=2)",
-        "upstream_license": "Custom/Other",
-        "explanation": "上游基模型 MiniMaxAI/MiniMax-H3 采用 Custom/Other，须人工确认衍生模型 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 是否完整传递了 Acceptable Use / 命名与再分发条款。",
-        "evidence_urls": [
-          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-          "https://huggingface.co/MiniMaxAI/MiniMax-H3"
-        ]
-      },
-      {
-        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
-        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
-        "level": "Needs Legal Review",
-        "severity": "medium",
-        "upstream_entity": "MiniMaxAI/MiniMax-H3",
-        "upstream_type": "base_model(finetuned_from,hop=2)",
-        "upstream_license": "Custom/Other",
-        "explanation": "上游基模型 MiniMaxAI/MiniMax-H3 采用 Custom/Other，须人工确认衍生模型 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 是否完整传递了 Acceptable Use / 命名与再分发条款。",
-        "evidence_urls": [
-          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-          "https://huggingface.co/MiniMaxAI/MiniMax-H3"
-        ]
-      },
-      {
-        "rule_id": "R07_BASE_CUSTOM_POLICY_PASS",
-        "rule_name": "基模型含自定义/领域用途政策需核验条款传递",
-        "level": "Needs Legal Review",
-        "severity": "medium",
-        "upstream_entity": "MiniMaxAI/MiniMax-H3",
-        "upstream_type": "base_model(finetuned_from,hop=2)",
-        "upstream_license": "Custom/Other",
-        "explanation": "上游基模型 MiniMaxAI/MiniMax-H3 采用 Custom/Other，须人工确认衍生模型 Pika-Labs/Pika-H3-Flex-Turbo-LoRA 是否完整传递了 Acceptable Use / 命名与再分发条款。",
-        "evidence_urls": [
-          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-          "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+          "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+          "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md",
+          "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: MiniMaxAI/MiniMax-H3",
+        "path": [
+          "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+          "MiniMaxAI/MiniMax-H3"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "Iwannapose/minimax_h3_pdmd_2nfe_comfyui"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
       "parent_node": "model:Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
       "parent_id": "Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
       "relation": "finetuned_from",
@@ -131,6 +200,12 @@
       "evidence_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA"
     },
     {
+      "path": [
+        "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "Pika-Labs/Pika-H3-Flex"
+      ],
+      "confidence": "medium",
+      "evidence_text": "base_model: Pika-Labs/Pika-H3-Flex",
       "parent_node": "model:Pika-Labs/Pika-H3-Flex",
       "parent_id": "Pika-Labs/Pika-H3-Flex",
       "relation": "finetuned_from",
@@ -138,6 +213,12 @@
       "evidence_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md"
     },
     {
+      "path": [
+        "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "lightx2v/Minimax-h3-Turbo"
+      ],
+      "confidence": "medium",
+      "evidence_text": "base_model: lightx2v/Minimax-h3-Turbo",
       "parent_node": "model:lightx2v/Minimax-h3-Turbo",
       "parent_id": "lightx2v/Minimax-h3-Turbo",
       "relation": "finetuned_from",
@@ -145,6 +226,12 @@
       "evidence_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md"
     },
     {
+      "path": [
+        "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "MiniMaxAI/MiniMax-H3"
+      ],
+      "confidence": "medium",
+      "evidence_text": "base_model: MiniMaxAI/MiniMax-H3",
       "parent_node": "model:MiniMaxAI/MiniMax-H3",
       "parent_id": "MiniMaxAI/MiniMax-H3",
       "relation": "finetuned_from",
@@ -152,6 +239,12 @@
       "evidence_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md"
     },
     {
+      "path": [
+        "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "WarmBloodAban/Minimax-h3_Singularity"
+      ],
+      "confidence": "medium",
+      "evidence_text": "base_model: WarmBloodAban/Minimax-h3_Singularity",
       "parent_node": "model:WarmBloodAban/Minimax-h3_Singularity",
       "parent_id": "WarmBloodAban/Minimax-h3_Singularity",
       "relation": "finetuned_from",
@@ -159,26 +252,20 @@
       "evidence_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/blob/main/README.md"
     },
     {
-      "parent_node": "model:MiniMaxAI/MiniMax-H3",
-      "parent_id": "MiniMaxAI/MiniMax-H3",
-      "relation": "finetuned_from",
+      "path": [
+        "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+        "Iwannapose/minimax_h3_pdmd_2nfe_comfyui",
+        "pdmd2026/pdmd_2NFE_lora"
+      ],
+      "confidence": "medium",
+      "evidence_text": "ComfyUI-format conversion of the [PDMD 2-NFE LoRA](https://huggingface.co/pdmd2026/pdmd_2NFE_lora)",
+      "parent_node": "model:pdmd2026/pdmd_2NFE_lora",
+      "parent_id": "pdmd2026/pdmd_2NFE_lora",
+      "relation": "converted_from",
       "hop": 2,
-      "evidence_url": "https://huggingface.co/Iwannapose/minimax_h3_pdmd_2nfe_comfyui"
-    },
-    {
-      "parent_node": "model:MiniMaxAI/MiniMax-H3",
-      "parent_id": "MiniMaxAI/MiniMax-H3",
-      "relation": "finetuned_from",
-      "hop": 2,
-      "evidence_url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
-    },
-    {
-      "parent_node": "model:MiniMaxAI/MiniMax-H3",
-      "parent_id": "MiniMaxAI/MiniMax-H3",
-      "relation": "finetuned_from",
-      "hop": 2,
-      "evidence_url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity"
+      "evidence_url": "https://huggingface.co/Iwannapose/minimax_h3_pdmd_2nfe_comfyui/blob/main/README.md#L16"
     }
   ],
+  "dataset_references": [],
   "direct_datasets": []
 }

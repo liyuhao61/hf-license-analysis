@@ -1,0 +1,150 @@
+{
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "license": {
+    "entity_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/blob/main/README.md",
+    "card_excerpt": "  <a href=\"https://github.com/deepseek-ai/DeepSeek-R1/blob/main/LICENSE\" style=\"margin: 2px;\">",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT",
+      "Apache-2.0"
+    ],
+    "needs_review": true,
+    "entity_type": "model",
+    "canonical_license": "MIT",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "mit"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "discrepancy_type": "additional_mentions",
+    "discrepancy_detail": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "MIT",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "极宽松开源许可，允许商用、微调与闭源再分发，需保留版权声明。"
+    },
+    "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+  },
+  "compatibility": {
+    "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "canonical_license": "MIT",
+    "commercial_use": "商用",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 2,
+    "direct_datasets_count": 0,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 2,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:Qwen/Qwen2.5-Math-7B",
+            "model:Qwen/Qwen2.5-7B"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:Qwen/Qwen2.5-Math-7B",
+            "model:Qwen/Qwen2.5-7B"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:Qwen/Qwen2.5-Math-7B",
+            "model:Qwen/Qwen2.5-7B"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:Qwen/Qwen2.5-Math-7B",
+            "model:Qwen/Qwen2.5-7B"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:Qwen/Qwen2.5-Math-7B",
+            "model:Qwen/Qwen2.5-7B"
+          ]
+        }
+      }
+    },
+    "findings_count": 1,
+    "findings": [
+      {
+        "rule_id": "R03_TAG_README_CONFLICT",
+        "rule_name": "模型许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "upstream_type": "self",
+        "upstream_license": "MIT",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+          "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [
+    {
+      "path": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "Qwen/Qwen2.5-Math-7B"
+      ],
+      "confidence": "high",
+      "evidence_text": "| DeepSeek-R1-Distill-Qwen-7B  | [Qwen2.5-Math-7B](https://huggingface.co/Qwen/Qwen2.5-Math-7B) | [🤗 HuggingFace](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B)   |",
+      "parent_node": "model:Qwen/Qwen2.5-Math-7B",
+      "parent_id": "Qwen/Qwen2.5-Math-7B",
+      "relation": "derived_from",
+      "hop": 1,
+      "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/blob/main/README.md#L107"
+    },
+    {
+      "path": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "Qwen/Qwen2.5-Math-7B",
+        "Qwen/Qwen2.5-7B"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: Qwen/Qwen2.5-7B",
+      "parent_node": "model:Qwen/Qwen2.5-7B",
+      "parent_id": "Qwen/Qwen2.5-7B",
+      "relation": "finetuned_from",
+      "hop": 2,
+      "evidence_url": "https://huggingface.co/Qwen/Qwen2.5-Math-7B"
+    }
+  ],
+  "dataset_references": [],
+  "direct_datasets": []
+}

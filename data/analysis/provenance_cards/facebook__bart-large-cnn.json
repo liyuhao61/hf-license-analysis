@@ -1,0 +1,109 @@
+{
+  "model_id": "facebook/bart-large-cnn",
+  "license": {
+    "entity_id": "facebook/bart-large-cnn",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/facebook/bart-large-cnn/blob/main/README.md",
+    "card_excerpt": "In 2010, she married once more, this time in the Bronx. In an application for a marriage license, she stated it was her \"first and only\" marriage.",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT"
+    ],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "MIT",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "mit"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "MIT",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "极宽松开源许可，允许商用、微调与闭源再分发，需保留版权声明。"
+    },
+    "evidence_url": "https://huggingface.co/facebook/bart-large-cnn"
+  },
+  "compatibility": {
+    "model_id": "facebook/bart-large-cnn",
+    "canonical_license": "MIT",
+    "commercial_use": "商用",
+    "compatibility_level": "Compatible",
+    "upstream_models_count": 0,
+    "direct_datasets_count": 1,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 1,
+      "unresolved": [],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "dataset:abisee/cnn_dailymail"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:abisee/cnn_dailymail"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "dataset:abisee/cnn_dailymail"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "dataset:abisee/cnn_dailymail"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "dataset:abisee/cnn_dailymail"
+          ]
+        }
+      }
+    },
+    "findings_count": 0,
+    "findings": []
+  },
+  "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:facebook/bart-large-cnn",
+      "target": "dataset:abisee/cnn_dailymail",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/facebook/bart-large-cnn/blob/main/README.md#L48",
+      "evidence_text": "bart (large-sized model), fine-tuned on cnn daily mail | BART model pre-trained on English language, and fine-tuned on [CNN Daily Mail](https://huggingface.co/datasets/cnn_dailymail).",
+      "confidence": "high"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "abisee/cnn_dailymail",
+      "license": "Apache-2.0"
+    }
+  ]
+}

@@ -48,29 +48,34 @@ class SupplyChainGraph:
         """BFS upstream along model->model derivation edges."""
         start = f"model:{model_id}"
         visited = {start}
-        queue = deque([(start, 0)])
+        queue = deque([(start, [start])])
         upstream: list[dict[str, Any]] = []
         model_rels = {
             "finetuned_from", "quantized_from", "merged_from",
             "distilled_from", "converted_from", "derived_from",
         }
         while queue:
-            cur, depth = queue.popleft()
+            cur, path = queue.popleft()
+            depth = len(path) - 1
             if depth >= max_depth:
                 continue
             for e in self.out_adj.get(cur, []):
                 if e["relation"] in model_rels:
                     nxt = e["target"]
+                    if nxt in visited:
+                        continue
+                    visited.add(nxt)
+                    queue.append((nxt, path + [nxt]))
                     upstream.append({
+                        "path": [node.removeprefix("model:") for node in path + [nxt]],
+                        "confidence": e.get("confidence", "high"),
+                        "evidence_text": e.get("evidence_text", ""),
                         "parent_node": nxt,
                         "parent_id": nxt.replace("model:", "", 1),
                         "relation": e["relation"],
                         "hop": depth + 1,
                         "evidence_url": e.get("evidence_url", ""),
                     })
-                    if nxt not in visited:
-                        visited.add(nxt)
-                        queue.append((nxt, depth + 1))
         return upstream
 
     def get_downstream_models(self, model_id: str) -> list[dict[str, Any]]:
@@ -93,7 +98,7 @@ class SupplyChainGraph:
         if center_node_id not in self.nodes:
             return {"nodes": [], "edges": []}
         allowed_rels = {
-            "trained_on", "finetuned_from", "quantized_from", "merged_from",
+            "trained_on", "dataset_reference", "evaluated_on", "finetuned_from", "quantized_from", "merged_from",
             "distilled_from", "converted_from", "derived_from", "licensed_under",
         }
         visited = {center_node_id}
@@ -118,7 +123,7 @@ class SupplyChainGraph:
                     if not other.startswith("license:"):
                         queue.append((other, d + 1))
         return {
-            "nodes": [self.nodes[nid] for nid in visited if nid in self.nodes],
+            "nodes": [self.nodes[nid] for nid in sorted(visited) if nid in self.nodes],
             "edges": sub_edges,
         }
 
@@ -269,7 +274,9 @@ def build_supply_chain_graph(
             g.add_node(mkey, "model", label=e["model_id"], license="Unspecified", external_stub=True)
         if dkey not in g.nodes:
             g.add_node(dkey, "dataset", label=e["dataset_id"], license="Unspecified", external_stub=True)
-        g.add_edge(mkey, dkey, e.get("relation_type", "trained_on"), source_field=e.get("source", ""), evidence_url=e.get("evidence_url", ""))
+        g.add_edge(mkey, dkey, e.get("relation_type", "trained_on"), source_field=e.get("source", ""),
+                   evidence_url=e.get("evidence_url", ""), evidence_text=e.get("evidence_text", ""),
+                   confidence=e.get("confidence", "high"))
 
     for e in mm_edges:
         ckey = f"model:{e['child_model_id']}"
@@ -278,6 +285,8 @@ def build_supply_chain_graph(
             g.add_node(ckey, "model", label=e["child_model_id"], license="Unspecified", external_stub=True)
         if pkey not in g.nodes:
             g.add_node(pkey, "model", label=e["parent_model_id"], license="Unspecified", external_stub=True)
-        g.add_edge(ckey, pkey, e.get("relation_type", "derived_from"), source_field=e.get("source", ""), evidence_url=e.get("evidence_url", ""))
+        g.add_edge(ckey, pkey, e.get("relation_type", "derived_from"), source_field=e.get("source", ""),
+                   evidence_url=e.get("evidence_url", ""), evidence_text=e.get("evidence_text", ""),
+                   confidence=e.get("confidence", "high"))
 
     return g

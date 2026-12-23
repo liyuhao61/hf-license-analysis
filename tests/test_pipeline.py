@@ -77,7 +77,7 @@ class TestParserAndGraph(unittest.TestCase):
         }
         ds_e, mm_e = extract_model_relations(model, fm)
         self.assertEqual(len(ds_e), 1)
-        self.assertEqual(ds_e[0]["relation_type"], "trained_on")
+        self.assertEqual(ds_e[0]["relation_type"], "dataset_reference")
         self.assertEqual(len(mm_e), 1)
         self.assertEqual(mm_e[0]["relation_type"], "quantized_from")
 

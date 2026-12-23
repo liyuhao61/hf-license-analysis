@@ -1,0 +1,323 @@
+{
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "license": {
+    "entity_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "yaml_licenses": [
+      "mit"
+    ],
+    "license_file_licenses": [
+      "MIT"
+    ],
+    "license_file_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE",
+    "license_excerpt": "MIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe",
+    "card_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md",
+    "card_excerpt": "",
+    "declared_licenses": [
+      "MIT"
+    ],
+    "license_candidates": [
+      "MIT"
+    ],
+    "needs_review": false,
+    "entity_type": "model",
+    "canonical_license": "MIT",
+    "primary_source": "hf_tag",
+    "raw_tag_licenses": [
+      "mit"
+    ],
+    "yaml_license_name": "",
+    "yaml_license_link": "",
+    "readme_detected_licenses": [],
+    "discrepancy_type": "consistent",
+    "discrepancy_detail": "",
+    "profile": {
+      "family": "Permissive",
+      "spdx": "MIT",
+      "commercial_use": "商用",
+      "attribution": "需署名",
+      "share_alike": "无",
+      "derivative_restrictions": "无限制",
+      "field_restrictions": "无",
+      "notes": "极宽松开源许可，允许商用、微调与闭源再分发，需保留版权声明。"
+    },
+    "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
+  },
+  "compatibility": {
+    "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "canonical_license": "MIT",
+    "commercial_use": "商用",
+    "compatibility_level": "Needs Legal Review",
+    "upstream_models_count": 0,
+    "direct_datasets_count": 6,
+    "pending_datasets_count": 1,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 6,
+      "unresolved": [
+        "dataset:MoritzLaurer/multilingual-NLI-26lang-2mil7",
+        "dataset:facebook/xnli",
+        "dataset:nyu-mll/multi_nli",
+        "dataset:lingnli"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "非商用",
+          "sources": [
+            "dataset:facebook/anli"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "dataset:nyu-mll/multi_nli",
+            "dataset:facebook/anli",
+            "dataset:alisawuffles/WANLI"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "dataset:nyu-mll/multi_nli",
+            "dataset:facebook/anli",
+            "dataset:alisawuffles/WANLI"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "条件限制",
+          "sources": [
+            "dataset:facebook/anli"
+          ]
+        },
+        "field_restrictions": {
+          "value": "有领域/用途限制",
+          "sources": [
+            "dataset:facebook/anli"
+          ]
+        }
+      }
+    },
+    "findings_count": 6,
+    "findings": [
+      {
+        "rule_id": "R17_DATASET_ROLE",
+        "rule_name": "数据集用途待核实",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+        "upstream_type": "reference",
+        "upstream_license": "MIT",
+        "explanation": "发现 1 项数据集引用，缺少明确训练或评测证据。详见关联列表。",
+        "evidence_urls": [
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE"
+        ],
+        "evidence_text": "fever/fever",
+        "path": [
+          "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "MoritzLaurer/multilingual-NLI-26lang-2mil7",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 引用的训练数据集 MoritzLaurer/multilingual-NLI-26lang-2mil7 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "https://huggingface.co/datasets/MoritzLaurer/multilingual-NLI-26lang-2mil7",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L135",
+          "https://huggingface.co/datasets/MoritzLaurer/multilingual-NLI-26lang-2mil7/blob/510a233972a0d7ff0f767d82f46e046832c10538/README.md",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE"
+        ],
+        "evidence_text": "model description |  model was then fine-tuned on the [XNLI dataset](https://huggingface.co/datasets/xnli) and on the [multilingual-NLI-26lang-2mil7 dataset](https://huggingface.co/datasets/MoritzLaurer/multilingual-NLI-26lang-2mil7).",
+        "path": [
+          "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "MoritzLaurer/multilingual-NLI-26lang-2mil7"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "facebook/xnli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 引用的训练数据集 facebook/xnli 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "https://huggingface.co/datasets/facebook/xnli",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L135",
+          "https://huggingface.co/datasets/facebook/xnli/blob/b8dd5d7af51114dbda02c0e3f6133f332186418e/README.md",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE"
+        ],
+        "evidence_text": "model description | The model was then fine-tuned on the [XNLI dataset](https://huggingface.co/datasets/xnli) and on the [multilingual-NLI-26lang-2mil7 dataset](https://huggingface.co/datasets/MoritzLaurer/multilingual-NLI-26lang-2mil7).",
+        "path": [
+          "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "facebook/xnli"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "nyu-mll/multi_nli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-3.0",
+        "explanation": "训练数据集 nyu-mll/multi_nli 需核对许可来源。检测到多项声明，需核对适用对象、并列许可与可选许可。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "https://huggingface.co/datasets/nyu-mll/multi_nli",
+          "https://huggingface.co/datasets/nyu-mll/multi_nli/blob/main/README.md",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE"
+        ],
+        "evidence_text": "training data | It is based on the English datasets [MultiNLI](https://huggingface.co/datasets/multi_nli), [Fever-NLI](https://github.com/easonnie/combine-FEVER-NSMN/blob/master/other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source mach",
+        "path": [
+          "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "nyu-mll/multi_nli"
+        ]
+      },
+      {
+        "rule_id": "R09_COMMERCIAL_MODEL_NC_DATASET",
+        "rule_name": "商用模型使用非商用/学术限用训练数据集",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "facebook/anli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-NC-4.0",
+        "explanation": "模型 MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 (MIT) 支持商用，但其训练数据集 facebook/anli 采用 CC-BY-NC-4.0（非商用），存在高风险许可冲突。 依赖关系或许可范围需核实，降级为复核项。",
+        "evidence_urls": [
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "https://huggingface.co/datasets/facebook/anli",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+          "https://huggingface.co/datasets/facebook/anli/blob/8e4813d81f46d313dac7892e1c28076917cfcdf9/README.md",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE"
+        ],
+        "evidence_text": "training data | sh datasets [MultiNLI](https://huggingface.co/datasets/multi_nli), [Fever-NLI](https://github.com/easonnie/combine-FEVER-NSMN/blob/master/other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source machine translation models.",
+        "path": [
+          "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "facebook/anli"
+        ]
+      },
+      {
+        "rule_id": "R12_DATASET_UNSPECIFIED",
+        "rule_name": "训练数据集许可缺失或外部未收录",
+        "level": "Insufficient Information",
+        "severity": "low",
+        "upstream_entity": "lingnli",
+        "upstream_type": "training_dataset",
+        "upstream_license": "Unspecified",
+        "explanation": "模型 MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 引用的训练数据集 lingnli 缺少明确许可信息，无法完成完整合规核验。",
+        "evidence_urls": [
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "https://huggingface.co/datasets/lingnli",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+          "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/LICENSE"
+        ],
+        "evidence_text": "training data | datasets/multi_nli), [Fever-NLI](https://github.com/easonnie/combine-FEVER-NSMN/blob/master/other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source machine translation models.",
+        "path": [
+          "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "lingnli"
+        ]
+      }
+    ]
+  },
+  "upstream_models": [],
+  "dataset_references": [
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:fever/fever",
+      "relation": "dataset_reference",
+      "source_field": "hf_tag",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "evidence_text": "datasets: fever",
+      "confidence": "low"
+    },
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:MoritzLaurer/multilingual-NLI-26lang-2mil7",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L135",
+      "evidence_text": "model description |  model was then fine-tuned on the [XNLI dataset](https://huggingface.co/datasets/xnli) and on the [multilingual-NLI-26lang-2mil7 dataset](https://huggingface.co/datasets/MoritzLaurer/multilingual-NLI-26lang-2mil7).",
+      "confidence": "high"
+    },
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:facebook/xnli",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L135",
+      "evidence_text": "model description | The model was then fine-tuned on the [XNLI dataset](https://huggingface.co/datasets/xnli) and on the [multilingual-NLI-26lang-2mil7 dataset](https://huggingface.co/datasets/MoritzLaurer/multilingual-NLI-26lang-2mil7).",
+      "confidence": "high"
+    },
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:nyu-mll/multi_nli",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+      "evidence_text": "training data | It is based on the English datasets [MultiNLI](https://huggingface.co/datasets/multi_nli), [Fever-NLI](https://github.com/easonnie/combine-FEVER-NSMN/blob/master/other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source mach",
+      "confidence": "high"
+    },
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:facebook/anli",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+      "evidence_text": "training data | sh datasets [MultiNLI](https://huggingface.co/datasets/multi_nli), [Fever-NLI](https://github.com/easonnie/combine-FEVER-NSMN/blob/master/other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source machine translation models.",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:lingnli",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+      "evidence_text": "training data | datasets/multi_nli), [Fever-NLI](https://github.com/easonnie/combine-FEVER-NSMN/blob/master/other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source machine translation models.",
+      "confidence": "medium"
+    },
+    {
+      "source": "model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "target": "dataset:alisawuffles/WANLI",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/blob/b5113eb38ab63efdd7f280f8c144ea8b13f978ce/README.md#L174",
+      "evidence_text": "training data | /other_resources/nli_fever.md), [ANLI](https://huggingface.co/datasets/anli), [LingNLI](https://arxiv.org/pdf/2104.07179.pdf) and [WANLI](https://huggingface.co/datasets/alisawuffles/WANLI) and was created using the latest open-source machine translation models.",
+      "confidence": "high"
+    }
+  ],
+  "direct_datasets": [
+    {
+      "dataset_id": "MoritzLaurer/multilingual-NLI-26lang-2mil7",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "facebook/xnli",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "nyu-mll/multi_nli",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "dataset_id": "facebook/anli",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "dataset_id": "lingnli",
+      "license": "Unspecified"
+    },
+    {
+      "dataset_id": "alisawuffles/WANLI",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

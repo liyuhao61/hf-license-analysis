@@ -1,0 +1,55 @@
+task,subject,target,label,basis
+model_license,Qwen/Qwen2.5-Math-7B,,Apache-2.0,license 字段
+model_license,Qwen/Qwen3-8B,,Apache-2.0,license 字段
+model_license,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,,MIT,仓库主声明和底座条款需分开
+model_license,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,,MIT,仓库主声明
+model_license,google/gemma-2-9b-it,,Gemma-Terms-of-Use,gemma 标签
+model_license,microsoft/phi-4,,MIT,license 字段
+model_license,bigscience/bloom-560m,,OpenRAIL,RAIL 类别
+model_license,HuggingFaceH4/zephyr-7b-beta,,MIT,主许可
+model_license,black-forest-labs/FLUX.1-dev,,FLUX-1-Dev-NC,other 加 license_name
+model_license,sentence-transformers/all-MiniLM-L6-v2,,Apache-2.0,license 字段
+model_license,google-bert/bert-base-uncased,,Apache-2.0,license 字段
+model_license,FacebookAI/roberta-base,,MIT,license 字段
+model_license,facebook/bart-large-cnn,,MIT,license 字段
+model_license,autogluon/chronos-2,,Apache-2.0,license 字段
+model_license,google-t5/t5-small,,Apache-2.0,license 字段
+model_license,ASLP-lab/YingMusic-Singer-Plus,,CC-BY-4.0,与评测集许可不同
+model_license,meta-llama/Llama-3.1-8B,,Llama-Community,llama3.1
+dataset_license,HuggingFaceH4/ultrachat_200k,,MIT,数据集主声明
+dataset_license,HuggingFaceH4/ultrafeedback_binarized,,MIT,数据集主声明
+dataset_license,ASLP-lab/LyricEditBench,,CC-BY-NC-SA-4.0,NC 与 SA 共存
+dataset_license,Salesforce/GiftEvalPretrain,,Apache-2.0,license 字段
+dataset_license,bookcorpus/bookcorpus,,Unspecified,unknown
+dataset_license,stanfordnlp/snli,,CC-BY-SA-4.0,SA 4.0
+dataset_license,legacy-datasets/wikipedia,,CC-BY-SA-3.0,多声明仅核对第一项
+dataset_license,ILSVRC/imagenet-1k,,Custom/Other,other 需另查条款
+dataset_license,stanfordnlp/sst2,,Unspecified,unknown
+dataset_license,nyu-mll/glue,,Custom/Other,other
+role,google-bert/bert-base-uncased,bookcorpus/bookcorpus,trained_on,Training data
+role,google-bert/bert-base-uncased,legacy-datasets/wikipedia,trained_on,Training data
+role,FacebookAI/roberta-base,bookcorpus/bookcorpus,trained_on,Training data
+role,FacebookAI/roberta-base,legacy-datasets/wikipedia,trained_on,Training data
+role,BAAI/bge-m3,Shitao/bge-m3-data,trained_on,Specs 表格
+role,BAAI/bge-m3,Shitao/MLDR,trained_on,第245行明确使用训练集
+role,facebook/bart-large-cnn,abisee/cnn_dailymail,trained_on,第46至48行微调说明
+role,mpoyraz/wav2vec2-xls-r-300m-cv7-turkish,mozilla-foundation/common_voice_7_0,trained_on,第64行排除测试划分
+role,facebook/deit-tiny-patch16-224,ILSVRC/imagenet-1k,trained_on,第11和56行指明1k版本
+role,google-t5/t5-small,legacy-datasets/c4,trained_on,第79及86行
+role,autogluon/chronos-2,autogluon/chronos_datasets,trained_on,第164行
+role,autogluon/chronos-2,Salesforce/GiftEvalPretrain,trained_on,第165行
+role,HuggingFaceH4/zephyr-7b-beta,openbmb/UltraChat,trained_on,第246行旧链接
+role,HuggingFaceH4/zephyr-7b-beta,openbmb/UltraFeedback,trained_on,第247行DPO对齐
+role,facebook/nllb-200-distilled-600M,flores-200,evaluated_on,第238至239行
+role,ASLP-lab/YingMusic-Singer-Plus,ASLP-lab/LyricEditBench,dataset_reference,只有标签和徽章
+role,google-bert/bert-base-uncased,ASLP-lab/LyricEditBench,none,跨任务负对照
+role,google-t5/t5-small,bookcorpus/bookcorpus,none,该卡没有声明此训练对
+parent,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,meta-llama/Llama-3.1-8B,yes,Base Model 表对应行
+parent,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,Qwen/Qwen2.5-Math-7B,yes,Base Model 表对应行
+parent,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Qwen/Qwen2.5-32B,yes,Base Model 表对应行
+parent,Qwen/Qwen2.5-Math-7B,Qwen/Qwen2.5-7B,yes,base_model
+parent,Qwen/Qwen3-8B,Qwen/Qwen3-8B-Base,yes,base_model
+parent,google/gemma-2-9b-it,google/gemma-2-9b,yes,base_model
+parent,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,Qwen/Qwen2.5-7B,no,二跳祖先不计直接父节点
+parent,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,Qwen/Qwen2.5-32B,no,同表其他尺寸
+parent,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Qwen/Qwen2.5-Math-7B,no,同表其他底座

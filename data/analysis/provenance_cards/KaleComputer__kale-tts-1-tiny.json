@@ -2,6 +2,22 @@
   "model_id": "KaleComputer/kale-tts-1-tiny",
   "license": {
     "entity_id": "KaleComputer/kale-tts-1-tiny",
+    "yaml_licenses": [
+      "apache-2.0"
+    ],
+    "license_file_licenses": [],
+    "license_file_url": "",
+    "license_excerpt": "",
+    "card_url": "https://huggingface.co/KaleComputer/kale-tts-1-tiny/blob/main/README.md",
+    "card_excerpt": "- Supertonic 3: 2.4x real time on the tablet, and its OpenRAIL-M licence also covers models trained on its o",
+    "declared_licenses": [
+      "Apache-2.0"
+    ],
+    "license_candidates": [
+      "Apache-2.0",
+      "CC-BY-4.0"
+    ],
+    "needs_review": true,
     "entity_type": "model",
     "canonical_license": "Apache-2.0",
     "primary_source": "hf_tag",
@@ -13,8 +29,8 @@
     "readme_detected_licenses": [
       "CC-BY-4.0"
     ],
-    "discrepancy_type": "consistent",
-    "discrepancy_detail": "",
+    "discrepancy_type": "additional_mentions",
+    "discrepancy_detail": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
     "profile": {
       "family": "Permissive",
       "spdx": "Apache-2.0",
@@ -31,11 +47,124 @@
     "model_id": "KaleComputer/kale-tts-1-tiny",
     "canonical_license": "Apache-2.0",
     "commercial_use": "商用",
-    "compatibility_level": "Insufficient Information",
+    "compatibility_level": "Needs Legal Review",
     "upstream_models_count": 3,
     "direct_datasets_count": 1,
-    "findings_count": 1,
+    "pending_datasets_count": 0,
+    "aggregate_repository": false,
+    "upstream_terms": {
+      "count": 4,
+      "unresolved": [
+        "model:KaleComputer/kale-tts-1-base",
+        "model:hexgrad/Kokoro-82M",
+        "model:yl4579/StyleTTS2-LJSpeech",
+        "dataset:KaleComputer/kale-tts-1-data"
+      ],
+      "dimensions": {
+        "commercial_use": {
+          "value": "商用",
+          "sources": [
+            "model:KaleComputer/kale-tts-1-base",
+            "model:hexgrad/Kokoro-82M",
+            "dataset:KaleComputer/kale-tts-1-data"
+          ]
+        },
+        "attribution": {
+          "value": "需署名",
+          "sources": [
+            "model:KaleComputer/kale-tts-1-base",
+            "model:hexgrad/Kokoro-82M",
+            "dataset:KaleComputer/kale-tts-1-data"
+          ]
+        },
+        "share_alike": {
+          "value": "无",
+          "sources": [
+            "model:KaleComputer/kale-tts-1-base",
+            "model:hexgrad/Kokoro-82M",
+            "dataset:KaleComputer/kale-tts-1-data"
+          ]
+        },
+        "derivative_restrictions": {
+          "value": "无限制",
+          "sources": [
+            "model:KaleComputer/kale-tts-1-base",
+            "model:hexgrad/Kokoro-82M",
+            "dataset:KaleComputer/kale-tts-1-data"
+          ]
+        },
+        "field_restrictions": {
+          "value": "无",
+          "sources": [
+            "model:KaleComputer/kale-tts-1-base",
+            "model:hexgrad/Kokoro-82M",
+            "dataset:KaleComputer/kale-tts-1-data"
+          ]
+        }
+      }
+    },
+    "findings_count": 5,
     "findings": [
+      {
+        "rule_id": "R03_TAG_README_CONFLICT",
+        "rule_name": "模型许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "KaleComputer/kale-tts-1-tiny",
+        "upstream_type": "self",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny/blob/main/README.md"
+        ],
+        "evidence_text": "",
+        "path": [
+          "KaleComputer/kale-tts-1-tiny"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "KaleComputer/kale-tts-1-base",
+        "upstream_type": "base_model(finetuned_from,hop=1)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
+          "https://huggingface.co/KaleComputer/kale-tts-1-base",
+          "https://huggingface.co/KaleComputer/kale-tts-1-base/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: KaleComputer/kale-tts-1-base",
+        "path": [
+          "KaleComputer/kale-tts-1-tiny",
+          "KaleComputer/kale-tts-1-base"
+        ]
+      },
+      {
+        "rule_id": "R16_BASE_DECLARATIONS",
+        "rule_name": "上游许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "medium",
+        "upstream_entity": "hexgrad/Kokoro-82M",
+        "upstream_type": "base_model(finetuned_from,hop=2)",
+        "upstream_license": "Apache-2.0",
+        "explanation": "正文还涉及其他许可，需区分模型权重、代码与上游组件。",
+        "evidence_urls": [
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
+          "https://huggingface.co/hexgrad/Kokoro-82M",
+          "https://huggingface.co/KaleComputer/kale-tts-1-base",
+          "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/README.md"
+        ],
+        "evidence_text": "base_model: hexgrad/Kokoro-82M",
+        "path": [
+          "KaleComputer/kale-tts-1-tiny",
+          "KaleComputer/kale-tts-1-base",
+          "hexgrad/Kokoro-82M"
+        ]
+      },
       {
         "rule_id": "R08_BASE_UNSPECIFIED",
         "rule_name": "上游基模型许可信息缺失",
@@ -47,13 +176,49 @@
         "explanation": "上游基模型 yl4579/StyleTTS2-LJSpeech 许可未声明或未收录，无法完整验证 KaleComputer/kale-tts-1-tiny 的继承兼容性。",
         "evidence_urls": [
           "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
-          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech"
+          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech",
+          "https://huggingface.co/hexgrad/Kokoro-82M",
+          "https://huggingface.co/yl4579/StyleTTS2-LJSpeech/blob/359e81ba0dc3756215905fa8e1f4ddbab6438a22/README.md"
+        ],
+        "evidence_text": "base_model: yl4579/StyleTTS2-LJSpeech",
+        "path": [
+          "KaleComputer/kale-tts-1-tiny",
+          "KaleComputer/kale-tts-1-base",
+          "hexgrad/Kokoro-82M",
+          "yl4579/StyleTTS2-LJSpeech"
+        ]
+      },
+      {
+        "rule_id": "R14_DATASET_TAG_README_CONFLICT",
+        "rule_name": "训练数据集许可的来源或适用范围待复核",
+        "level": "Needs Legal Review",
+        "severity": "high",
+        "upstream_entity": "KaleComputer/kale-tts-1-data",
+        "upstream_type": "training_dataset",
+        "upstream_license": "CC-BY-4.0",
+        "explanation": "训练数据集 KaleComputer/kale-tts-1-data 需核对许可来源。正文还涉及其他许可，需区分模型权重、代码与上游组件。，需人工复核是否允许商用训练。",
+        "evidence_urls": [
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny",
+          "https://huggingface.co/datasets/KaleComputer/kale-tts-1-data",
+          "https://huggingface.co/datasets/KaleComputer/kale-tts-1-data/blob/main/README.md",
+          "https://huggingface.co/KaleComputer/kale-tts-1-tiny/blob/main/README.md#L34"
+        ],
+        "evidence_text": "kale-tts-1-tiny | Trained on [kale-tts-1-data](https://huggingface.co/datasets/KaleComputer/kale-tts-1-data): 204.7 hours (99,783 takes) of the 10 voices' speech with its text, CC BY 4.0, open for anyone to train their own.",
+        "path": [
+          "KaleComputer/kale-tts-1-tiny",
+          "KaleComputer/kale-tts-1-data"
         ]
       }
     ]
   },
   "upstream_models": [
     {
+      "path": [
+        "KaleComputer/kale-tts-1-tiny",
+        "KaleComputer/kale-tts-1-base"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: KaleComputer/kale-tts-1-base",
       "parent_node": "model:KaleComputer/kale-tts-1-base",
       "parent_id": "KaleComputer/kale-tts-1-base",
       "relation": "finetuned_from",
@@ -61,6 +226,13 @@
       "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-tiny"
     },
     {
+      "path": [
+        "KaleComputer/kale-tts-1-tiny",
+        "KaleComputer/kale-tts-1-base",
+        "hexgrad/Kokoro-82M"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: hexgrad/Kokoro-82M",
       "parent_node": "model:hexgrad/Kokoro-82M",
       "parent_id": "hexgrad/Kokoro-82M",
       "relation": "finetuned_from",
@@ -68,11 +240,30 @@
       "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-base"
     },
     {
+      "path": [
+        "KaleComputer/kale-tts-1-tiny",
+        "KaleComputer/kale-tts-1-base",
+        "hexgrad/Kokoro-82M",
+        "yl4579/StyleTTS2-LJSpeech"
+      ],
+      "confidence": "high",
+      "evidence_text": "base_model: yl4579/StyleTTS2-LJSpeech",
       "parent_node": "model:yl4579/StyleTTS2-LJSpeech",
       "parent_id": "yl4579/StyleTTS2-LJSpeech",
       "relation": "finetuned_from",
       "hop": 3,
       "evidence_url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    }
+  ],
+  "dataset_references": [
+    {
+      "source": "model:KaleComputer/kale-tts-1-tiny",
+      "target": "dataset:KaleComputer/kale-tts-1-data",
+      "relation": "trained_on",
+      "source_field": "readme_text",
+      "evidence_url": "https://huggingface.co/KaleComputer/kale-tts-1-tiny/blob/main/README.md#L34",
+      "evidence_text": "kale-tts-1-tiny | Trained on [kale-tts-1-data](https://huggingface.co/datasets/KaleComputer/kale-tts-1-data): 204.7 hours (99,783 takes) of the 10 voices' speech with its text, CC BY 4.0, open for anyone to train their own.",
+      "confidence": "high"
     }
   ],
   "direct_datasets": [
